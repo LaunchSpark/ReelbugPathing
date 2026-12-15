@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- UI-free odds and view logic shared by the map panel and the future HUD. No Unity references. -->
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <RootNamespace>ReelbugFishing.Core</RootNamespace>
+    <AssemblyName>ReelbugFishing.Core</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- The game ships Newtonsoft.Json 13.0.0.0; the plugin uses the game's copy at runtime. -->
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,8485 @@
+{
+ "meta": {
+  "gameBuild": "27374781",
+  "unityVersion": "6000.0.61f1",
+  "dataVersion": 1
+ },
+ "reelbugs": {
+  "Angel": {
+   "name": "Engel",
+   "collectible": "Reelbug Angel",
+   "requiredLure": null,
+   "behaviour": "Flop",
+   "isSpecies": true
+  },
+  "Beast Shard": {
+   "name": "Beast Shard",
+   "collectible": "Great Shard",
+   "requiredLure": null,
+   "behaviour": "Item",
+   "isSpecies": false
+  },
+  "Blue Jelly": {
+   "name": "Plasmified Gel",
+   "collectible": "Reelbug Blue Jelly",
+   "requiredLure": "Lifeblood",
+   "behaviour": "Plop",
+   "isSpecies": true
+  },
+  "Blue Prawn": {
+   "name": "Plasmified Squibble",
+   "collectible": "Reelbug Blue Prawn",
+   "requiredLure": "Lifeblood",
+   "behaviour": "Flip",
+   "isSpecies": true
+  },
+  "Blue Tock": {
+   "name": "Watertokk",
+   "collectible": "Reelbug Blue Tock",
+   "requiredLure": "Lifeblood",
+   "behaviour": "Flop",
+   "isSpecies": true
+  },
+  "Bone Basic": {
+   "name": "Marrowmunda",
+   "collectible": "Reelbug Bone Basic",
+   "requiredLure": null,
+   "behaviour": "Flip",
+   "isSpecies": true
+  },
+  "Bone Urchin": {
+   "name": "Skurklin",
+   "collectible": "Reelbug Bone Urchin",
+   "requiredLure": null,
+   "behaviour": "Roll",
+   "isSpecies": true
+  },
+  "Bone Worm": {
+   "name": "Borne",
+   "collectible": "Reelbug Bone Worm",
+   "requiredLure": null,
+   "behaviour": "Flip",
+   "isSpecies": true
+  },
+  "Bone Worm Tiny": {
+   "name": "Chask",
+   "collectible": "Reelbug Bone Worm Tiny",
+   "requiredLure": null,
+   "behaviour": "Flip",
+   "isSpecies": true
+  },
+  "Boss Blue Angel": {
+   "name": null,
+   "collectible": null,
+   "requiredLure": "Lifeblood",
+   "behaviour": "Boss",
+   "isSpecies": false
+  },
+  "Cauldron Bug": {
+   "name": "Smelg",
+   "collectible": "Reelbug Cauldron Bug",
+   "requiredLure": null,
+   "behaviour": "Roll",
+   "isSpecies": true
+  },
+  "Chunky": {
+   "name": "Squarb",
+   "collectible": "Reelbug Chunky",
+   "requiredLure": null,
+   "behaviour": "Flop",
+   "isSpecies": true
+  },
+  "Cloverleaf": {
+   "name": "Greenleaf",
+   "collectible": "Reelbug Cloverleaf",
+   "requiredLure": null,
+   "behaviour": "Flip",
+   "isSpecies": true
+  },
+  "Coral Nut": {
+   "name": "Crust Urchin",
+   "collectible": "Reelbug Coralnut",
+   "requiredLure": null,
+   "behaviour": "Roll",
+   "isSpecies": true
+  },
+  "Cucumber": {
+   "name": "Cuegong",
+   "collectible": "Reelbug Cucumber",
+   "requiredLure": null,
+   "behaviour": "Flop",
+   "isSpecies": true
+  },
+  "Deep Fly": {
+   "name": "Lady's Veil",
+   "collectible": "Reelbug Deep Fly",
+   "requiredLure": null,
+   "behaviour": "Plop",
+   "isSpecies": true
+  },
+  "Deep Jelly": {
+   "name": "Plasmella",
+   "collectible": "Reelbug Deep Jelly",
+   "requiredLure": "Lifeblood",
+   "behaviour": "Flop",
+   "isSpecies": true
+  },
+  "Deep Worm": {
+   "name": "Plasmamor",
+   "collectible": "Reelbug Deep Worm",
+   "requiredLure": "Lifeblood",
+   "behaviour": "Flop",
+   "isSpecies": true
+  },
+  "Dragonfly": {
+   "name": "Pendralin",
+   "collectible": "Reelbug Dragonfly",
+   "requiredLure": null,
+   "behaviour": "Flip",
+   "isSpecies": true
+  },
+  "Flit": {
+   "name": "Flinnlin",
+   "collectible": "Reelbug Flit",
+   "requiredLure": null,
+   "behaviour": "Flip",
+   "isSpecies": true
+  },
+  "Goldsack": {
+   "name": "Golsac",
+   "collectible": "Reelbug Goldsack",
+   "requiredLure": null,
+   "behaviour": "Flop",
+   "isSpecies": true
+  },
+  "Gourd": {
+   "name": "Gorrag",
+   "collectible": "Reelbug Gourd",
+   "requiredLure": null,
+   "behaviour": "Flop",
+   "isSpecies": true
+  },
+  "Grand Iceflake": {
+   "name": "Mnemonodite",
+   "collectible": "Reelbug Grand Iceflake",
+   "requiredLure": null,
+   "behaviour": "Coral",
+   "isSpecies": true
+  },
+  "Grand Jelly": {
+   "name": "Grand Sea Gel",
+   "collectible": "Reelbug Grand Jelly",
+   "requiredLure": null,
+   "behaviour": "Plop",
+   "isSpecies": true
+  },
+  "Greyrag": {
+   "name": "Raggle",
+   "collectible": "Reelbug Greyrag",
+   "requiredLure": null,
+   "behaviour": "Flip",
+   "isSpecies": true
+  },
+  "Hermit Basic": {
+   "name": "Shell Hermit",
+   "collectible": "Reelbug Hermit Basic",
+   "requiredLure": null,
+   "behaviour": "Flip",
+   "isSpecies": true
+  },
+  "Hermit Pod": {
+   "name": "Pod Hermit",
+   "collectible": "Reelbug Hermit Pod",
+   "requiredLure": null,
+   "behaviour": "Flip",
+   "isSpecies": true
+  },
+  "Hermit Point": {
+   "name": "Cone Hermit",
+   "collectible": "Reelbug Hermit Point",
+   "requiredLure": null,
+   "behaviour": "Flip",
+   "isSpecies": true
+  },
+  "Iceflake": {
+   "name": "Mneminite",
+   "collectible": "Reelbug Iceflake",
+   "requiredLure": null,
+   "behaviour": "Coral",
+   "isSpecies": true
+  },
+  "Iceshard": {
+   "name": "Okara-kara",
+   "collectible": "Reelbug Iceshard",
+   "requiredLure": null,
+   "behaviour": "Flip",
+   "isSpecies": true
+  },
+  "Jelly": {
+   "name": "Sea Gel",
+   "collectible": "Reelbug Jelly",
+   "requiredLure": null,
+   "behaviour": "Plop",
+   "isSpecies": true
+  },
+  "Junk Bay 1": {
+   "name": null,
+   "collectible": null,
+   "requiredLure": null,
+   "behaviour": "Junk",
+   "isSpecies": false
+  },
+  "Junk Bay 2": {
+   "name": null,
+   "collectible": null,
+   "requiredLure": null,
+   "behaviour": "Junk",
+   "isSpecies": false
+  },
+  "Junk Bay Deep Cave 1": {
+   "name": null,
+   "collectible": null,
+   "requiredLure": null,
+   "behaviour": "Junk",
+   "isSpecies": false
+  },
+  "Junk Bay Deep Cave 2": {
+   "name": null,
+   "collectible": null,
+   "requiredLure": null,
+   "behaviour": "Junk",
+   "isSpecies": false
+  },
+  "Junk Bay Kelp Cave 1": {
+   "name": null,
+   "collectible": null,
+   "requiredLure": null,
+   "behaviour": "Junk",
+   "isSpecies": false
+  },
+  "Junk Bay Kelp Cave 2": {
+   "name": null,
+   "collectible": null,
+   "requiredLure": null,
+   "behaviour": "Junk",
+   "isSpecies": false
+  },
+  "Junk Bell 1": {
+   "name": null,
+   "collectible": null,
+   "requiredLure": null,
+   "behaviour": "Junk",
+   "isSpecies": false
+  },
+  "Junk Bell 2": {
+   "name": null,
+   "collectible": null,
+   "requiredLure": null,
+   "behaviour": "Junk",
+   "isSpecies": false
+  },
+  "Junk Citadel 1": {
+   "name": null,
+   "collectible": null,
+   "requiredLure": null,
+   "behaviour": "Junk",
+   "isSpecies": false
+  },
+  "Junk Citadel 2": {
+   "name": null,
+   "collectible": null,
+   "requiredLure": null,
+   "behaviour": "Junk",
+   "isSpecies": false
+  },
+  "Junk Citadel 3": {
+   "name": null,
+   "collectible": null,
+   "requiredLure": null,
+   "behaviour": "Junk",
+   "isSpecies": false
+  },
+  "Junk Citadel Cauldron 1": {
+   "name": null,
+   "collectible": null,
+   "requiredLure": null,
+   "behaviour": "Junk",
+   "isSpecies": false
+  },
+  "Junk Citadel Cauldron 2": {
+   "name": null,
+   "collectible": null,
+   "requiredLure": null,
+   "behaviour": "Junk",
+   "isSpecies": false
+  },
+  "Junk Grey 1": {
+   "name": null,
+   "collectible": null,
+   "requiredLure": null,
+   "behaviour": "Junk",
+   "isSpecies": false
+  },
+  "Junk Grey 2": {
+   "name": null,
+   "collectible": null,
+   "requiredLure": null,
+   "behaviour": "Junk",
+   "isSpecies": false
+  },
+  "Junk Grey 3": {
+   "name": null,
+   "collectible": null,
+   "requiredLure": null,
+   "behaviour": "Junk",
+   "isSpecies": false
+  },
+  "Junk Grey 4": {
+   "name": null,
+   "collectible": null,
+   "requiredLure": null,
+   "behaviour": "Junk",
+   "isSpecies": false
+  },
+  "Junk Grey 5": {
+   "name": null,
+   "collectible": null,
+   "requiredLure": null,
+   "behaviour": "Junk",
+   "isSpecies": false
+  },
+  "Junk Lava 1": {
+   "name": null,
+   "collectible": null,
+   "requiredLure": null,
+   "behaviour": "Junk",
+   "isSpecies": false
+  },
+  "Junk Lava Rock": {
+   "name": null,
+   "collectible": null,
+   "requiredLure": null,
+   "behaviour": "Currency",
+   "isSpecies": false
+  },
+  "Junk Moss 1": {
+   "name": null,
+   "collectible": null,
+   "requiredLure": null,
+   "behaviour": "Junk",
+   "isSpecies": false
+  },
+  "Junk Moss 2": {
+   "name": null,
+   "collectible": null,
+   "requiredLure": null,
+   "behaviour": "Junk",
+   "isSpecies": false
+  },
+  "Junk Peak 1": {
+   "name": null,
+   "collectible": null,
+   "requiredLure": null,
+   "behaviour": "Junk",
+   "isSpecies": false
+  },
+  "Junk Peak 2": {
+   "name": null,
+   "collectible": null,
+   "requiredLure": null,
+   "behaviour": "Junk",
+   "isSpecies": false
+  },
+  "Junk Pilgrim 1": {
+   "name": null,
+   "collectible": null,
+   "requiredLure": null,
+   "behaviour": "Junk",
+   "isSpecies": false
+  },
+  "Junk Pilgrim 2": {
+   "name": null,
+   "collectible": null,
+   "requiredLure": null,
+   "behaviour": "Junk",
+   "isSpecies": false
+  },
+  "Junk Pilgrim 3": {
+   "name": null,
+   "collectible": null,
+   "requiredLure": null,
+   "behaviour": "Junk",
+   "isSpecies": false
+  },
+  "Junk Pilgrim 4": {
+   "name": null,
+   "collectible": null,
+   "requiredLure": null,
+   "behaviour": "Junk",
+   "isSpecies": false
+  },
+  "Junk Shakra Master Bead": {
+   "name": null,
+   "collectible": null,
+   "requiredLure": null,
+   "behaviour": "Junk",
+   "isSpecies": false
+  },
+  "Junk Shellwood 1": {
+   "name": null,
+   "collectible": null,
+   "requiredLure": null,
+   "behaviour": "Junk",
+   "isSpecies": false
+  },
+  "Junk Shellwood 2": {
+   "name": null,
+   "collectible": null,
+   "requiredLure": null,
+   "behaviour": "Junk",
+   "isSpecies": false
+  },
+  "Junk Shellwood 3": {
+   "name": null,
+   "collectible": null,
+   "requiredLure": null,
+   "behaviour": "Junk",
+   "isSpecies": false
+  },
+  "Junk Shellwood 4": {
+   "name": null,
+   "collectible": null,
+   "requiredLure": null,
+   "behaviour": "Junk",
+   "isSpecies": false
+  },
+  "Junk Swamp 1": {
+   "name": null,
+   "collectible": null,
+   "requiredLure": null,
+   "behaviour": "Junk",
+   "isSpecies": false
+  },
+  "Junk Swamp 2": {
+   "name": null,
+   "collectible": null,
+   "requiredLure": null,
+   "behaviour": "Junk",
+   "isSpecies": false
+  },
+  "Junk Swamp 3": {
+   "name": null,
+   "collectible": null,
+   "requiredLure": null,
+   "behaviour": "Junk",
+   "isSpecies": false
+  },
+  "Kelp Jelly": {
+   "name": "Laoma",
+   "collectible": "Reelbug Kelp Jelly",
+   "requiredLure": null,
+   "behaviour": "Plop",
+   "isSpecies": true
+  },
+  "Kite": {
+   "name": "Mandara",
+   "collectible": "Reelbug Kite",
+   "requiredLure": null,
+   "behaviour": "Flop",
+   "isSpecies": true
+  },
+  "Long Kite": {
+   "name": "Floonid",
+   "collectible": "Reelbug Long Kite",
+   "requiredLure": null,
+   "behaviour": "Flop",
+   "isSpecies": true
+  },
+  "Mosquito Larva": {
+   "name": "Squittle",
+   "collectible": "Reelbug Mosquito Larva",
+   "requiredLure": null,
+   "behaviour": "Flop",
+   "isSpecies": true
+  },
+  "Mosquito Larva Spit": {
+   "name": "Spit Squittle",
+   "collectible": "Reelbug Mosquito Spit Larva",
+   "requiredLure": null,
+   "behaviour": "Flip",
+   "isSpecies": true
+  },
+  "Moss": {
+   "name": "Mosspuggle",
+   "collectible": "Reelbug Moss",
+   "requiredLure": null,
+   "behaviour": "Flip",
+   "isSpecies": true
+  },
+  "Muckbaby": {
+   "name": "Scradlug",
+   "collectible": "Reelbug Muckbaby",
+   "requiredLure": null,
+   "behaviour": "Flip",
+   "isSpecies": true
+  },
+  "Mucklip": {
+   "name": "Mucklip",
+   "collectible": "Reelbug Mucklip",
+   "requiredLure": null,
+   "behaviour": "Flip",
+   "isSpecies": true
+  },
+  "No Reelbugs": {
+   "name": null,
+   "collectible": null,
+   "requiredLure": null,
+   "behaviour": "NoReelbugs",
+   "isSpecies": false
+  },
+  "Pondskater": {
+   "name": "Pondpollo",
+   "collectible": "Reelbug Pondskater",
+   "requiredLure": null,
+   "behaviour": "Flip",
+   "isSpecies": true
+  },
+  "Prawn Baby": {
+   "name": "Squibble",
+   "collectible": "Reelbug Prawn Baby",
+   "requiredLure": null,
+   "behaviour": "Flip",
+   "isSpecies": true
+  },
+  "Pristine Core": {
+   "name": "Pristine Core",
+   "collectible": "Pristine Core",
+   "requiredLure": null,
+   "behaviour": "Item",
+   "isSpecies": false
+  },
+  "Red Crab": {
+   "name": "Red Grendis",
+   "collectible": "Reelbug Red Crab",
+   "requiredLure": null,
+   "behaviour": "Plop",
+   "isSpecies": true
+  },
+  "Redleaf": {
+   "name": "Greyleaf",
+   "collectible": "Reelbug Redleaf",
+   "requiredLure": null,
+   "behaviour": "Flip",
+   "isSpecies": true
+  },
+  "Redwing": {
+   "name": "Whitewing",
+   "collectible": "Reelbug Redwing",
+   "requiredLure": null,
+   "behaviour": "Flop",
+   "isSpecies": true
+  },
+  "Rock": {
+   "name": "Chuttle",
+   "collectible": "Reelbug Rock",
+   "requiredLure": null,
+   "behaviour": "Flip",
+   "isSpecies": true
+  },
+  "Rock Glow": {
+   "name": "Gem Chuttle",
+   "collectible": "Reelbug Rock Glow",
+   "requiredLure": null,
+   "behaviour": "Flop",
+   "isSpecies": true
+  },
+  "Rosary Large": {
+   "name": null,
+   "collectible": null,
+   "requiredLure": null,
+   "behaviour": "Currency",
+   "isSpecies": false
+  },
+  "Rosary Medium": {
+   "name": null,
+   "collectible": null,
+   "requiredLure": null,
+   "behaviour": "Currency",
+   "isSpecies": false
+  },
+  "Rosary Small": {
+   "name": null,
+   "collectible": null,
+   "requiredLure": null,
+   "behaviour": "Currency",
+   "isSpecies": false
+  },
+  "Rosary String Frayed": {
+   "name": "Frayed Rosary String",
+   "collectible": "Rosary_Set_Frayed",
+   "requiredLure": null,
+   "behaviour": "Item",
+   "isSpecies": false
+  },
+  "Rosary String Large": {
+   "name": "Heavy Rosary Necklace",
+   "collectible": "Rosary_Set_Large",
+   "requiredLure": null,
+   "behaviour": "Item",
+   "isSpecies": false
+  },
+  "Rosary String Medium": {
+   "name": "Rosary Necklace",
+   "collectible": "Rosary_Set_Medium",
+   "requiredLure": null,
+   "behaviour": "Item",
+   "isSpecies": false
+  },
+  "Sail": {
+   "name": "Salornia",
+   "collectible": "Reelbug Sail",
+   "requiredLure": null,
+   "behaviour": "Flop",
+   "isSpecies": true
+  },
+  "Scuttler": {
+   "name": "Scutter",
+   "collectible": "Reelbug Scuttler",
+   "requiredLure": null,
+   "behaviour": "Flip",
+   "isSpecies": true
+  },
+  "Sea Crab": {
+   "name": "Sea Criggle",
+   "collectible": "Reelbug Sea Crab",
+   "requiredLure": null,
+   "behaviour": "Plop",
+   "isSpecies": true
+  },
+  "Sea Slug": {
+   "name": "Slig",
+   "collectible": "Reelbug Sea Slug",
+   "requiredLure": null,
+   "behaviour": "Flip",
+   "isSpecies": true
+  },
+  "Seahorse": {
+   "name": "Sorsha",
+   "collectible": "Reelbug Seahorse",
+   "requiredLure": null,
+   "behaviour": "Flop",
+   "isSpecies": true
+  },
+  "Servitor": {
+   "name": "Servitor Lis",
+   "collectible": "Reelbug Servitor",
+   "requiredLure": null,
+   "behaviour": "Flip",
+   "isSpecies": true
+  },
+  "Shard Pouch": {
+   "name": "Shard Bundle",
+   "collectible": "Shard Pouch",
+   "requiredLure": null,
+   "behaviour": "Item",
+   "isSpecies": false
+  },
+  "Shardswimmer": {
+   "name": "Shardfin",
+   "collectible": "Reelbug Shardswimmer",
+   "requiredLure": null,
+   "behaviour": "Flip",
+   "isSpecies": true
+  },
+  "Spindle": {
+   "name": "Spindlefin",
+   "collectible": "Reelbug Spindle",
+   "requiredLure": null,
+   "behaviour": "Flip",
+   "isSpecies": true
+  },
+  "Spindle Gold": {
+   "name": "Gildspindle",
+   "collectible": "Reelbug Gold Spindle",
+   "requiredLure": null,
+   "behaviour": "Flip",
+   "isSpecies": true
+  },
+  "Stick": {
+   "name": "Splinterswim",
+   "collectible": "Reelbug Stick Insect",
+   "requiredLure": null,
+   "behaviour": "Flop",
+   "isSpecies": true
+  },
+  "Swamp Worm": {
+   "name": "Morg",
+   "collectible": "Reelbug Swamp Worm",
+   "requiredLure": null,
+   "behaviour": "Flop",
+   "isSpecies": true
+  },
+  "Tarslug": {
+   "name": "Lavaslig",
+   "collectible": "Reelbug Tar Slug",
+   "requiredLure": null,
+   "behaviour": "Plop",
+   "isSpecies": true
+  },
+  "Urchin": {
+   "name": "Salt Urchin",
+   "collectible": "Reelbug Urchin",
+   "requiredLure": null,
+   "behaviour": "Roll",
+   "isSpecies": true
+  },
+  "White Flit": {
+   "name": "Fleur",
+   "collectible": "Reelbug White Flit",
+   "requiredLure": null,
+   "behaviour": "Flip",
+   "isSpecies": true
+  },
+  "Wispcroak": {
+   "name": "Ooglig",
+   "collectible": "Reelbug Wispcroak",
+   "requiredLure": null,
+   "behaviour": "Plop",
+   "isSpecies": true
+  },
+  "Worm": {
+   "name": "Lydra",
+   "collectible": "Reelbug Worm",
+   "requiredLure": null,
+   "behaviour": "Flop",
+   "isSpecies": true
+  }
+ },
+ "groups": {
+  "Bay Blue Island": [
+   {
+    "reelbug": "Junk Bay Deep Cave 1",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Junk Bay Deep Cave 2",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Blue Prawn",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Blue Tock",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Deep Jelly",
+    "weight": 0.30000001192092896
+   }
+  ],
+  "Bay Blue Island Basement": [
+   {
+    "reelbug": "Junk Bay Deep Cave 1",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Junk Bay Deep Cave 2",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Blue Prawn",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Blue Tock",
+    "weight": 0.25
+   },
+   {
+    "reelbug": "Deep Jelly",
+    "weight": 0.15000000596046448
+   }
+  ],
+  "Bay Blue Island Left": [
+   {
+    "reelbug": "Junk Bay Deep Cave 1",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Junk Bay Deep Cave 2",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Blue Prawn",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Blue Tock",
+    "weight": 0.6000000238418579
+   },
+   {
+    "reelbug": "Deep Jelly",
+    "weight": 0.4000000059604645
+   }
+  ],
+  "Bay Blue Island Right": [
+   {
+    "reelbug": "Junk Bay Deep Cave 1",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Junk Bay Deep Cave 2",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Blue Prawn",
+    "weight": 0.800000011920929
+   },
+   {
+    "reelbug": "Blue Tock",
+    "weight": 0.4000000059604645
+   },
+   {
+    "reelbug": "Deep Jelly",
+    "weight": 0.699999988079071
+   }
+  ],
+  "Bay Clam": [
+   {
+    "reelbug": "Junk Bay 1",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Junk Bay 2",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Urchin",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Sea Crab",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Red Crab",
+    "weight": 0.5
+   }
+  ],
+  "Bay Fort": [
+   {
+    "reelbug": "Junk Bay 1",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Junk Bay 2",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Prawn Baby",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Flit",
+    "weight": 0.6000000238418579
+   },
+   {
+    "reelbug": "Sea Slug",
+    "weight": 0.30000001192092896
+   }
+  ],
+  "Bay Fort Inside": [
+   {
+    "reelbug": "Junk Bay 1",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Junk Bay 2",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Sea Slug",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Prawn Baby",
+    "weight": 1.0
+   }
+  ],
+  "Bay Generic": [
+   {
+    "reelbug": "Junk Bay 1",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Junk Bay 2",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Hermit Basic",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Hermit Point",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Hermit Pod",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Prawn Baby",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Sea Slug",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Seahorse",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Urchin",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Jelly",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Grand Jelly",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Worm",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Flit",
+    "weight": 1.0
+   }
+  ],
+  "Bay Kelp Deep": [
+   {
+    "reelbug": "Junk Bay Deep Cave 1",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Junk Bay Deep Cave 2",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Deep Fly",
+    "weight": 0.800000011920929
+   },
+   {
+    "reelbug": "Grand Jelly",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Deep Worm",
+    "weight": 0.30000001192092896
+   }
+  ],
+  "Bay Kelp Deep Boss": [
+   {
+    "reelbug": "Boss Blue Angel",
+    "weight": 1.0
+   }
+  ],
+  "Bay Kelp East": [
+   {
+    "reelbug": "Junk Bay Kelp Cave 1",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Junk Bay Kelp Cave 2",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Seahorse",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Jelly",
+    "weight": 0.800000011920929
+   },
+   {
+    "reelbug": "Worm",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Kelp Jelly",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Blue Jelly",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Deep Worm",
+    "weight": 0.5
+   }
+  ],
+  "Bay Kelp Entrance": [
+   {
+    "reelbug": "Junk Bay Kelp Cave 1",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Junk Bay Kelp Cave 2",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Seahorse",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Worm",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Sea Slug",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Kelp Jelly",
+    "weight": 0.20000000298023224
+   },
+   {
+    "reelbug": "Blue Jelly",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Deep Worm",
+    "weight": 0.30000001192092896
+   }
+  ],
+  "Bay Kelp Lower": [
+   {
+    "reelbug": "Junk Bay Kelp Cave 1",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Junk Bay Kelp Cave 2",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Seahorse",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Jelly",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Worm",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Kelp Jelly",
+    "weight": 0.4000000059604645
+   },
+   {
+    "reelbug": "Blue Jelly",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Deep Worm",
+    "weight": 0.800000011920929
+   }
+  ],
+  "Bay Kelp Upper": [
+   {
+    "reelbug": "Junk Bay Kelp Cave 1",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Junk Bay Kelp Cave 2",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Seahorse",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Worm",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Jelly",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Kelp Jelly",
+    "weight": 0.4000000059604645
+   },
+   {
+    "reelbug": "Blue Jelly",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Deep Worm",
+    "weight": 0.30000001192092896
+   }
+  ],
+  "Bay Kelp West": [
+   {
+    "reelbug": "Junk Bay Kelp Cave 1",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Junk Bay Kelp Cave 2",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Seahorse",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Worm",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Jelly",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Kelp Jelly",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Blue Jelly",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Deep Worm",
+    "weight": 0.5
+   }
+  ],
+  "Bay Left": [
+   {
+    "reelbug": "Junk Bay 1",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Junk Bay 2",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Sea Slug",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Prawn Baby",
+    "weight": 1.0
+   }
+  ],
+  "Bay Mansion": [
+   {
+    "reelbug": "Junk Bay 1",
+    "weight": 0.20000000298023224
+   },
+   {
+    "reelbug": "Junk Bay 2",
+    "weight": 0.20000000298023224
+   },
+   {
+    "reelbug": "Flit",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Cucumber",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Blue Prawn",
+    "weight": 0.15000000596046448
+   },
+   {
+    "reelbug": "Prawn Baby",
+    "weight": 1.0
+   }
+  ],
+  "Bay Mansion Basement": [
+   {
+    "reelbug": "Junk Bay 1",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Junk Bay 2",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Blue Prawn",
+    "weight": 1.0
+   }
+  ],
+  "Bay Open Sea": [
+   {
+    "reelbug": "Flit",
+    "weight": 1.0
+   }
+  ],
+  "Bay Pillars": [
+   {
+    "reelbug": "Junk Bay 1",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Junk Bay 2",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Spindle",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Cucumber",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Red Crab",
+    "weight": 1.0
+   }
+  ],
+  "Bay Raft": [
+   {
+    "reelbug": "Junk Bay 1",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Junk Bay 2",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Blue Prawn",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Flit",
+    "weight": 0.30000001192092896
+   }
+  ],
+  "Bay Reef Left": [
+   {
+    "reelbug": "Junk Bay 1",
+    "weight": 0.10000000149011612
+   },
+   {
+    "reelbug": "Junk Bay 2",
+    "weight": 0.10000000149011612
+   },
+   {
+    "reelbug": "Hermit Basic",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Hermit Point",
+    "weight": 0.4000000059604645
+   },
+   {
+    "reelbug": "Hermit Pod",
+    "weight": 0.30000001192092896
+   }
+  ],
+  "Bay Reef Mid": [
+   {
+    "reelbug": "Junk Bay 1",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Junk Bay 2",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Hermit Basic",
+    "weight": 0.800000011920929
+   },
+   {
+    "reelbug": "Hermit Point",
+    "weight": 0.800000011920929
+   },
+   {
+    "reelbug": "Hermit Pod",
+    "weight": 0.5
+   }
+  ],
+  "Bay Reef Right": [
+   {
+    "reelbug": "Junk Bay 1",
+    "weight": 0.10000000149011612
+   },
+   {
+    "reelbug": "Junk Bay 2",
+    "weight": 0.10000000149011612
+   },
+   {
+    "reelbug": "Hermit Basic",
+    "weight": 0.4000000059604645
+   },
+   {
+    "reelbug": "Hermit Point",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Hermit Pod",
+    "weight": 0.5
+   }
+  ],
+  "Bay Tavern": [
+   {
+    "reelbug": "Junk Bay 1",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Junk Bay 2",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Sea Slug",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Spindle",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Urchin",
+    "weight": 1.0
+   }
+  ],
+  "Bay Town": [
+   {
+    "reelbug": "Junk Bay 1",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Junk Bay 2",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Sea Slug",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Prawn Baby",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Sea Crab",
+    "weight": 0.5
+   }
+  ],
+  "Bay Treasure Island": [
+   {
+    "reelbug": "Junk Bay 1",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Junk Bay 2",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Blue Prawn",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Red Crab",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Flit",
+    "weight": 0.10000000149011612
+   }
+  ],
+  "Bay Twins": [
+   {
+    "reelbug": "Junk Bay 1",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Junk Bay 2",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Sea Slug",
+    "weight": 0.800000011920929
+   },
+   {
+    "reelbug": "Prawn Baby",
+    "weight": 0.800000011920929
+   },
+   {
+    "reelbug": "Spindle",
+    "weight": 1.0
+   }
+  ],
+  "Bonegrave": [
+   {
+    "reelbug": "Bone Worm Tiny",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Moss",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Dragonfly",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Junk Moss 1",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Rosary String Frayed",
+    "weight": 0.10000000149011612
+   },
+   {
+    "reelbug": "Junk Pilgrim 1",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Junk Pilgrim 2",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Junk Pilgrim 3",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Junk Pilgrim 4",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Rosary Small",
+    "weight": 0.30000001192092896
+   }
+  ],
+  "Citadel Fountain": [
+   {
+    "reelbug": "Junk Citadel 1",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Junk Citadel 2",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Junk Citadel 3",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Rosary Small",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Rosary Large",
+    "weight": 0.10000000149011612
+   },
+   {
+    "reelbug": "Rosary Medium",
+    "weight": 0.30000001192092896
+   }
+  ],
+  "Citadel Junk Only": [
+   {
+    "reelbug": "Junk Citadel 1",
+    "weight": 0.20000000298023224
+   },
+   {
+    "reelbug": "Junk Citadel 2",
+    "weight": 0.20000000298023224
+   },
+   {
+    "reelbug": "Junk Citadel 3",
+    "weight": 0.20000000298023224
+   }
+  ],
+  "Citadel Spa": [
+   {
+    "reelbug": "Junk Citadel 1",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Junk Citadel 2",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Junk Citadel 3",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Rosary Small",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Rosary Large",
+    "weight": 0.10000000149011612
+   },
+   {
+    "reelbug": "Rosary Medium",
+    "weight": 0.5
+   }
+  ],
+  "Citadel Towers High": [
+   {
+    "reelbug": "Spindle Gold",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Angel",
+    "weight": 0.800000011920929
+   },
+   {
+    "reelbug": "Junk Citadel 1",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Junk Citadel 2",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Rosary Large",
+    "weight": 0.20000000298023224
+   },
+   {
+    "reelbug": "Rosary Medium",
+    "weight": 0.6000000238418579
+   },
+   {
+    "reelbug": "Rosary String Medium",
+    "weight": 0.10000000149011612
+   }
+  ],
+  "Citadel Towers Low": [
+   {
+    "reelbug": "Spindle Gold",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Angel",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Junk Citadel 2",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Junk Citadel 3",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Rosary Small",
+    "weight": 0.800000011920929
+   },
+   {
+    "reelbug": "Rosary Large",
+    "weight": 0.20000000298023224
+   },
+   {
+    "reelbug": "Rosary Medium",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Rosary String Frayed",
+    "weight": 0.10000000149011612
+   }
+  ],
+  "Flea Spa": [
+   {
+    "reelbug": "Junk Bell 1",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Junk Bell 2",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Junk Pilgrim 2",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Junk Pilgrim 3",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Rosary Medium",
+    "weight": 0.10000000149011612
+   },
+   {
+    "reelbug": "Rosary Small",
+    "weight": 0.30000001192092896
+   }
+  ],
+  "Greymoor Craw": [
+   {
+    "reelbug": "Junk Grey 1",
+    "weight": 0.10000000149011612
+   },
+   {
+    "reelbug": "Junk Grey 3",
+    "weight": 0.10000000149011612
+   },
+   {
+    "reelbug": "Junk Grey 4",
+    "weight": 0.10000000149011612
+   },
+   {
+    "reelbug": "Junk Grey 5",
+    "weight": 0.10000000149011612
+   },
+   {
+    "reelbug": "Redleaf",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Greyrag",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Chunky",
+    "weight": 1.0
+   }
+  ],
+  "Greymoor Craw Room": [
+   {
+    "reelbug": "Junk Grey 1",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Junk Grey 3",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Junk Grey 5",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Greyrag",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Chunky",
+    "weight": 1.0
+   }
+  ],
+  "Greymoor High": [
+   {
+    "reelbug": "Junk Grey 1",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Junk Grey 2",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Junk Grey 3",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Junk Grey 4",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Redleaf",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Scuttler",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Greyrag",
+    "weight": 1.0
+   }
+  ],
+  "Greymoor Low": [
+   {
+    "reelbug": "Junk Grey 1",
+    "weight": 0.20000000298023224
+   },
+   {
+    "reelbug": "Junk Grey 2",
+    "weight": 0.20000000298023224
+   },
+   {
+    "reelbug": "Junk Grey 4",
+    "weight": 0.20000000298023224
+   },
+   {
+    "reelbug": "Junk Grey 5",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Redleaf",
+    "weight": 0.800000011920929
+   },
+   {
+    "reelbug": "Scuttler",
+    "weight": 0.20000000298023224
+   },
+   {
+    "reelbug": "Greyrag",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Chunky",
+    "weight": 0.10000000149011612
+   }
+  ],
+  "Greymoor Wisp": [
+   {
+    "reelbug": "Scuttler",
+    "weight": 0.800000011920929
+   },
+   {
+    "reelbug": "Wispcroak",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Redleaf",
+    "weight": 0.20000000298023224
+   },
+   {
+    "reelbug": "Junk Grey 5",
+    "weight": 0.30000001192092896
+   }
+  ],
+  "Item Beast Shard": [
+   {
+    "reelbug": "Beast Shard",
+    "weight": 1.0
+   }
+  ],
+  "Item Pristine Core": [
+   {
+    "reelbug": "Pristine Core",
+    "weight": 1.0
+   }
+  ],
+  "Item Rosary String Frayed": [
+   {
+    "reelbug": "Rosary String Frayed",
+    "weight": 1.0
+   }
+  ],
+  "Item Rosary String Large": [
+   {
+    "reelbug": "Rosary String Large",
+    "weight": 1.0
+   }
+  ],
+  "Item Rosary String Medium": [
+   {
+    "reelbug": "Rosary String Medium",
+    "weight": 1.0
+   }
+  ],
+  "Item Shard Pouch": [
+   {
+    "reelbug": "Shard Pouch",
+    "weight": 1.0
+   }
+  ],
+  "Lava": [
+   {
+    "reelbug": "Bone Basic",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Bone Worm",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Bone Worm Tiny",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Bone Urchin",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Tarslug",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Rock",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Rock Glow",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Junk Lava 1",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Junk Lava Rock",
+    "weight": 1.0
+   }
+  ],
+  "Lava Cauldron": [
+   {
+    "reelbug": "Rosary Medium",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Junk Citadel 3",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Junk Citadel Cauldron 1",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Junk Citadel Cauldron 2",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Shardswimmer",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Cauldron Bug",
+    "weight": 0.5
+   }
+  ],
+  "Lava Cauldron Core": [
+   {
+    "reelbug": "Rosary Medium",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Junk Citadel 3",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Junk Citadel Cauldron 1",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Junk Citadel Cauldron 2",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Shardswimmer",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Cauldron Bug",
+    "weight": 1.0
+   }
+  ],
+  "Lava Dock High": [
+   {
+    "reelbug": "Tarslug",
+    "weight": 0.800000011920929
+   },
+   {
+    "reelbug": "Bone Basic",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Bone Worm",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Rock",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Junk Lava 1",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Junk Lava Rock",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Shard Pouch",
+    "weight": 0.10000000149011612
+   }
+  ],
+  "Lava Dock Low": [
+   {
+    "reelbug": "Tarslug",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Rock",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Rock Glow",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Junk Lava 1",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Junk Lava Rock",
+    "weight": 0.5
+   }
+  ],
+  "Lava Dock Mid": [
+   {
+    "reelbug": "Tarslug",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Rock",
+    "weight": 0.800000011920929
+   },
+   {
+    "reelbug": "Rock Glow",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Junk Lava 1",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Junk Lava Rock",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Shard Pouch",
+    "weight": 0.5
+   }
+  ],
+  "Lava Fields Left": [
+   {
+    "reelbug": "Bone Worm Tiny",
+    "weight": 0.4000000059604645
+   },
+   {
+    "reelbug": "Bone Urchin",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Tarslug",
+    "weight": 0.20000000298023224
+   },
+   {
+    "reelbug": "Rock",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Junk Lava 1",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Junk Lava Rock",
+    "weight": 1.0
+   }
+  ],
+  "Lava Fields Right": [
+   {
+    "reelbug": "Bone Worm Tiny",
+    "weight": 0.0
+   },
+   {
+    "reelbug": "Bone Urchin",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Rock",
+    "weight": 0.20000000298023224
+   },
+   {
+    "reelbug": "Junk Lava 1",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Junk Lava Rock",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Shardswimmer",
+    "weight": 1.0
+   }
+  ],
+  "Lava Fields_Mid": [
+   {
+    "reelbug": "Bone Worm Tiny",
+    "weight": 0.0
+   },
+   {
+    "reelbug": "Bone Urchin",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Rock",
+    "weight": 0.20000000298023224
+   },
+   {
+    "reelbug": "Junk Lava 1",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Junk Lava Rock",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Shardswimmer",
+    "weight": 1.0
+   }
+  ],
+  "Lava Marrow Left": [
+   {
+    "reelbug": "Bone Basic",
+    "weight": 0.800000011920929
+   },
+   {
+    "reelbug": "Bone Worm",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Bone Worm Tiny",
+    "weight": 0.4000000059604645
+   },
+   {
+    "reelbug": "Rock",
+    "weight": 0.10000000149011612
+   },
+   {
+    "reelbug": "Junk Lava 1",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Junk Lava Rock",
+    "weight": 0.5
+   }
+  ],
+  "Lava Marrow Right": [
+   {
+    "reelbug": "Bone Basic",
+    "weight": 0.4000000059604645
+   },
+   {
+    "reelbug": "Bone Worm",
+    "weight": 0.800000011920929
+   },
+   {
+    "reelbug": "Bone Worm Tiny",
+    "weight": 0.800000011920929
+   },
+   {
+    "reelbug": "Rock",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Junk Lava 1",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Junk Lava Rock",
+    "weight": 0.800000011920929
+   }
+  ],
+  "Lava Marrow Weave": [
+   {
+    "reelbug": "Bone Worm",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Bone Worm Tiny",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Rock",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Rock Glow",
+    "weight": 0.10000000149011612
+   },
+   {
+    "reelbug": "Junk Lava 1",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Junk Lava Rock",
+    "weight": 0.5
+   }
+  ],
+  "Memorium Shellwood": [
+   {
+    "reelbug": "Stick",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Pondskater",
+    "weight": 0.800000011920929
+   },
+   {
+    "reelbug": "Junk Shellwood 1",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Junk Shellwood 4",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Scuttler",
+    "weight": 0.4000000059604645
+   }
+  ],
+  "Memorium Verdania": [
+   {
+    "reelbug": "Cloverleaf",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Dragonfly",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Junk Moss 1",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Junk Moss 2",
+    "weight": 0.30000001192092896
+   }
+  ],
+  "Moss": [
+   {
+    "reelbug": "Bone Worm Tiny",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Moss",
+    "weight": 0.6000000238418579
+   },
+   {
+    "reelbug": "Dragonfly",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Rosary Small",
+    "weight": 0.20000000298023224
+   },
+   {
+    "reelbug": "Junk Moss 1",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Junk Moss 2",
+    "weight": 0.5
+   }
+  ],
+  "Moss Crawl": [
+   {
+    "reelbug": "Bone Worm Tiny",
+    "weight": 0.800000011920929
+   },
+   {
+    "reelbug": "Moss",
+    "weight": 0.6000000238418579
+   },
+   {
+    "reelbug": "Dragonfly",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Junk Moss 1",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Junk Moss 2",
+    "weight": 0.5
+   }
+  ],
+  "Moss Weave": [
+   {
+    "reelbug": "Bone Worm Tiny",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Moss",
+    "weight": 0.6000000238418579
+   },
+   {
+    "reelbug": "Dragonfly",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Rosary Small",
+    "weight": 0.20000000298023224
+   },
+   {
+    "reelbug": "Junk Moss 1",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Junk Moss 2",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Scuttler",
+    "weight": 0.5
+   }
+  ],
+  "Moss Weave Low": [
+   {
+    "reelbug": "Dragonfly",
+    "weight": 0.800000011920929
+   },
+   {
+    "reelbug": "Junk Moss 1",
+    "weight": 0.20000000298023224
+   },
+   {
+    "reelbug": "Junk Moss 2",
+    "weight": 0.20000000298023224
+   },
+   {
+    "reelbug": "Servitor",
+    "weight": 1.0
+   }
+  ],
+  "No Reelbugs": [
+   {
+    "reelbug": "No Reelbugs",
+    "weight": 1.0
+   }
+  ],
+  "Peak Core": [
+   {
+    "reelbug": "Grand Iceflake",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Iceflake",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Iceshard",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Junk Peak 1",
+    "weight": 0.20000000298023224
+   },
+   {
+    "reelbug": "Junk Peak 2",
+    "weight": 0.20000000298023224
+   }
+  ],
+  "Peak High": [
+   {
+    "reelbug": "Grand Iceflake",
+    "weight": 0.25
+   },
+   {
+    "reelbug": "Iceflake",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Iceshard",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Junk Peak 1",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Junk Peak 2",
+    "weight": 0.5
+   }
+  ],
+  "Peak Low": [
+   {
+    "reelbug": "Iceflake",
+    "weight": 0.20000000298023224
+   },
+   {
+    "reelbug": "Iceshard",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Junk Peak 1",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Junk Peak 2",
+    "weight": 0.5
+   }
+  ],
+  "Peak Mid": [
+   {
+    "reelbug": "Iceflake",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Iceshard",
+    "weight": 0.800000011920929
+   },
+   {
+    "reelbug": "Junk Peak 1",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Junk Peak 2",
+    "weight": 0.5
+   }
+  ],
+  "Shakra Master Cave": [
+   {
+    "reelbug": "Long Kite",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Redwing",
+    "weight": 0.20000000298023224
+   },
+   {
+    "reelbug": "Junk Shakra Master Bead",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Junk Swamp 2",
+    "weight": 0.10000000149011612
+   }
+  ],
+  "Shakra Master Cave Outer": [
+   {
+    "reelbug": "Long Kite",
+    "weight": 0.6000000238418579
+   },
+   {
+    "reelbug": "Redwing",
+    "weight": 0.6000000238418579
+   },
+   {
+    "reelbug": "Junk Shakra Master Bead",
+    "weight": 0.4000000059604645
+   },
+   {
+    "reelbug": "Junk Swamp 2",
+    "weight": 0.10000000149011612
+   }
+  ],
+  "Shellwood High": [
+   {
+    "reelbug": "Stick",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Kite",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Scuttler",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Junk Shellwood 1",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Junk Shellwood 2",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Junk Shellwood 3",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Junk Shellwood 4",
+    "weight": 0.30000001192092896
+   }
+  ],
+  "Shellwood Low": [
+   {
+    "reelbug": "Scuttler",
+    "weight": 0.20000000298023224
+   },
+   {
+    "reelbug": "Stick",
+    "weight": 0.20000000298023224
+   },
+   {
+    "reelbug": "Pondskater",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Kite",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Junk Shellwood 1",
+    "weight": 0.20000000298023224
+   },
+   {
+    "reelbug": "Junk Shellwood 2",
+    "weight": 0.20000000298023224
+   },
+   {
+    "reelbug": "Junk Shellwood 3",
+    "weight": 0.20000000298023224
+   },
+   {
+    "reelbug": "Junk Shellwood 4",
+    "weight": 0.20000000298023224
+   }
+  ],
+  "Shellwood Under": [
+   {
+    "reelbug": "Scuttler",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Stick",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Pondskater",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Junk Shellwood 1",
+    "weight": 0.10000000149011612
+   },
+   {
+    "reelbug": "Junk Shellwood 2",
+    "weight": 0.10000000149011612
+   },
+   {
+    "reelbug": "Junk Shellwood 3",
+    "weight": 0.10000000149011612
+   },
+   {
+    "reelbug": "Junk Shellwood 4",
+    "weight": 0.10000000149011612
+   }
+  ],
+  "Slab": [
+   {
+    "reelbug": "Junk Bell 1",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Junk Bell 2",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Coral Nut",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Scuttler",
+    "weight": 0.5
+   }
+  ],
+  "Sprintmaster Cave": [
+   {
+    "reelbug": "Redwing",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Sail",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Rosary Small",
+    "weight": 0.30000001192092896
+   }
+  ],
+  "Swamp Aqueduct High": [
+   {
+    "reelbug": "Junk Swamp 1",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Junk Swamp 2",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Mosquito Larva Spit",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Swamp Worm",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Gourd",
+    "weight": 0.6000000238418579
+   },
+   {
+    "reelbug": "Goldsack",
+    "weight": 0.10000000149011612
+   }
+  ],
+  "Swamp Aqueduct Low": [
+   {
+    "reelbug": "Junk Swamp 1",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Junk Swamp 2",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Mosquito Larva Spit",
+    "weight": 0.800000011920929
+   },
+   {
+    "reelbug": "Swamp Worm",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Gourd",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Goldsack",
+    "weight": 0.20000000298023224
+   }
+  ],
+  "Swamp Bilewater High": [
+   {
+    "reelbug": "Junk Swamp 1",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Junk Swamp 2",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Junk Swamp 3",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Mosquito Larva",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Swamp Worm",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Goldsack",
+    "weight": 0.4000000059604645
+   }
+  ],
+  "Swamp Bilewater Junk Only": [
+   {
+    "reelbug": "Junk Swamp 1",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Junk Swamp 2",
+    "weight": 0.5
+   }
+  ],
+  "Swamp Bilewater Low": [
+   {
+    "reelbug": "Junk Swamp 1",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Junk Swamp 2",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Junk Swamp 3",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Mosquito Larva",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Mucklip",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Swamp Worm",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Goldsack",
+    "weight": 0.05000000074505806
+   }
+  ],
+  "Swamp Bilewater Pens": [
+   {
+    "reelbug": "Junk Swamp 1",
+    "weight": 0.20000000298023224
+   },
+   {
+    "reelbug": "Junk Swamp 2",
+    "weight": 0.20000000298023224
+   },
+   {
+    "reelbug": "Junk Swamp 3",
+    "weight": 0.20000000298023224
+   },
+   {
+    "reelbug": "Muckbaby",
+    "weight": 1.0
+   }
+  ],
+  "Swamp Bilewater Pens Outer": [
+   {
+    "reelbug": "Junk Swamp 1",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Junk Swamp 2",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Junk Swamp 3",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Mosquito Larva",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Swamp Worm",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Muckbaby",
+    "weight": 0.6000000238418579
+   }
+  ],
+  "Swamp Bilewater Weavehome": [
+   {
+    "reelbug": "Junk Swamp 1",
+    "weight": 0.20000000298023224
+   },
+   {
+    "reelbug": "Junk Swamp 2",
+    "weight": 0.20000000298023224
+   },
+   {
+    "reelbug": "Junk Swamp 3",
+    "weight": 0.20000000298023224
+   },
+   {
+    "reelbug": "Mosquito Larva",
+    "weight": 0.800000011920929
+   },
+   {
+    "reelbug": "Swamp Worm",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Servitor",
+    "weight": 1.0
+   }
+  ],
+  "Swamp Bilewater Weavehome Salt": [
+   {
+    "reelbug": "Junk Swamp 2",
+    "weight": 0.20000000298023224
+   },
+   {
+    "reelbug": "Junk Swamp 3",
+    "weight": 0.20000000298023224
+   },
+   {
+    "reelbug": "Sea Slug",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Prawn Baby",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Servitor",
+    "weight": 0.800000011920929
+   }
+  ],
+  "Swamp Sinners High": [
+   {
+    "reelbug": "Junk Swamp 1",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Junk Swamp 2",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Junk Swamp 3",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Mucklip",
+    "weight": 0.800000011920929
+   },
+   {
+    "reelbug": "Swamp Worm",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Scuttler",
+    "weight": 0.10000000149011612
+   }
+  ],
+  "Swamp Sinners Low": [
+   {
+    "reelbug": "Junk Swamp 1",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Junk Swamp 2",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Junk Swamp 3",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Mucklip",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Swamp Worm",
+    "weight": 0.6000000238418579
+   },
+   {
+    "reelbug": "Scuttler",
+    "weight": 0.20000000298023224
+   }
+  ],
+  "Swamp Sinners Mid": [
+   {
+    "reelbug": "Junk Swamp 1",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Junk Swamp 2",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Junk Swamp 3",
+    "weight": 0.30000001192092896
+   },
+   {
+    "reelbug": "Mucklip",
+    "weight": 0.800000011920929
+   },
+   {
+    "reelbug": "Swamp Worm",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Scuttler",
+    "weight": 0.10000000149011612
+   }
+  ],
+  "Verdania": [
+   {
+    "reelbug": "Cloverleaf",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Dragonfly",
+    "weight": 0.800000011920929
+   },
+   {
+    "reelbug": "Junk Moss 1",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Junk Moss 2",
+    "weight": 0.5
+   }
+  ],
+  "White Lake": [
+   {
+    "reelbug": "White Flit",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Redwing",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Long Kite",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Junk Swamp 2",
+    "weight": 0.20000000298023224
+   }
+  ],
+  "White Lake Descent": [
+   {
+    "reelbug": "White Flit",
+    "weight": 0.5
+   },
+   {
+    "reelbug": "Redwing",
+    "weight": 1.0
+   },
+   {
+    "reelbug": "Long Kite",
+    "weight": 0.800000011920929
+   },
+   {
+    "reelbug": "Junk Swamp 2",
+    "weight": 0.20000000298023224
+   }
+  ]
+ },
+ "spots": [
+  {
+   "key": "Aqueduct_01#0",
+   "scene": "Aqueduct_01",
+   "sourceScene": "Aqueduct_01",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "AQUEDUCT",
+   "group": "Swamp Aqueduct High",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    179.51475350911122,
+    -0.9393616039594002
+   ],
+   "sceneSize": [
+    265,
+    42
+   ],
+   "poolWidth": 278.52836971410943,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Aqueduct_03#0",
+   "scene": "Aqueduct_03",
+   "sourceScene": "Aqueduct_03",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "AQUEDUCT",
+   "group": "Swamp Aqueduct Low",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    134.49062182311172,
+    -0.9393558502197266
+   ],
+   "sceneSize": [
+    261,
+    44
+   ],
+   "poolWidth": 291.3675300812647,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Aqueduct_04#0",
+   "scene": "Aqueduct_04",
+   "sourceScene": "Aqueduct_04",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "AQUEDUCT",
+   "group": "Swamp Aqueduct Low",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    55.888085104659694,
+    4.582381248474121
+   ],
+   "sceneSize": [
+    185,
+    60
+   ],
+   "poolWidth": 116.9438244590583,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Aqueduct_05#0",
+   "scene": "Aqueduct_05",
+   "sourceScene": "Aqueduct_05",
+   "go": "Surface Water Region (1)",
+   "kind": "water",
+   "mapZone": "AQUEDUCT",
+   "group": "Swamp Aqueduct High",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    26.58328467600313,
+    2.5250864028930664
+   ],
+   "sceneSize": [
+    332,
+    100
+   ],
+   "poolWidth": 27.441907170856666,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Aqueduct_05#1",
+   "scene": "Aqueduct_05",
+   "sourceScene": "Aqueduct_05",
+   "go": "Surface Water Region NoFleaGames",
+   "kind": "water",
+   "mapZone": "AQUEDUCT",
+   "group": "White Lake",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    258.5459982426728,
+    1.7039661407470703
+   ],
+   "sceneSize": [
+    332,
+    100
+   ],
+   "poolWidth": 138.9939596146014,
+   "oneOff": null,
+   "variant": {
+    "set": "aqueduct_05",
+    "label": "Before the Flea Festival",
+    "condition": {
+     "kind": "not",
+     "condition": {
+      "kind": "all",
+      "conditions": [
+       {
+        "kind": "playerDataInt",
+        "field": "CaravanTroupeLocation",
+        "op": "==",
+        "value": 3
+       },
+       {
+        "kind": "playerDataBool",
+        "field": "FleaGamesStarted",
+        "equals": true
+       }
+      ]
+     }
+    }
+   }
+  },
+  {
+   "key": "Aqueduct_05_festival#0",
+   "scene": "Aqueduct_05",
+   "sourceScene": "Aqueduct_05_festival",
+   "go": "Surface Water Region NotPlaying",
+   "kind": "water",
+   "mapZone": null,
+   "group": "White Lake",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    258.5460058720673,
+    1.7039661407470703
+   ],
+   "sceneSize": [
+    332,
+    100
+   ],
+   "poolWidth": 138.9939596146014,
+   "oneOff": null,
+   "variant": {
+    "set": "aqueduct_05",
+    "label": "During the Flea Festival",
+    "condition": {
+     "kind": "all",
+     "conditions": [
+      {
+       "kind": "playerDataInt",
+       "field": "CaravanTroupeLocation",
+       "op": "==",
+       "value": 3
+      },
+      {
+       "kind": "playerDataBool",
+       "field": "FleaGamesStarted",
+       "equals": true
+      }
+     ]
+    }
+   }
+  },
+  {
+   "key": "Aqueduct_06#0",
+   "scene": "Aqueduct_06",
+   "sourceScene": "Aqueduct_06",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "AQUEDUCT",
+   "group": "Swamp Aqueduct High",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    120.43983517992274,
+    1.2423810958862305
+   ],
+   "sceneSize": [
+    150,
+    120
+   ],
+   "poolWidth": 59.51995978092509,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Aqueduct_08#0",
+   "scene": "Aqueduct_08",
+   "sourceScene": "Aqueduct_08",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "AQUEDUCT",
+   "group": "Swamp Aqueduct Low",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    21.80164384015916,
+    -1.9776188135147095
+   ],
+   "sceneSize": [
+    60,
+    20
+   ],
+   "poolWidth": 67.06474703203912,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Arborium_05#0",
+   "scene": "Arborium_05",
+   "sourceScene": "Arborium_05",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "CITY_OF_SONG",
+   "group": "Memorium Shellwood",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    103.96942431635398,
+    2.566413402557373
+   ],
+   "sceneSize": [
+    132,
+    29
+   ],
+   "poolWidth": 48.622095799823,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Arborium_05#1",
+   "scene": "Arborium_05",
+   "sourceScene": "Arborium_05",
+   "go": "Surface Water Region (1)",
+   "kind": "water",
+   "mapZone": "CITY_OF_SONG",
+   "group": "Memorium Shellwood",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    22.575746107927444,
+    2.571737289428711
+   ],
+   "sceneSize": [
+    132,
+    29
+   ],
+   "poolWidth": 10.059712297070746,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Arborium_05#2",
+   "scene": "Arborium_05",
+   "sourceScene": "Arborium_05",
+   "go": "Surface Water Region (2)",
+   "kind": "water",
+   "mapZone": "CITY_OF_SONG",
+   "group": "Memorium Shellwood",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    47.845746565691115,
+    2.571737289428711
+   ],
+   "sceneSize": [
+    132,
+    29
+   ],
+   "poolWidth": 10.059712297070746,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Arborium_09#0",
+   "scene": "Arborium_09",
+   "sourceScene": "Arborium_09",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "CITY_OF_SONG",
+   "group": "Memorium Verdania",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    50.83935737533557,
+    76.77568626403809
+   ],
+   "sceneSize": [
+    66,
+    112
+   ],
+   "poolWidth": 25.14936432405966,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bay_01#0",
+   "scene": "Bay_01",
+   "sourceScene": "Bay_01",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "PHARLOOM_BAY",
+   "group": "Bay Town",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    782.1317192882416,
+    2.7505149841308594
+   ],
+   "sceneSize": [
+    300,
+    105
+   ],
+   "poolWidth": 1435.7581058754877,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bay_01#1",
+   "scene": "Bay_01",
+   "sourceScene": "Bay_01",
+   "go": "Surface Water Region (1)",
+   "kind": "water",
+   "mapZone": "PHARLOOM_BAY",
+   "group": "Bay Left",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    -17.228091159377072,
+    2.7505149841308594
+   ],
+   "sceneSize": [
+    300,
+    105
+   ],
+   "poolWidth": 161.62329194908307,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bay_03#0",
+   "scene": "Bay_03",
+   "sourceScene": "Bay_03",
+   "go": "Surface Water Region (1)",
+   "kind": "water",
+   "mapZone": "PHARLOOM_BAY",
+   "group": "Bay Left",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    13.159404775662551,
+    13.712381362915039
+   ],
+   "sceneSize": [
+    29,
+    96
+   ],
+   "poolWidth": 45.06238166507501,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bay_04#0",
+   "scene": "Bay_04",
+   "sourceScene": "Bay_04",
+   "go": "Surface Water Region (1)",
+   "kind": "water",
+   "mapZone": "SWAMP",
+   "group": "Bay Left",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    160.63940813259615,
+    2.9223814010620117
+   ],
+   "sceneSize": [
+    310,
+    25
+   ],
+   "poolWidth": 45.06238166507501,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bay_04#1",
+   "scene": "Bay_04",
+   "sourceScene": "Bay_04",
+   "go": "Surface Water Region (2)",
+   "kind": "water",
+   "mapZone": "SWAMP",
+   "group": "Bay Left",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    239.48406792088645,
+    3.9183812141418457
+   ],
+   "sceneSize": [
+    310,
+    25
+   ],
+   "poolWidth": 23.094471209013136,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bay_04#2",
+   "scene": "Bay_04",
+   "sourceScene": "Bay_04",
+   "go": "Surface Water Region (3)",
+   "kind": "water",
+   "mapZone": "SWAMP",
+   "group": "Swamp Bilewater Low",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    98.00049754082602,
+    0.652381420135498
+   ],
+   "sceneSize": [
+    310,
+    25
+   ],
+   "poolWidth": 19.15151220765688,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bay_04#3",
+   "scene": "Bay_04",
+   "sourceScene": "Bay_04",
+   "go": "Surface Water Region (4)",
+   "kind": "water",
+   "mapZone": "SWAMP",
+   "group": "Swamp Bilewater Low",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    24.22849818169516,
+    0.652381420135498
+   ],
+   "sceneSize": [
+    310,
+    25
+   ],
+   "poolWidth": 19.15151220765688,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bay_05#0",
+   "scene": "Bay_05",
+   "sourceScene": "Bay_05",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "PHARLOOM_BAY",
+   "group": "White Lake Descent",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    31.844361538072917,
+    113.74238395690918
+   ],
+   "sceneSize": [
+    130,
+    148
+   ],
+   "poolWidth": 55.57588757245594,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bay_05#1",
+   "scene": "Bay_05",
+   "sourceScene": "Bay_05",
+   "go": "Surface Water Region (1)",
+   "kind": "water",
+   "mapZone": "PHARLOOM_BAY",
+   "group": "White Lake Descent",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    72.4321193370215,
+    81.21237754821777
+   ],
+   "sceneSize": [
+    130,
+    148
+   ],
+   "poolWidth": 44.80968486177244,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bay_05#2",
+   "scene": "Bay_05",
+   "sourceScene": "Bay_05",
+   "go": "Surface Water Region (2)",
+   "kind": "water",
+   "mapZone": "PHARLOOM_BAY",
+   "group": "White Lake Descent",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    30.357801515153824,
+    54.92238426208496
+   ],
+   "sceneSize": [
+    130,
+    148
+   ],
+   "poolWidth": 19.60423742985654,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bay_05#3",
+   "scene": "Bay_05",
+   "sourceScene": "Bay_05",
+   "go": "Surface Water Region (3)",
+   "kind": "water",
+   "mapZone": "PHARLOOM_BAY",
+   "group": "White Lake Descent",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    6.314434532656378,
+    49.67238426208496
+   ],
+   "sceneSize": [
+    130,
+    148
+   ],
+   "poolWidth": 13.968018941649461,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bay_05#4",
+   "scene": "Bay_05",
+   "sourceScene": "Bay_05",
+   "go": "Surface Water Region (4)",
+   "kind": "water",
+   "mapZone": "PHARLOOM_BAY",
+   "group": "White Lake Descent",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    59.67443466617078,
+    52.06237983703613
+   ],
+   "sceneSize": [
+    130,
+    148
+   ],
+   "poolWidth": 13.968018941649461,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bay_05#5",
+   "scene": "Bay_05",
+   "sourceScene": "Bay_05",
+   "go": "Surface Water Region (5)",
+   "kind": "water",
+   "mapZone": "PHARLOOM_BAY",
+   "group": "White Lake Descent",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    107.0099200046327,
+    52.55238151550293
+   ],
+   "sceneSize": [
+    130,
+    148
+   ],
+   "poolWidth": 10.01332402395667,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bay_06#0",
+   "scene": "Bay_06",
+   "sourceScene": "Bay_06",
+   "go": "Surface Water Region (1)",
+   "kind": "water",
+   "mapZone": "PHARLOOM_BAY",
+   "group": "Swamp Bilewater Pens Outer",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    41.68384026655076,
+    3.5297484397888184
+   ],
+   "sceneSize": [
+    90,
+    90
+   ],
+   "poolWidth": 67.06474703203912,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bay_Cave_01#0",
+   "scene": "Bay_Cave_01",
+   "sourceScene": "Bay_Cave_01",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "KELP_FOREST",
+   "group": "Bay Kelp Entrance",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    19.037765502929688,
+    24.441558837890625
+   ],
+   "sceneSize": [
+    150,
+    60
+   ],
+   "poolWidth": 40.645301818847656,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bay_Cave_01#1",
+   "scene": "Bay_Cave_01",
+   "sourceScene": "Bay_Cave_01",
+   "go": "Surface Water Region (2)",
+   "kind": "water",
+   "mapZone": "KELP_FOREST",
+   "group": "Bay Kelp Upper",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    101.38229370117188,
+    23.23408317565918
+   ],
+   "sceneSize": [
+    150,
+    60
+   ],
+   "poolWidth": 40.645301818847656,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bay_Cave_02#0",
+   "scene": "Bay_Cave_02",
+   "sourceScene": "Bay_Cave_02",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "KELP_FOREST",
+   "group": "Bay Kelp East",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    114.6846466196912,
+    4.352372169494629
+   ],
+   "sceneSize": [
+    220,
+    44
+   ],
+   "poolWidth": 109.19464317595157,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bay_Cave_03#0",
+   "scene": "Bay_Cave_03",
+   "sourceScene": "Bay_Cave_03",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "KELP_FOREST",
+   "group": "Bay Kelp West",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    136.2166994804693,
+    -1.287618637084961
+   ],
+   "sceneSize": [
+    185,
+    26
+   ],
+   "poolWidth": 28.983259311462007,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bay_Cave_03#1",
+   "scene": "Bay_Cave_03",
+   "sourceScene": "Bay_Cave_03",
+   "go": "Surface Water Region (1)",
+   "kind": "water",
+   "mapZone": "KELP_FOREST",
+   "group": "Bay Kelp West",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    64.41280153483967,
+    0.48238086700439453
+   ],
+   "sceneSize": [
+    185,
+    26
+   ],
+   "poolWidth": 54.660615709915874,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bay_Cave_04#0",
+   "scene": "Bay_Cave_04",
+   "sourceScene": "Bay_Cave_04",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "KELP_FOREST",
+   "group": "Bay Kelp Upper",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    149.32247308180195,
+    -1.9276187419891357
+   ],
+   "sceneSize": [
+    190,
+    40
+   ],
+   "poolWidth": 72.95176417823222,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bay_Cave_05#0",
+   "scene": "Bay_Cave_05",
+   "sourceScene": "Bay_Cave_05",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "KELP_FOREST",
+   "group": "Bay Kelp Upper",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    82.31473362499946,
+    9.612380981445312
+   ],
+   "sceneSize": [
+    194,
+    68
+   ],
+   "poolWidth": 28.983259311462007,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bay_Cave_05#1",
+   "scene": "Bay_Cave_05",
+   "sourceScene": "Bay_Cave_05",
+   "go": "Surface Water Region (2)",
+   "kind": "water",
+   "mapZone": "KELP_FOREST",
+   "group": "Bay Kelp Upper",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    51.12473499829048,
+    20.48238182067871
+   ],
+   "sceneSize": [
+    194,
+    68
+   ],
+   "poolWidth": 28.983259311462007,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bay_Cave_05#2",
+   "scene": "Bay_Cave_05",
+   "sourceScene": "Bay_Cave_05",
+   "go": "Surface Water Region (3)",
+   "kind": "water",
+   "mapZone": "KELP_FOREST",
+   "group": "Bay Kelp Upper",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    18.524276227125483,
+    37.242380142211914
+   ],
+   "sceneSize": [
+    194,
+    68
+   ],
+   "poolWidth": 17.75224720648066,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bay_Cave_05#3",
+   "scene": "Bay_Cave_05",
+   "sourceScene": "Bay_Cave_05",
+   "go": "Surface Water Region (4)",
+   "kind": "water",
+   "mapZone": "KELP_FOREST",
+   "group": "Bay Kelp Upper",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    167.52476901043883,
+    17.792383193969727
+   ],
+   "sceneSize": [
+    194,
+    68
+   ],
+   "poolWidth": 49.45268155172471,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bay_Cave_06#0",
+   "scene": "Bay_Cave_06",
+   "sourceScene": "Bay_Cave_06",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "KELP_FOREST",
+   "group": "Bay Kelp West",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    31.133275979094833,
+    -1.2523813620209694
+   ],
+   "sceneSize": [
+    80,
+    156
+   ],
+   "poolWidth": 54.597321587975784,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bay_Cave_07#0",
+   "scene": "Bay_Cave_07",
+   "sourceScene": "Bay_Cave_07",
+   "go": "Surface Water Region (1)",
+   "kind": "water",
+   "mapZone": "KELP_FOREST",
+   "group": "Bay Kelp Lower",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    87.00851664472066,
+    0.7088680267333984
+   ],
+   "sceneSize": [
+    126,
+    57
+   ],
+   "poolWidth": 50.788205452261536,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bay_Cave_07#1",
+   "scene": "Bay_Cave_07",
+   "sourceScene": "Bay_Cave_07",
+   "go": "Surface Water Region (1)",
+   "kind": "water",
+   "mapZone": "KELP_FOREST",
+   "group": "Bay Kelp Lower",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    124.61286702227153,
+    33.56238102912903
+   ],
+   "sceneSize": [
+    126,
+    57
+   ],
+   "poolWidth": 50.788205452261536,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bay_Cave_08#0",
+   "scene": "Bay_Cave_08",
+   "sourceScene": "Bay_Cave_08",
+   "go": "Surface Water Region (1)",
+   "kind": "water",
+   "mapZone": "KELP_FOREST",
+   "group": "Bay Kelp West",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    102.96473666597748,
+    8.224915027618408
+   ],
+   "sceneSize": [
+    148,
+    38
+   ],
+   "poolWidth": 64.15185516018931,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bay_Cave_08#1",
+   "scene": "Bay_Cave_08",
+   "sourceScene": "Bay_Cave_08",
+   "go": "Surface Water Region (1)",
+   "kind": "water",
+   "mapZone": "KELP_FOREST",
+   "group": "Bay Kelp West",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    5.697426285998533,
+    8.224915027618408
+   ],
+   "sceneSize": [
+    148,
+    38
+   ],
+   "poolWidth": 59.67613898463695,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bay_Cave_10#0",
+   "scene": "Bay_Cave_10",
+   "sourceScene": "Bay_Cave_10",
+   "go": "Surface Water Region Boss",
+   "kind": "water",
+   "mapZone": "KELP_FOREST",
+   "group": "Bay Kelp Deep Boss",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    38.22472033429585,
+    4.257381439208984
+   ],
+   "sceneSize": [
+    120,
+    120
+   ],
+   "poolWidth": 50.788205452261536,
+   "oneOff": null,
+   "variant": {
+    "set": "bay_cave_10",
+    "label": "Before the Plasmidia fight, the Lifeblood Lure on the left of the pool hooks Plasmidia",
+    "condition": {
+     "kind": "all",
+     "conditions": [
+      {
+       "kind": "playerDataBool",
+       "field": "encounteredBlueAngel",
+       "equals": false
+      },
+      {
+       "kind": "playerDataBool",
+       "field": "defeatedBlueAngel",
+       "equals": false
+      }
+     ]
+    },
+    "lure": "Lifeblood",
+    "attachTo": "Bay_Cave_10#1"
+   }
+  },
+  {
+   "key": "Bay_Cave_10#1",
+   "scene": "Bay_Cave_10",
+   "sourceScene": "Bay_Cave_10",
+   "go": "Surface Water Region Normal",
+   "kind": "water",
+   "mapZone": "KELP_FOREST",
+   "group": "Bay Kelp Deep",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    38.22472033429585,
+    4.257381439208984
+   ],
+   "sceneSize": [
+    120,
+    120
+   ],
+   "poolWidth": 50.788205452261536,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bay_Cave_11#0",
+   "scene": "Bay_Cave_11",
+   "sourceScene": "Bay_Cave_11",
+   "go": "Surface Water Region (1)",
+   "kind": "water",
+   "mapZone": "KELP_FOREST",
+   "group": "Bay Kelp East",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    33.36134222714554,
+    1.5623817443847656
+   ],
+   "sceneSize": [
+    190,
+    70
+   ],
+   "poolWidth": 29.707839643490388,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bay_Cave_11#1",
+   "scene": "Bay_Cave_11",
+   "sourceScene": "Bay_Cave_11",
+   "go": "Surface Water Region (5)",
+   "kind": "water",
+   "mapZone": "KELP_FOREST",
+   "group": "Bay Kelp East",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    65.74923671670604,
+    33.60238075256348
+   ],
+   "sceneSize": [
+    190,
+    70
+   ],
+   "poolWidth": 20.052494076387575,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bay_Cave_11#2",
+   "scene": "Bay_Cave_11",
+   "sourceScene": "Bay_Cave_11",
+   "go": "Surface Water Region (6)",
+   "kind": "water",
+   "mapZone": "KELP_FOREST",
+   "group": "Bay Kelp East",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    97.29895170906184,
+    41.35238075256348
+   ],
+   "sceneSize": [
+    190,
+    70
+   ],
+   "poolWidth": 33.66795947745641,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bay_Cave_11#3",
+   "scene": "Bay_Cave_11",
+   "sourceScene": "Bay_Cave_11",
+   "go": "Surface Water Region (7)",
+   "kind": "water",
+   "mapZone": "KELP_FOREST",
+   "group": "Bay Kelp East",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    6.100237830804872,
+    26.422380447387695
+   ],
+   "sceneSize": [
+    190,
+    70
+   ],
+   "poolWidth": 12.031496445832545,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bay_Cave_12#0",
+   "scene": "Bay_Cave_12",
+   "sourceScene": "Bay_Cave_12",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "KELP_FOREST",
+   "group": "Bay Kelp Lower",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    26.28479627406523,
+    4.6123809814453125
+   ],
+   "sceneSize": [
+    64,
+    145
+   ],
+   "poolWidth": 47.78363159409946,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bay_Cave_12#1",
+   "scene": "Bay_Cave_12",
+   "sourceScene": "Bay_Cave_12",
+   "go": "Surface Water Region (1)",
+   "kind": "water",
+   "mapZone": "KELP_FOREST",
+   "group": "Bay Kelp Lower",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    46.97604369213241,
+    53.112382888793945
+   ],
+   "sceneSize": [
+    64,
+    145
+   ],
+   "poolWidth": 31.738784875379224,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bay_Cave_12#2",
+   "scene": "Bay_Cave_12",
+   "sourceScene": "Bay_Cave_12",
+   "go": "Surface Water Region (2)",
+   "kind": "water",
+   "mapZone": "KELP_FOREST",
+   "group": "Bay Kelp Lower",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    9.383522982845989,
+    94.62238121032715
+   ],
+   "sceneSize": [
+    64,
+    145
+   ],
+   "poolWidth": 15.869392437689612,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bay_Cave_12#3",
+   "scene": "Bay_Cave_12",
+   "sourceScene": "Bay_Cave_12",
+   "go": "Surface Water Region (3)",
+   "kind": "water",
+   "mapZone": "KELP_FOREST",
+   "group": "Bay Kelp Lower",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    3.171217247747336,
+    29.282381057739258
+   ],
+   "sceneSize": [
+    64,
+    145
+   ],
+   "poolWidth": 37.03231363750001,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bay_Cave_Sub#0",
+   "scene": "Bay_Cave_Sub",
+   "sourceScene": "Bay_Cave_Sub",
+   "go": "Surface Water Region (1)",
+   "kind": "water",
+   "mapZone": "KELP_FOREST",
+   "group": "Bay Kelp Lower",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    16.692827557806595,
+    5.168867588043213
+   ],
+   "sceneSize": [
+    140,
+    45
+   ],
+   "poolWidth": 50.788205452261536,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bay_Fort_01#0",
+   "scene": "Bay_Fort_01",
+   "sourceScene": "Bay_Fort_01",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "BAY_FORT",
+   "group": "Bay Fort",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    208.98750755446963,
+    1.2505149841308594
+   ],
+   "sceneSize": [
+    400,
+    55
+   ],
+   "poolWidth": 5251.9732227035565,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bay_Fort_02#0",
+   "scene": "Bay_Fort_02",
+   "sourceScene": "Bay_Fort_02",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "BAY_FORT",
+   "group": "Bay Fort Inside",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    28.171644679392557,
+    7.912381172180176
+   ],
+   "sceneSize": [
+    55,
+    148
+   ],
+   "poolWidth": 67.06474703203912,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bay_Fort_07#0",
+   "scene": "Bay_Fort_07",
+   "sourceScene": "Bay_Fort_07",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "BAY_FORT",
+   "group": "Bay Fort",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    208.98750755446963,
+    1.2505149841308594
+   ],
+   "sceneSize": [
+    600,
+    70
+   ],
+   "poolWidth": 5251.9732227035565,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bay_Island#0",
+   "scene": "Bay_Island",
+   "sourceScene": "Bay_Island",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "UNDERSEA",
+   "group": "Bay Blue Island Left",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    -434.376262683596,
+    1.2505149841308594
+   ],
+   "sceneSize": [
+    630,
+    198
+   ],
+   "poolWidth": 1342.9541449537792,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bay_Island#1",
+   "scene": "Bay_Island",
+   "sourceScene": "Bay_Island",
+   "go": "Surface Water Region (1)",
+   "kind": "water",
+   "mapZone": "UNDERSEA",
+   "group": "Bay Blue Island",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    1241.7749945819378,
+    1.2505149841308594
+   ],
+   "sceneSize": [
+    630,
+    198
+   ],
+   "poolWidth": 1736.8721845597029,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bay_Island#2",
+   "scene": "Bay_Island",
+   "sourceScene": "Bay_Island",
+   "go": "Surface Water Region (2)",
+   "kind": "water",
+   "mapZone": "UNDERSEA",
+   "group": "Bay Blue Island Right",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    287.0531927008333,
+    1.2505149841308594
+   ],
+   "sceneSize": [
+    630,
+    198
+   ],
+   "poolWidth": 38.345391697120704,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bay_Island_Basement#0",
+   "scene": "Bay_Island_Basement",
+   "sourceScene": "Bay_Island_Basement",
+   "go": "Surface Water Region (3)",
+   "kind": "water",
+   "mapZone": "UNDERSEA",
+   "group": "Bay Blue Island Basement",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    312.5991043975373,
+    1.798940658569336
+   ],
+   "sceneSize": [
+    360,
+    264
+   ],
+   "poolWidth": 87.89652727248176,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bay_Island_Basement_03#0",
+   "scene": "Bay_Island_Basement_03",
+   "sourceScene": "Bay_Island_Basement_03",
+   "go": "Surface Water Region (1)",
+   "kind": "water",
+   "mapZone": "UNDERSEA",
+   "group": "Bay Blue Island Basement",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    283.13075254701835,
+    1.798940658569336
+   ],
+   "sceneSize": [
+    300,
+    76
+   ],
+   "poolWidth": 376.7047905672298,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bay_Island_Basement_03#1",
+   "scene": "Bay_Island_Basement_03",
+   "sourceScene": "Bay_Island_Basement_03",
+   "go": "Surface Water Region (2)",
+   "kind": "water",
+   "mapZone": "UNDERSEA",
+   "group": "Bay Blue Island Basement",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    -133.26924134946603,
+    1.798940658569336
+   ],
+   "sceneSize": [
+    300,
+    76
+   ],
+   "poolWidth": 376.7047905672298,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bay_Island_Clam#0",
+   "scene": "Bay_Island_Clam",
+   "sourceScene": "Bay_Island_Clam",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "UNDERSEA",
+   "group": "Bay Clam",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    208.98750755446963,
+    1.2505149841308594
+   ],
+   "sceneSize": [
+    600,
+    250
+   ],
+   "poolWidth": 5251.9732227035565,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bay_Island_Pillars#0",
+   "scene": "Bay_Island_Pillars",
+   "sourceScene": "Bay_Island_Pillars",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "UNDERSEA",
+   "group": "Bay Pillars",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    226.8875071729999,
+    1.8505150079727173
+   ],
+   "sceneSize": [
+    400,
+    220
+   ],
+   "poolWidth": 5251.9732227035565,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bay_Island_Tavern#0",
+   "scene": "Bay_Island_Tavern",
+   "sourceScene": "Bay_Island_Tavern",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "UNDERSEA",
+   "group": "Bay Tavern",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    208.98750755446963,
+    1.2505149841308594
+   ],
+   "sceneSize": [
+    600,
+    150
+   ],
+   "poolWidth": 5251.9732227035565,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bay_Island_Test#0",
+   "scene": "Bay_Island_Test",
+   "sourceScene": "Bay_Island_Test",
+   "go": "Surface Water Region Left",
+   "kind": "water",
+   "mapZone": "UNDERSEA",
+   "group": "Bay Reef Left",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    -657.3797344379127,
+    1.2505149841308594
+   ],
+   "sceneSize": [
+    1024,
+    150
+   ],
+   "poolWidth": 1895.4543545711786,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bay_Island_Test#1",
+   "scene": "Bay_Island_Test",
+   "sourceScene": "Bay_Island_Test",
+   "go": "Surface Water Region Mid",
+   "kind": "water",
+   "mapZone": "UNDERSEA",
+   "group": "Bay Reef Mid",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    444.83245118099876,
+    1.2505149841308594
+   ],
+   "sceneSize": [
+    1024,
+    150
+   ],
+   "poolWidth": 305.5730897354697,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bay_Island_Test#2",
+   "scene": "Bay_Island_Test",
+   "sourceScene": "Bay_Island_Test",
+   "go": "Surface Water Region Right",
+   "kind": "water",
+   "mapZone": "UNDERSEA",
+   "group": "Bay Reef Right",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    1432.7021086360328,
+    1.2505149841308594
+   ],
+   "sceneSize": [
+    1024,
+    150
+   ],
+   "poolWidth": 1416.1739558379631,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bay_Island_Twins#0",
+   "scene": "Bay_Island_Twins",
+   "sourceScene": "Bay_Island_Twins",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "UNDERSEA",
+   "group": "Bay Twins",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    208.98750755446963,
+    1.2505149841308594
+   ],
+   "sceneSize": [
+    600,
+    140
+   ],
+   "poolWidth": 5251.9732227035565,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bay_Mansion#0",
+   "scene": "Bay_Mansion",
+   "sourceScene": "Bay_Mansion",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "UNDERSEA",
+   "group": "Bay Mansion",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    208.98750755446963,
+    1.2505149841308594
+   ],
+   "sceneSize": [
+    600,
+    150
+   ],
+   "poolWidth": 5251.9732227035565,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bay_Mansion_Basement#0",
+   "scene": "Bay_Mansion_Basement",
+   "sourceScene": "Bay_Mansion_Basement",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "UNDERSEA",
+   "group": "Bay Mansion Basement",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    23.23509979248047,
+    12.424460649490356
+   ],
+   "sceneSize": [
+    120,
+    60
+   ],
+   "poolWidth": 40.645301818847656,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bay_Mansion_Basement#1",
+   "scene": "Bay_Mansion_Basement",
+   "sourceScene": "Bay_Mansion_Basement",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "UNDERSEA",
+   "group": "Bay Mansion Basement",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    86.71930694580078,
+    12.424460649490356
+   ],
+   "sceneSize": [
+    120,
+    60
+   ],
+   "poolWidth": 40.645301818847656,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bay_Open_Sea#0",
+   "scene": "Bay_Open_Sea",
+   "sourceScene": "Bay_Open_Sea",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "UNDERSEA",
+   "group": "Bay Open Sea",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    208.98750755446963,
+    1.2505149841308594
+   ],
+   "sceneSize": [
+    600,
+    140
+   ],
+   "poolWidth": 5251.9732227035565,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bay_Pirate_Intro#0",
+   "scene": "Bay_Pirate_Intro",
+   "sourceScene": "Bay_Pirate_Intro",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "PHARLOOM_BAY",
+   "group": "Bay Generic",
+   "groupIsZoneFallback": true,
+   "anchor": [
+    440.33044815063477,
+    1.2505149841308594
+   ],
+   "sceneSize": [
+    150,
+    150
+   ],
+   "poolWidth": 1798.5546054840088,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bay_Raft#0",
+   "scene": "Bay_Raft",
+   "sourceScene": "Bay_Raft",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "UNDERSEA",
+   "group": "Bay Raft",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    208.98750755446963,
+    1.2505149841308594
+   ],
+   "sceneSize": [
+    600,
+    140
+   ],
+   "poolWidth": 5251.9732227035565,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bay_Treasure_Island#0",
+   "scene": "Bay_Treasure_Island",
+   "sourceScene": "Bay_Treasure_Island",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "UNDERSEA",
+   "group": "Bay Treasure Island",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    208.98750755446963,
+    49.86051559448242
+   ],
+   "sceneSize": [
+    600,
+    200
+   ],
+   "poolWidth": 5251.9732227035565,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Belltown_Room_Spare#0",
+   "scene": "Belltown_Room_Spare",
+   "sourceScene": "Belltown_Room_Spare",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "BELLTOWN",
+   "group": "No Reelbugs",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    22.184509371745094,
+    11.914835631847382
+   ],
+   "sceneSize": [
+    55,
+    26
+   ],
+   "poolWidth": 2.7310456065219455,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bone_02#0",
+   "scene": "Bone_02",
+   "sourceScene": "Bone_02",
+   "go": "Lava Box",
+   "kind": "lava",
+   "mapZone": "PATH_OF_BONE",
+   "group": "Lava Marrow Left",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    80.39546966552734,
+    -0.13098692893981934
+   ],
+   "sceneSize": [
+    155,
+    46
+   ],
+   "poolWidth": 134.7422637939453,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bone_09#0",
+   "scene": "Bone_09",
+   "sourceScene": "Bone_09",
+   "go": "Lava Box",
+   "kind": "lava",
+   "mapZone": "PATH_OF_BONE",
+   "group": "Lava Marrow Right",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    95.4554672241211,
+    -2.3709869384765625
+   ],
+   "sceneSize": [
+    164,
+    45
+   ],
+   "poolWidth": 134.7422637939453,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bone_16#0",
+   "scene": "Bone_16",
+   "sourceScene": "Bone_16",
+   "go": "Lava Box",
+   "kind": "lava",
+   "mapZone": "PATH_OF_BONE",
+   "group": "Lava Marrow Left",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    77.23546600341797,
+    4.799013137817383
+   ],
+   "sceneSize": [
+    135,
+    75
+   ],
+   "poolWidth": 134.7422637939453,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bone_East_01#0",
+   "scene": "Bone_East_01",
+   "sourceScene": "Bone_East_01",
+   "go": "Lava Box",
+   "kind": "lava",
+   "mapZone": "DOCKS",
+   "group": "Lava Dock High",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    36.20440101623535,
+    -0.02098703384399414
+   ],
+   "sceneSize": [
+    47,
+    83
+   ],
+   "poolWidth": 134.7422637939453,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bone_East_02#0",
+   "scene": "Bone_East_02",
+   "sourceScene": "Bone_East_02",
+   "go": "Lava Box",
+   "kind": "lava",
+   "mapZone": "WILDS",
+   "group": "Lava Fields Left",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    161.55432891845703,
+    -1.7509870529174805
+   ],
+   "sceneSize": [
+    162,
+    35
+   ],
+   "poolWidth": 339.66363525390625,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bone_East_02b#0",
+   "scene": "Bone_East_02b",
+   "sourceScene": "Bone_East_02b",
+   "go": "Lava Box",
+   "kind": "lava",
+   "mapZone": "WILDS",
+   "group": "Lava Fields Left",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    157.78314971923828,
+    -2.19098699092865
+   ],
+   "sceneSize": [
+    330,
+    35
+   ],
+   "poolWidth": 332.12127685546875,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bone_East_07#0",
+   "scene": "Bone_East_07",
+   "sourceScene": "Bone_East_07",
+   "go": "Lava Box",
+   "kind": "lava",
+   "mapZone": "WILDS",
+   "group": "Lava Fields Left",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    33.92583084106445,
+    1.1290130615234375
+   ],
+   "sceneSize": [
+    40,
+    190
+   ],
+   "poolWidth": 134.7422637939453,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bone_East_08#0",
+   "scene": "Bone_East_08",
+   "sourceScene": "Bone_East_08",
+   "go": "Lava Box",
+   "kind": "lava",
+   "mapZone": "WILDS",
+   "group": "Lava Fields_Mid",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    79.89878771411259,
+    1.1290130615234375
+   ],
+   "sceneSize": [
+    150,
+    50
+   ],
+   "poolWidth": 154.9536001505312,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bone_East_09#0",
+   "scene": "Bone_East_09",
+   "sourceScene": "Bone_East_09",
+   "go": "Lava Box",
+   "kind": "lava",
+   "mapZone": "WILDS",
+   "group": "Lava Fields_Mid",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    54.010128021240234,
+    0.05901312828063965
+   ],
+   "sceneSize": [
+    100,
+    97
+   ],
+   "poolWidth": 134.7422637939453,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bone_East_12#0",
+   "scene": "Bone_East_12",
+   "sourceScene": "Bone_East_12",
+   "go": "Lava Box",
+   "kind": "lava",
+   "mapZone": "DOCKS",
+   "group": "Lava Dock High",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    95.05006408691406,
+    -0.460986852645874
+   ],
+   "sceneSize": [
+    180,
+    32
+   ],
+   "poolWidth": 48.678741455078125,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bone_East_14#0",
+   "scene": "Bone_East_14",
+   "sourceScene": "Bone_East_14",
+   "go": "Lava Box",
+   "kind": "lava",
+   "mapZone": "WILDS",
+   "group": "Lava Fields Right",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    187.4721074881345,
+    2.0690131187438965
+   ],
+   "sceneSize": [
+    140,
+    80
+   ],
+   "poolWidth": 385.35813793197303,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bone_East_14b#0",
+   "scene": "Bone_East_14b",
+   "sourceScene": "Bone_East_14b",
+   "go": "Lava Box",
+   "kind": "lava",
+   "mapZone": "WILDS",
+   "group": "Lava Fields Right",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    47.57211073062717,
+    1.2490129470825195
+   ],
+   "sceneSize": [
+    309,
+    75
+   ],
+   "poolWidth": 385.35813793197303,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bone_East_14b#1",
+   "scene": "Bone_East_14b",
+   "sourceScene": "Bone_East_14b",
+   "go": "Lava Box (1)",
+   "kind": "lava",
+   "mapZone": "WILDS",
+   "group": "Lava Fields Right",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    448.97212274692356,
+    1.2490129470825195
+   ],
+   "sceneSize": [
+    309,
+    75
+   ],
+   "poolWidth": 385.35813793197303,
+   "oneOff": {
+    "group": "Item Beast Shard",
+    "chance": 20.0,
+    "boolId": "Lava Box (1)",
+    "boolScene": "Bone_East_14b"
+   },
+   "variant": null
+  },
+  {
+   "key": "Bone_East_LavaChallenge#0",
+   "scene": "Bone_East_LavaChallenge",
+   "sourceScene": "Bone_East_LavaChallenge",
+   "go": "Lava Box",
+   "kind": "lava",
+   "mapZone": "WILDS",
+   "group": "Lava",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    47.325467109680176,
+    -1.5209868550300598
+   ],
+   "sceneSize": [
+    29,
+    289
+   ],
+   "poolWidth": 134.7422637939453,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Bone_East_LavaChallenge#1",
+   "scene": "Bone_East_LavaChallenge",
+   "sourceScene": "Bone_East_LavaChallenge",
+   "go": "Lava Box",
+   "kind": "lava",
+   "mapZone": "WILDS",
+   "group": "Lava",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    32.455467224121094,
+    -1.4209990501403809
+   ],
+   "sceneSize": [
+    29,
+    289
+   ],
+   "poolWidth": 134.7422637939453,
+   "oneOff": null,
+   "variant": {
+    "set": "bone_east_lavachallenge",
+    "label": "Only during the lava challenge's rising lava",
+    "condition": {
+     "kind": "never"
+    }
+   }
+  },
+  {
+   "key": "Bonegrave#0",
+   "scene": "Bonegrave",
+   "sourceScene": "Bonegrave",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "BONETOWN",
+   "group": "Bonegrave",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    260.61756776176117,
+    1.6123809814453125
+   ],
+   "sceneSize": [
+    315,
+    82
+   ],
+   "poolWidth": 33.84673884393305,
+   "oneOff": {
+    "group": "Item Rosary String Frayed",
+    "chance": 20.0,
+    "boolId": "Surface Water Region",
+    "boolScene": "Bonegrave"
+   },
+   "variant": null
+  },
+  {
+   "key": "Clover_01#0",
+   "scene": "Clover_01",
+   "sourceScene": "Clover_01",
+   "go": "Surface Water Region (2)",
+   "kind": "water",
+   "mapZone": "CLOVER",
+   "group": "Verdania",
+   "groupIsZoneFallback": true,
+   "anchor": [
+    156.5188130591614,
+    1.2823810577392578
+   ],
+   "sceneSize": [
+    175,
+    22
+   ],
+   "poolWidth": 27.936643545493098,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Clover_01b#0",
+   "scene": "Clover_01b",
+   "sourceScene": "Clover_01b",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "CLOVER",
+   "group": "Verdania",
+   "groupIsZoneFallback": true,
+   "anchor": [
+    89.5188130591614,
+    -0.5176188945770264
+   ],
+   "sceneSize": [
+    175,
+    21
+   ],
+   "poolWidth": 27.936643545493098,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Clover_01b#1",
+   "scene": "Clover_01b",
+   "sourceScene": "Clover_01b",
+   "go": "Surface Water Region (1)",
+   "kind": "water",
+   "mapZone": "CLOVER",
+   "group": "Verdania",
+   "groupIsZoneFallback": true,
+   "anchor": [
+    156.5188130591614,
+    1.2823810577392578
+   ],
+   "sceneSize": [
+    175,
+    21
+   ],
+   "poolWidth": 27.936643545493098,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Clover_02c#0",
+   "scene": "Clover_02c",
+   "sourceScene": "Clover_02c",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "CLOVER",
+   "group": "Verdania",
+   "groupIsZoneFallback": true,
+   "anchor": [
+    170.32044791050976,
+    37.38237953186035
+   ],
+   "sceneSize": [
+    209,
+    75
+   ],
+   "poolWidth": 52.18062283667041,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Clover_02c#1",
+   "scene": "Clover_02c",
+   "sourceScene": "Clover_02c",
+   "go": "Surface Water Region (1)",
+   "kind": "water",
+   "mapZone": "CLOVER",
+   "group": "Verdania",
+   "groupIsZoneFallback": true,
+   "anchor": [
+    176.3931554008268,
+    6.14238166809082
+   ],
+   "sceneSize": [
+    209,
+    75
+   ],
+   "poolWidth": 40.19593923315006,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Clover_02c#2",
+   "scene": "Clover_02c",
+   "sourceScene": "Clover_02c",
+   "go": "Surface Water Region (3)",
+   "kind": "water",
+   "mapZone": "CLOVER",
+   "group": "Verdania",
+   "groupIsZoneFallback": true,
+   "anchor": [
+    80.77841748698938,
+    6.292381286621094
+   ],
+   "sceneSize": [
+    209,
+    75
+   ],
+   "poolWidth": 34.50933086171199,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Clover_02c#3",
+   "scene": "Clover_02c",
+   "sourceScene": "Clover_02c",
+   "go": "Surface Water Region (4)",
+   "kind": "water",
+   "mapZone": "CLOVER",
+   "group": "Verdania",
+   "groupIsZoneFallback": true,
+   "anchor": [
+    35.86982194875418,
+    2.832381248474121
+   ],
+   "sceneSize": [
+    209,
+    75
+   ],
+   "poolWidth": 49.83749508341589,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Clover_03#0",
+   "scene": "Clover_03",
+   "sourceScene": "Clover_03",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "CLOVER",
+   "group": "Verdania",
+   "groupIsZoneFallback": true,
+   "anchor": [
+    -13.196299067820291,
+    62.5623836517334
+   ],
+   "sceneSize": [
+    30,
+    176
+   ],
+   "poolWidth": 67.06474703203912,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Clover_04b#0",
+   "scene": "Clover_04b",
+   "sourceScene": "Clover_04b",
+   "go": "Surface Water Region (1)",
+   "kind": "water",
+   "mapZone": "CLOVER",
+   "group": "Verdania",
+   "groupIsZoneFallback": true,
+   "anchor": [
+    174.2535859375057,
+    10.782381057739258
+   ],
+   "sceneSize": [
+    200,
+    95
+   ],
+   "poolWidth": 251.35058583033242,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Clover_04b#1",
+   "scene": "Clover_04b",
+   "sourceScene": "Clover_04b",
+   "go": "Surface Water Region (2)",
+   "kind": "water",
+   "mapZone": "CLOVER",
+   "group": "Verdania",
+   "groupIsZoneFallback": true,
+   "anchor": [
+    -78.7464140624943,
+    11.162382125854492
+   ],
+   "sceneSize": [
+    200,
+    95
+   ],
+   "poolWidth": 251.35058583033242,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Clover_06#0",
+   "scene": "Clover_06",
+   "sourceScene": "Clover_06",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "CLOVER",
+   "group": "Verdania",
+   "groupIsZoneFallback": true,
+   "anchor": [
+    144.7507872781789,
+    2.262380599975586
+   ],
+   "sceneSize": [
+    270,
+    30
+   ],
+   "poolWidth": 84.66911333454118,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Clover_10#0",
+   "scene": "Clover_10",
+   "sourceScene": "Clover_10",
+   "go": "Surface Water Region (2)",
+   "kind": "water",
+   "mapZone": "CLOVER",
+   "group": "Verdania",
+   "groupIsZoneFallback": true,
+   "anchor": [
+    84.78440225796385,
+    1.0423812866210938
+   ],
+   "sceneSize": [
+    136,
+    54
+   ],
+   "poolWidth": 36.88561498612444,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Clover_10#1",
+   "scene": "Clover_10",
+   "sourceScene": "Clover_10",
+   "go": "Surface Water Region (4)",
+   "kind": "water",
+   "mapZone": "CLOVER",
+   "group": "Verdania",
+   "groupIsZoneFallback": true,
+   "anchor": [
+    126.20754461158731,
+    30.282381057739258
+   ],
+   "sceneSize": [
+    136,
+    54
+   ],
+   "poolWidth": 17.604638850489437,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Clover_16#0",
+   "scene": "Clover_16",
+   "sourceScene": "Clover_16",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "CLOVER",
+   "group": "Verdania",
+   "groupIsZoneFallback": true,
+   "anchor": [
+    114.9461798750508,
+    14.702383041381836
+   ],
+   "sceneSize": [
+    140,
+    100
+   ],
+   "poolWidth": 67.06474703203912,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Clover_16#1",
+   "scene": "Clover_16",
+   "sourceScene": "Clover_16",
+   "go": "Surface Water Region (1)",
+   "kind": "water",
+   "mapZone": "CLOVER",
+   "group": "Verdania",
+   "groupIsZoneFallback": true,
+   "anchor": [
+    65.42271117819291,
+    27.172380447387695
+   ],
+   "sceneSize": [
+    140,
+    100
+   ],
+   "poolWidth": 35.20903785874998,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Clover_16#2",
+   "scene": "Clover_16",
+   "sourceScene": "Clover_16",
+   "go": "Surface Water Region (2)",
+   "kind": "water",
+   "mapZone": "CLOVER",
+   "group": "Verdania",
+   "groupIsZoneFallback": true,
+   "anchor": [
+    138.19617224565627,
+    58.80537986755371
+   ],
+   "sceneSize": [
+    140,
+    100
+   ],
+   "poolWidth": 67.06474703203912,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Clover_16#3",
+   "scene": "Clover_16",
+   "sourceScene": "Clover_16",
+   "go": "Surface Water Region (4)",
+   "kind": "water",
+   "mapZone": "CLOVER",
+   "group": "Verdania",
+   "groupIsZoneFallback": true,
+   "anchor": [
+    28.034559159244964,
+    30.972379684448242
+   ],
+   "sceneSize": [
+    140,
+    100
+   ],
+   "poolWidth": 23.325969835519572,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Clover_18#0",
+   "scene": "Clover_18",
+   "sourceScene": "Clover_18",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "CLOVER",
+   "group": "Verdania",
+   "groupIsZoneFallback": true,
+   "anchor": [
+    143.17651750522054,
+    2.1223812103271484
+   ],
+   "sceneSize": [
+    195,
+    80
+   ],
+   "poolWidth": 259.1388589741,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Clover_19#0",
+   "scene": "Clover_19",
+   "sourceScene": "Clover_19",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "CLOVER",
+   "group": "Verdania",
+   "groupIsZoneFallback": true,
+   "anchor": [
+    43.5872267374416,
+    6.235575914382935
+   ],
+   "sceneSize": [
+    100,
+    30
+   ],
+   "poolWidth": 39.15963183772601,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Clover_21#0",
+   "scene": "Clover_21",
+   "sourceScene": "Clover_21",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "CLOVER",
+   "group": "Verdania",
+   "groupIsZoneFallback": true,
+   "anchor": [
+    54.331126729766765,
+    -0.7376194000244141
+   ],
+   "sceneSize": [
+    170,
+    26
+   ],
+   "poolWidth": 71.96875021059805,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Crawl_02#0",
+   "scene": "Crawl_02",
+   "sourceScene": "Crawl_02",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "CRAWLSPACE",
+   "group": "Moss Crawl",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    5.716112605417948,
+    -1.6376187801361084
+   ],
+   "sceneSize": [
+    30,
+    150
+   ],
+   "poolWidth": 67.06474703203912,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Dock_02#0",
+   "scene": "Dock_02",
+   "sourceScene": "Dock_02",
+   "go": "Lava Box",
+   "kind": "lava",
+   "mapZone": "DOCKS",
+   "group": "Lava Dock Mid",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    119.19425380277335,
+    -1.3809869289398193
+   ],
+   "sceneSize": [
+    125,
+    101
+   ],
+   "poolWidth": 168.42710692860237,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Dock_02b#0",
+   "scene": "Dock_02b",
+   "sourceScene": "Dock_02b",
+   "go": "Lava Box",
+   "kind": "lava",
+   "mapZone": "DOCKS",
+   "group": "Lava Dock Mid",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    64.19425380277335,
+    -1.9709869623184204
+   ],
+   "sceneSize": [
+    94,
+    120
+   ],
+   "poolWidth": 168.42710692860237,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Dock_03c#0",
+   "scene": "Dock_03c",
+   "sourceScene": "Dock_03c",
+   "go": "Lava Box",
+   "kind": "lava",
+   "mapZone": "DOCKS",
+   "group": "Lava Dock Mid",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    94.55546569824219,
+    -1.5679869651794434
+   ],
+   "sceneSize": [
+    163,
+    80
+   ],
+   "poolWidth": 134.7422637939453,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Dock_03d#0",
+   "scene": "Dock_03d",
+   "sourceScene": "Dock_03d",
+   "go": "Lava Box",
+   "kind": "lava",
+   "mapZone": "DOCKS",
+   "group": "Lava",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    94.55546569824219,
+    -1.3809869289398193
+   ],
+   "sceneSize": [
+    110,
+    78
+   ],
+   "poolWidth": 134.7422637939453,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Dock_04#0",
+   "scene": "Dock_04",
+   "sourceScene": "Dock_04",
+   "go": "Lava Box",
+   "kind": "lava",
+   "mapZone": "DOCKS",
+   "group": "Lava Dock Mid",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    13.94497995999177,
+    -0.1209869384765625
+   ],
+   "sceneSize": [
+    30,
+    105
+   ],
+   "poolWidth": 30.31700855051122,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Dock_05#0",
+   "scene": "Dock_05",
+   "sourceScene": "Dock_05",
+   "go": "Lava Box",
+   "kind": "lava",
+   "mapZone": "DOCKS",
+   "group": "Lava",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    141.01772689819336,
+    0.38901329040527344
+   ],
+   "sceneSize": [
+    30,
+    18
+   ],
+   "poolWidth": 67.37113189697266,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Dock_08#0",
+   "scene": "Dock_08",
+   "sourceScene": "Dock_08",
+   "go": "Lava Box",
+   "kind": "lava",
+   "mapZone": "DOCKS",
+   "group": "Lava",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    95.05006408691406,
+    -0.460986852645874
+   ],
+   "sceneSize": [
+    110,
+    35
+   ],
+   "poolWidth": 48.678741455078125,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Dock_09#0",
+   "scene": "Dock_09",
+   "sourceScene": "Dock_09",
+   "go": "Lava Box",
+   "kind": "lava",
+   "mapZone": "DOCKS",
+   "group": "Lava",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    49.3654670715332,
+    2.2490129470825195
+   ],
+   "sceneSize": [
+    77,
+    35
+   ],
+   "poolWidth": 134.7422637939453,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Dock_11#0",
+   "scene": "Dock_11",
+   "sourceScene": "Dock_11",
+   "go": "Lava Box",
+   "kind": "lava",
+   "mapZone": "DOCKS",
+   "group": "Lava Dock Low",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    41.99358020543889,
+    -0.6816436340241125
+   ],
+   "sceneSize": [
+    148,
+    77
+   ],
+   "poolWidth": 14.267371198942556,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Dock_12#0",
+   "scene": "Dock_12",
+   "sourceScene": "Dock_12",
+   "go": "Lava Box",
+   "kind": "lava",
+   "mapZone": "DOCKS",
+   "group": "Lava Dock Low",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    51.370147705078125,
+    14.739013671875
+   ],
+   "sceneSize": [
+    48,
+    67
+   ],
+   "poolWidth": 134.7422637939453,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Dock_13#0",
+   "scene": "Dock_13",
+   "sourceScene": "Dock_13",
+   "go": "Lava Box",
+   "kind": "lava",
+   "mapZone": "DOCKS",
+   "group": "Lava Dock Low",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    27.510857582092285,
+    -1.210986852645874
+   ],
+   "sceneSize": [
+    35,
+    76
+   ],
+   "poolWidth": 134.7422637939453,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Dock_15#0",
+   "scene": "Dock_15",
+   "sourceScene": "Dock_15",
+   "go": "Lava Box",
+   "kind": "lava",
+   "mapZone": "DOCKS",
+   "group": "Lava Dock Low",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    29.825467109680176,
+    0.18901300430297852
+   ],
+   "sceneSize": [
+    29,
+    77
+   ],
+   "poolWidth": 134.7422637939453,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Dock_16#0",
+   "scene": "Dock_16",
+   "sourceScene": "Dock_16",
+   "go": "Lava Box",
+   "kind": "lava",
+   "mapZone": "DOCKS",
+   "group": "Lava Marrow Right",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    46.96148681640625,
+    0.6378459930419922
+   ],
+   "sceneSize": [
+    75,
+    39
+   ],
+   "poolWidth": 134.7422637939453,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Dust_02#0",
+   "scene": "Dust_02",
+   "sourceScene": "Dust_02",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "DUSTPENS",
+   "group": "Swamp Sinners Low",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    11.579559794749002,
+    -1.1776187419891357
+   ],
+   "sceneSize": [
+    40,
+    130
+   ],
+   "poolWidth": 67.06474703203912,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Dust_04#0",
+   "scene": "Dust_04",
+   "sourceScene": "Dust_04",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "DUSTPENS",
+   "group": "Swamp Sinners Mid",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    15.463706325788735,
+    15.872381210327148
+   ],
+   "sceneSize": [
+    110,
+    90
+   ],
+   "poolWidth": 38.56210974344049,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Dust_04#1",
+   "scene": "Dust_04",
+   "sourceScene": "Dust_04",
+   "go": "Surface Water Region (1)",
+   "kind": "water",
+   "mapZone": "DUSTPENS",
+   "group": "Swamp Sinners Mid",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    55.59370739390397,
+    18.442380905151367
+   ],
+   "sceneSize": [
+    110,
+    90
+   ],
+   "poolWidth": 38.56210974344049,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Dust_05#0",
+   "scene": "Dust_05",
+   "sourceScene": "Dust_05",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "DUSTPENS",
+   "group": "Swamp Sinners High",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    69.48598620930352,
+    -0.6476187705993652
+   ],
+   "sceneSize": [
+    352,
+    31
+   ],
+   "poolWidth": 144.77936118050457,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Dust_05#1",
+   "scene": "Dust_05",
+   "sourceScene": "Dust_05",
+   "go": "Surface Water Region (2)",
+   "kind": "water",
+   "mapZone": "DUSTPENS",
+   "group": "Swamp Sinners High",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    337.8508293904124,
+    6.082381248474121
+   ],
+   "sceneSize": [
+    352,
+    31
+   ],
+   "poolWidth": 54.725067857971226,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Dust_06#0",
+   "scene": "Dust_06",
+   "sourceScene": "Dust_06",
+   "go": "Surface Water Region (1)",
+   "kind": "water",
+   "mapZone": "DUSTPENS",
+   "group": "Swamp Sinners High",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    13.511056097708206,
+    6.382381439208984
+   ],
+   "sceneSize": [
+    30,
+    190
+   ],
+   "poolWidth": 34.36413909787552,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Dust_09#0",
+   "scene": "Dust_09",
+   "sourceScene": "Dust_09",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "DUSTPENS",
+   "group": "Swamp Bilewater Low",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    94.26579775082791,
+    0.7423810958862305
+   ],
+   "sceneSize": [
+    180,
+    52
+   ],
+   "poolWidth": 164.80626481786385,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Dust_09#1",
+   "scene": "Dust_09",
+   "sourceScene": "Dust_09",
+   "go": "Surface Water Region (1)",
+   "kind": "water",
+   "mapZone": "DUSTPENS",
+   "group": "Swamp Bilewater Low",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    20.234379140985766,
+    27.882381439208984
+   ],
+   "sceneSize": [
+    180,
+    52
+   ],
+   "poolWidth": 39.22211679497468,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Dust_10#0",
+   "scene": "Dust_10",
+   "sourceScene": "Dust_10",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "DUSTPENS",
+   "group": "Swamp Sinners Mid",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    109.56631244022992,
+    4.752381324768066
+   ],
+   "sceneSize": [
+    160,
+    80
+   ],
+   "poolWidth": 23.514527012458984,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Dust_10#1",
+   "scene": "Dust_10",
+   "sourceScene": "Dust_10",
+   "go": "Surface Water Region (1)",
+   "kind": "water",
+   "mapZone": "DUSTPENS",
+   "group": "Swamp Sinners Mid",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    142.81701324460664,
+    32.262380599975586
+   ],
+   "sceneSize": [
+    160,
+    80
+   ],
+   "poolWidth": 30.849108297165003,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Dust_10#2",
+   "scene": "Dust_10",
+   "sourceScene": "Dust_10",
+   "go": "Surface Water Region (2)",
+   "kind": "water",
+   "mapZone": "DUSTPENS",
+   "group": "Swamp Sinners Mid",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    108.57952303522052,
+    37.762380599975586
+   ],
+   "sceneSize": [
+    160,
+    80
+   ],
+   "poolWidth": 16.581376207403537,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Dust_11#0",
+   "scene": "Dust_11",
+   "sourceScene": "Dust_11",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "DUSTPENS",
+   "group": "Swamp Sinners Low",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    29.891055258474807,
+    7.9823808670043945
+   ],
+   "sceneSize": [
+    140,
+    40
+   ],
+   "poolWidth": 34.36413909787552,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Dust_Barb#0",
+   "scene": "Dust_Barb",
+   "sourceScene": "Dust_Barb",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "DUSTPENS",
+   "group": "Swamp Sinners Low",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    11.579559794749002,
+    -1.0776188373565674
+   ],
+   "sceneSize": [
+    45,
+    32
+   ],
+   "poolWidth": 67.06474703203912,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Greymoor_03#0",
+   "scene": "Greymoor_03",
+   "sourceScene": "Greymoor_03",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "GREYMOOR",
+   "group": "Greymoor High",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    29.634516788143628,
+    4.728381156921387
+   ],
+   "sceneSize": [
+    120,
+    140
+   ],
+   "poolWidth": 34.54815138570984,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Greymoor_08#0",
+   "scene": "Greymoor_08",
+   "sourceScene": "Greymoor_08",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "GREYMOOR",
+   "group": "Greymoor Low",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    134.52204209072806,
+    -1.785719185443213
+   ],
+   "sceneSize": [
+    161,
+    38
+   ],
+   "poolWidth": 54.822913796764624,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Greymoor_12#0",
+   "scene": "Greymoor_12",
+   "sourceScene": "Greymoor_12",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "GREYMOOR",
+   "group": "Greymoor High",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    103.37164544233201,
+    0.07238125801086426
+   ],
+   "sceneSize": [
+    180,
+    35
+   ],
+   "poolWidth": 67.06474703203912,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Greymoor_13#0",
+   "scene": "Greymoor_13",
+   "sourceScene": "Greymoor_13",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "GREYMOOR",
+   "group": "Greymoor High",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    117.71182131899604,
+    -0.26761889457702637
+   ],
+   "sceneSize": [
+    180,
+    23
+   ],
+   "poolWidth": 30.461879384643453,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Greymoor_13#1",
+   "scene": "Greymoor_13",
+   "sourceScene": "Greymoor_13",
+   "go": "Surface Water Region (1)",
+   "kind": "water",
+   "mapZone": "GREYMOOR",
+   "group": "Greymoor High",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    64.0518252862812,
+    -0.26761889457702637
+   ],
+   "sceneSize": [
+    180,
+    23
+   ],
+   "poolWidth": 30.461879384643453,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Greymoor_15#0",
+   "scene": "Greymoor_15",
+   "sourceScene": "Greymoor_15",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "GREYMOOR",
+   "group": "Greymoor Craw",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    41.21384744313764,
+    3.592381000518799
+   ],
+   "sceneSize": [
+    78,
+    84
+   ],
+   "poolWidth": 85.50755331377695,
+   "oneOff": {
+    "group": "Item Rosary String Frayed",
+    "chance": 10.0,
+    "boolId": "Surface Water Region",
+    "boolScene": "Greymoor_15"
+   },
+   "variant": null
+  },
+  {
+   "key": "Greymoor_15b#0",
+   "scene": "Greymoor_15b",
+   "sourceScene": "Greymoor_15b",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "GREYMOOR",
+   "group": "Greymoor Craw",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    136.35338184949796,
+    3.642381191253662
+   ],
+   "sceneSize": [
+    220,
+    141
+   ],
+   "poolWidth": 151.73400088020935,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Greymoor_16#0",
+   "scene": "Greymoor_16",
+   "sourceScene": "Greymoor_16",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "GREYMOOR",
+   "group": "Greymoor Low",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    60.63634011073373,
+    1.492380142211914
+   ],
+   "sceneSize": [
+    171,
+    60
+   ],
+   "poolWidth": 58.223876602472956,
+   "oneOff": {
+    "group": "Item Shard Pouch",
+    "chance": 15.0,
+    "boolId": "Surface Water Region",
+    "boolScene": "Greymoor_16"
+   },
+   "variant": null
+  },
+  {
+   "key": "Greymoor_21#0",
+   "scene": "Greymoor_21",
+   "sourceScene": "Greymoor_21",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "GREYMOOR",
+   "group": "Greymoor Low",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    38.58560968761776,
+    3.6953811645507812
+   ],
+   "sceneSize": [
+    80,
+    25
+   ],
+   "poolWidth": 57.67573293555415,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Greymoor_24#0",
+   "scene": "Greymoor_24",
+   "sourceScene": "Greymoor_24",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "GREYMOOR",
+   "group": "Greymoor High",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    29.11172812294535,
+    6.222381591796875
+   ],
+   "sceneSize": [
+    84,
+    26
+   ],
+   "poolWidth": 20.561795415469533,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Hang_01#0",
+   "scene": "Hang_01",
+   "sourceScene": "Hang_01",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "HANG",
+   "group": "Citadel Junk Only",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    36.77787255287126,
+    5.922381401062012
+   ],
+   "sceneSize": [
+    50,
+    100
+   ],
+   "poolWidth": 5.029859176846344,
+   "oneOff": {
+    "group": "Item Rosary String Large",
+    "chance": 20.0,
+    "boolId": "Surface Water Region",
+    "boolScene": "Hang_01"
+   },
+   "variant": null
+  },
+  {
+   "key": "Hang_01#1",
+   "scene": "Hang_01",
+   "sourceScene": "Hang_01",
+   "go": "Surface Water Region (2)",
+   "kind": "water",
+   "mapZone": "HANG",
+   "group": "Citadel Junk Only",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    52.3792207249744,
+    55.09238243103027
+   ],
+   "sceneSize": [
+    50,
+    100
+   ],
+   "poolWidth": 38.50076100846809,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Hang_02#0",
+   "scene": "Hang_02",
+   "sourceScene": "Hang_02",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "HANG",
+   "group": "Citadel Towers Low",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    74.11948343932636,
+    19.452381134033203
+   ],
+   "sceneSize": [
+    114,
+    48
+   ],
+   "poolWidth": 100.00079766491763,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Hang_02#1",
+   "scene": "Hang_02",
+   "sourceScene": "Hang_02",
+   "go": "Surface Water Region (1)",
+   "kind": "water",
+   "mapZone": "HANG",
+   "group": "Citadel Towers Low",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    17.557614057722276,
+    -0.8676187992095947
+   ],
+   "sceneSize": [
+    114,
+    48
+   ],
+   "poolWidth": 31.50995116252716,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Hang_03#0",
+   "scene": "Hang_03",
+   "sourceScene": "Hang_03",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "HANG",
+   "group": "Citadel Towers Low",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    16.061886079368378,
+    0.8723812103271484
+   ],
+   "sceneSize": [
+    30,
+    98
+   ],
+   "poolWidth": 31.017441202116515,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Hang_09#0",
+   "scene": "Hang_09",
+   "sourceScene": "Hang_09",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "HANG",
+   "group": "Citadel Towers High",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    54.471643916453104,
+    9.842381477355957
+   ],
+   "sceneSize": [
+    114,
+    48
+   ],
+   "poolWidth": 67.06474703203912,
+   "oneOff": {
+    "group": "Item Shard Pouch",
+    "chance": 25.0,
+    "boolId": "Surface Water Region",
+    "boolScene": "Hang_09"
+   },
+   "variant": null
+  },
+  {
+   "key": "Hang_09#1",
+   "scene": "Hang_09",
+   "sourceScene": "Hang_09",
+   "go": "Surface Water Region (1)",
+   "kind": "water",
+   "mapZone": "HANG",
+   "group": "Citadel Towers High",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    89.7130249698098,
+    26.230469942092896
+   ],
+   "sceneSize": [
+    114,
+    48
+   ],
+   "poolWidth": 10.312480568512228,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Hang_10#0",
+   "scene": "Hang_10",
+   "sourceScene": "Hang_10",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "HANG",
+   "group": "Citadel Towers Low",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    39.06935396953122,
+    0.902381420135498
+   ],
+   "sceneSize": [
+    92,
+    48
+   ],
+   "poolWidth": 131.6145520595801,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Hang_13#0",
+   "scene": "Hang_13",
+   "sourceScene": "Hang_13",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "HANG",
+   "group": "Citadel Towers High",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    8.570392123545389,
+    -1.8876187801361084
+   ],
+   "sceneSize": [
+    92,
+    60
+   ],
+   "poolWidth": 67.06474703203912,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Hang_13#1",
+   "scene": "Hang_13",
+   "sourceScene": "Hang_13",
+   "go": "Surface Water Region (2)",
+   "kind": "water",
+   "mapZone": "HANG",
+   "group": "Citadel Towers High",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    70.1810666715246,
+    16.242382049560547
+   ],
+   "sceneSize": [
+    92,
+    60
+   ],
+   "poolWidth": 100.00079766491763,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Hang_13#2",
+   "scene": "Hang_13",
+   "sourceScene": "Hang_13",
+   "go": "Surface Water Region (3)",
+   "kind": "water",
+   "mapZone": "HANG",
+   "group": "Citadel Towers High",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    109.84107033363398,
+    49.44238090515137
+   ],
+   "sceneSize": [
+    92,
+    60
+   ],
+   "poolWidth": 100.00079766491763,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Mosstown_02c#0",
+   "scene": "Mosstown_02c",
+   "sourceScene": "Mosstown_02c",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "MOSSTOWN",
+   "group": "No Reelbugs",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    47.024607588466324,
+    0.8523807525634766
+   ],
+   "sceneSize": [
+    55,
+    16
+   ],
+   "poolWidth": 3.269311831547043,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Peak_02#0",
+   "scene": "Peak_02",
+   "sourceScene": "Peak_02",
+   "go": "Surface Water Region (2)",
+   "kind": "water",
+   "mapZone": "PEAK",
+   "group": "Peak Low",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    14.538251280392188,
+    1.2003803253173828
+   ],
+   "sceneSize": [
+    100,
+    212
+   ],
+   "poolWidth": 101.18911868324673,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Peak_04#0",
+   "scene": "Peak_04",
+   "sourceScene": "Peak_04",
+   "go": "Surface Water Region (1)",
+   "kind": "water",
+   "mapZone": "PEAK",
+   "group": "Peak Mid",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    236.23714426670662,
+    8.200380325317383
+   ],
+   "sceneSize": [
+    352,
+    41
+   ],
+   "poolWidth": 232.60440878025486,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Peak_05c#0",
+   "scene": "Peak_05c",
+   "sourceScene": "Peak_05c",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "PEAK",
+   "group": "Peak Mid",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    229.0555729444677,
+    21.692380905151367
+   ],
+   "sceneSize": [
+    268,
+    125
+   ],
+   "poolWidth": 69.57973264421526,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Peak_05e#0",
+   "scene": "Peak_05e",
+   "sourceScene": "Peak_05e",
+   "go": "Surface Water Region (1)",
+   "kind": "water",
+   "mapZone": "PEAK",
+   "group": "Peak Mid",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    55.05141492444818,
+    0.9693813323974609
+   ],
+   "sceneSize": [
+    115,
+    64
+   ],
+   "poolWidth": 69.57973264421526,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Peak_05e#1",
+   "scene": "Peak_05e",
+   "sourceScene": "Peak_05e",
+   "go": "Surface Water Region (2)",
+   "kind": "water",
+   "mapZone": "PEAK",
+   "group": "Peak High",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    97.96557660657709,
+    36.96938133239746
+   ],
+   "sceneSize": [
+    115,
+    64
+   ],
+   "poolWidth": 69.57973264421526,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Peak_06#0",
+   "scene": "Peak_06",
+   "sourceScene": "Peak_06",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "PEAK",
+   "group": "Peak Core",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    29.531961177841367,
+    0.04238128662109375
+   ],
+   "sceneSize": [
+    51,
+    233
+   ],
+   "poolWidth": 54.49010484371411,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Room_Caravan_Spa#0",
+   "scene": "Room_Caravan_Spa",
+   "sourceScene": "Room_Caravan_Spa",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "NONE",
+   "group": "Flea Spa",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    10.864404945326896,
+    1.8181805236761193
+   ],
+   "sceneSize": [
+    33,
+    30
+   ],
+   "poolWidth": 72.70771623106248,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Room_CrowCourt_02#0",
+   "scene": "Room_CrowCourt_02",
+   "sourceScene": "Room_CrowCourt_02",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "GREYMOOR",
+   "group": "Greymoor Craw Room",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    -19.938355930959005,
+    15.34238052368164
+   ],
+   "sceneSize": [
+    70,
+    92
+   ],
+   "poolWidth": 67.06474703203912,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Room_CrowCourt_02#1",
+   "scene": "Room_CrowCourt_02",
+   "sourceScene": "Room_CrowCourt_02",
+   "go": "Surface Water Region (1)",
+   "kind": "water",
+   "mapZone": "GREYMOOR",
+   "group": "Greymoor Craw Room",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    64.56103766660999,
+    68.50237846374512
+   ],
+   "sceneSize": [
+    70,
+    92
+   ],
+   "poolWidth": 18.233227781362984,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Room_Forge#0",
+   "scene": "Room_Forge",
+   "sourceScene": "Room_Forge",
+   "go": "Lava Box",
+   "kind": "lava",
+   "mapZone": "DOCKS",
+   "group": "Lava Dock Mid",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    141.01772689819336,
+    1.1290130615234375
+   ],
+   "sceneSize": [
+    140,
+    69
+   ],
+   "poolWidth": 67.37113189697266,
+   "oneOff": {
+    "group": "Item Beast Shard",
+    "chance": 10.0,
+    "boolId": "Lava Box",
+    "boolScene": "Room_Forge"
+   },
+   "variant": null
+  },
+  {
+   "key": "Shadow_01#0",
+   "scene": "Shadow_01",
+   "sourceScene": "Shadow_01",
+   "go": "Surface Water Region (3)",
+   "kind": "water",
+   "mapZone": "DUSTPENS",
+   "group": "Swamp Bilewater High",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    50.37911827494645,
+    -0.5576190948486328
+   ],
+   "sceneSize": [
+    87,
+    177
+   ],
+   "poolWidth": 45.268825257932804,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Shadow_02#0",
+   "scene": "Shadow_02",
+   "sourceScene": "Shadow_02",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "SWAMP",
+   "group": "Swamp Bilewater Low",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    32.55164574750779,
+    17.485382080078125
+   ],
+   "sceneSize": [
+    70,
+    207
+   ],
+   "poolWidth": 67.06474703203912,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Shadow_03#0",
+   "scene": "Shadow_03",
+   "sourceScene": "Shadow_03",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "DUSTPENS",
+   "group": "Swamp Bilewater Low",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    15.67686243953267,
+    11.702381134033203
+   ],
+   "sceneSize": [
+    145,
+    43
+   ],
+   "poolWidth": 19.28094827517407,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Shadow_03#1",
+   "scene": "Shadow_03",
+   "sourceScene": "Shadow_03",
+   "go": "Surface Water Region (1)",
+   "kind": "water",
+   "mapZone": "DUSTPENS",
+   "group": "Swamp Bilewater Low",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    45.47225990149536,
+    6.64238166809082
+   ],
+   "sceneSize": [
+    145,
+    43
+   ],
+   "poolWidth": 19.332142477798925,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Shadow_03#2",
+   "scene": "Shadow_03",
+   "sourceScene": "Shadow_03",
+   "go": "Surface Water Region (2)",
+   "kind": "water",
+   "mapZone": "DUSTPENS",
+   "group": "Swamp Bilewater Low",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    88.3218913551168,
+    3.5623812675476074
+   ],
+   "sceneSize": [
+    145,
+    43
+   ],
+   "poolWidth": 19.892503562498632,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Shadow_03#3",
+   "scene": "Shadow_03",
+   "sourceScene": "Shadow_03",
+   "go": "Surface Water Region (3)",
+   "kind": "water",
+   "mapZone": "DUSTPENS",
+   "group": "Swamp Bilewater Low",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    53.90291945794752,
+    27.37749195098877
+   ],
+   "sceneSize": [
+    145,
+    43
+   ],
+   "poolWidth": 16.432357869824273,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Shadow_04#0",
+   "scene": "Shadow_04",
+   "sourceScene": "Shadow_04",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "SWAMP",
+   "group": "Swamp Bilewater Low",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    41.259427581935824,
+    0.7423836938481378
+   ],
+   "sceneSize": [
+    78,
+    89
+   ],
+   "poolWidth": 69.62097585325529,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Shadow_04b#0",
+   "scene": "Shadow_04b",
+   "sourceScene": "Shadow_04b",
+   "go": "Surface Water Region (1)",
+   "kind": "water",
+   "mapZone": "SWAMP",
+   "group": "Swamp Bilewater Low",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    79.93032089906092,
+    56.12518882751465
+   ],
+   "sceneSize": [
+    185,
+    74
+   ],
+   "poolWidth": 19.374735065942104,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Shadow_04b#1",
+   "scene": "Shadow_04b",
+   "sourceScene": "Shadow_04b",
+   "go": "Surface Water Region (2)",
+   "kind": "water",
+   "mapZone": "SWAMP",
+   "group": "Swamp Bilewater Low",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    109.2725386752063,
+    46.17848777770996
+   ],
+   "sceneSize": [
+    185,
+    74
+   ],
+   "poolWidth": 27.387075361093594,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Shadow_04b#2",
+   "scene": "Shadow_04b",
+   "sourceScene": "Shadow_04b",
+   "go": "Surface Water Region (3)",
+   "kind": "water",
+   "mapZone": "SWAMP",
+   "group": "Swamp Bilewater Low",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    166.09357624054155,
+    46.17848777770996
+   ],
+   "sceneSize": [
+    185,
+    74
+   ],
+   "poolWidth": 15.739699569402092,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Shadow_05#0",
+   "scene": "Shadow_05",
+   "sourceScene": "Shadow_05",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "DUSTPENS",
+   "group": "Swamp Bilewater Low",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    54.07168685641591,
+    -0.4776182174682617
+   ],
+   "sceneSize": [
+    212,
+    55
+   ],
+   "poolWidth": 30.17921683862187,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Shadow_05#1",
+   "scene": "Shadow_05",
+   "sourceScene": "Shadow_05",
+   "go": "Surface Water Region (1)",
+   "kind": "water",
+   "mapZone": "DUSTPENS",
+   "group": "Swamp Bilewater Low",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    93.86168777194325,
+    7.442380905151367
+   ],
+   "sceneSize": [
+    212,
+    55
+   ],
+   "poolWidth": 30.17921683862187,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Shadow_05#2",
+   "scene": "Shadow_05",
+   "sourceScene": "Shadow_05",
+   "go": "Surface Water Region (2)",
+   "kind": "water",
+   "mapZone": "DUSTPENS",
+   "group": "Swamp Bilewater Low",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    140.60530250142074,
+    7.442380905151367
+   ],
+   "sceneSize": [
+    212,
+    55
+   ],
+   "poolWidth": 45.268825257932804,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Shadow_05#3",
+   "scene": "Shadow_05",
+   "sourceScene": "Shadow_05",
+   "go": "Surface Water Region (3)",
+   "kind": "water",
+   "mapZone": "DUSTPENS",
+   "group": "Swamp Bilewater Low",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    183.86084144185043,
+    28.92238426208496
+   ],
+   "sceneSize": [
+    212,
+    55
+   ],
+   "poolWidth": 45.268825257932804,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Shadow_08#0",
+   "scene": "Shadow_08",
+   "sourceScene": "Shadow_08",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "SWAMP",
+   "group": "Swamp Bilewater Pens Outer",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    75.5716046068992,
+    -0.7576189041137695
+   ],
+   "sceneSize": [
+    100,
+    55
+   ],
+   "poolWidth": 55.32841399991594,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Shadow_09#0",
+   "scene": "Shadow_09",
+   "sourceScene": "Shadow_09",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "DUSTPENS",
+   "group": "Swamp Bilewater Low",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    93.10635894929874,
+    47.772382736206055
+   ],
+   "sceneSize": [
+    156,
+    136
+   ],
+   "poolWidth": 126.75290647223301,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Shadow_10#0",
+   "scene": "Shadow_10",
+   "sourceScene": "Shadow_10",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "DUSTPENS",
+   "group": "Swamp Bilewater High",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    38.74454597529257,
+    10.762381553649902
+   ],
+   "sceneSize": [
+    210,
+    70
+   ],
+   "poolWidth": 35.66030464638607,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Shadow_10#1",
+   "scene": "Shadow_10",
+   "sourceScene": "Shadow_10",
+   "go": "Surface Water Region (1)",
+   "kind": "water",
+   "mapZone": "DUSTPENS",
+   "group": "Swamp Bilewater High",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    80.53537609683917,
+    1.0323810577392578
+   ],
+   "sceneSize": [
+    210,
+    70
+   ],
+   "poolWidth": 12.400075808071051,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Shadow_10#2",
+   "scene": "Shadow_10",
+   "sourceScene": "Shadow_10",
+   "go": "Surface Water Region (2)",
+   "kind": "water",
+   "mapZone": "DUSTPENS",
+   "group": "Swamp Bilewater High",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    124.68736198157103,
+    1.0323810577392578
+   ],
+   "sceneSize": [
+    210,
+    70
+   ],
+   "poolWidth": 11.265444000720208,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Shadow_10#3",
+   "scene": "Shadow_10",
+   "sourceScene": "Shadow_10",
+   "go": "Surface Water Region (3)",
+   "kind": "water",
+   "mapZone": "DUSTPENS",
+   "group": "Swamp Bilewater High",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    145.78008296650842,
+    -1.4576188325881958
+   ],
+   "sceneSize": [
+    210,
+    70
+   ],
+   "poolWidth": 11.346490081571574,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Shadow_10#4",
+   "scene": "Shadow_10",
+   "sourceScene": "Shadow_10",
+   "go": "Surface Water Region (4)",
+   "kind": "water",
+   "mapZone": "DUSTPENS",
+   "group": "Swamp Bilewater High",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    165.74859422793816,
+    21.8223819732666
+   ],
+   "sceneSize": [
+    210,
+    70
+   ],
+   "poolWidth": 22.265402035245643,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Shadow_10#5",
+   "scene": "Shadow_10",
+   "sourceScene": "Shadow_10",
+   "go": "Surface Water Region (5)",
+   "kind": "water",
+   "mapZone": "DUSTPENS",
+   "group": "Swamp Bilewater High",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    188.5524394450922,
+    39.00238227844238
+   ],
+   "sceneSize": [
+    210,
+    70
+   ],
+   "poolWidth": 29.787496335268315,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Shadow_10#6",
+   "scene": "Shadow_10",
+   "sourceScene": "Shadow_10",
+   "go": "Surface Water Region (6)",
+   "kind": "water",
+   "mapZone": "DUSTPENS",
+   "group": "Swamp Bilewater High",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    178.65724682687505,
+    -1.4576188325881958
+   ],
+   "sceneSize": [
+    210,
+    70
+   ],
+   "poolWidth": 35.741443999215335,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Shadow_10#7",
+   "scene": "Shadow_10",
+   "sourceScene": "Shadow_10",
+   "go": "Surface Water Region (7)",
+   "kind": "water",
+   "mapZone": "DUSTPENS",
+   "group": "Swamp Bilewater High",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    98.68725323556646,
+    34.21238136291504
+   ],
+   "sceneSize": [
+    210,
+    70
+   ],
+   "poolWidth": 35.741443999215335,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Shadow_11#0",
+   "scene": "Shadow_11",
+   "sourceScene": "Shadow_11",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "DUSTPENS",
+   "group": "Swamp Bilewater Pens Outer",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    10.101643077219705,
+    1.9823813438415527
+   ],
+   "sceneSize": [
+    29,
+    112
+   ],
+   "poolWidth": 67.06474703203912,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Shadow_12#0",
+   "scene": "Shadow_12",
+   "sourceScene": "Shadow_12",
+   "go": "Surface Water Region (8)",
+   "kind": "water",
+   "mapZone": "DUSTPENS",
+   "group": "Swamp Bilewater High",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    88.89535854608403,
+    7.182381629943848
+   ],
+   "sceneSize": [
+    210,
+    48
+   ],
+   "poolWidth": 179.0509550951101,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Shadow_12#1",
+   "scene": "Shadow_12",
+   "sourceScene": "Shadow_12",
+   "go": "Surface Water Region (9)",
+   "kind": "water",
+   "mapZone": "DUSTPENS",
+   "group": "Swamp Bilewater High",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    191.82581794399857,
+    1.7923812866210938
+   ],
+   "sceneSize": [
+    210,
+    48
+   ],
+   "poolWidth": 16.288777167424314,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Shadow_13#0",
+   "scene": "Shadow_13",
+   "sourceScene": "Shadow_13",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "DUSTPENS",
+   "group": "Swamp Bilewater Pens",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    115.12356972541602,
+    10.89238166809082
+   ],
+   "sceneSize": [
+    320,
+    74
+   ],
+   "poolWidth": 415.8083574669654,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Shadow_13#1",
+   "scene": "Shadow_13",
+   "sourceScene": "Shadow_13",
+   "go": "Surface Water Region (1)",
+   "kind": "water",
+   "mapZone": "DUSTPENS",
+   "group": "Swamp Bilewater Pens",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    246.41179096622363,
+    35.082380294799805
+   ],
+   "sceneSize": [
+    320,
+    74
+   ],
+   "poolWidth": 207.9041787334827,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Shadow_15#0",
+   "scene": "Shadow_15",
+   "sourceScene": "Shadow_15",
+   "go": "Surface Water Region (3)",
+   "kind": "water",
+   "mapZone": "SWAMP",
+   "group": "Swamp Bilewater High",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    27.574457280486968,
+    1.8523812294006348
+   ],
+   "sceneSize": [
+    55,
+    66
+   ],
+   "poolWidth": 54.90730918954978,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Shadow_16#0",
+   "scene": "Shadow_16",
+   "sourceScene": "Shadow_16",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "DUSTPENS",
+   "group": "Swamp Bilewater High",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    20.588122988616306,
+    -0.2476186752319336
+   ],
+   "sceneSize": [
+    122,
+    48
+   ],
+   "poolWidth": 15.155630443773589,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Shadow_16#1",
+   "scene": "Shadow_16",
+   "sourceScene": "Shadow_16",
+   "go": "Surface Water Region (1)",
+   "kind": "water",
+   "mapZone": "DUSTPENS",
+   "group": "Swamp Bilewater High",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    65.8745470434078,
+    2.7523813247680664
+   ],
+   "sceneSize": [
+    122,
+    48
+   ],
+   "poolWidth": 35.66030464638607,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Shadow_18#0",
+   "scene": "Shadow_18",
+   "sourceScene": "Shadow_18",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "SWAMP",
+   "group": "Swamp Bilewater High",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    55.193600750673795,
+    4.52238130569458
+   ],
+   "sceneSize": [
+    117,
+    45
+   ],
+   "poolWidth": 179.1818168914324,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Shadow_19#0",
+   "scene": "Shadow_19",
+   "sourceScene": "Shadow_19",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "DUSTPENS",
+   "group": "Swamp Bilewater High",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    42.561644069040995,
+    2.1023812294006348
+   ],
+   "sceneSize": [
+    80,
+    96
+   ],
+   "poolWidth": 67.06474703203912,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Shadow_20#0",
+   "scene": "Shadow_20",
+   "sourceScene": "Shadow_20",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "DUSTPENS",
+   "group": "Swamp Bilewater Low",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    55.0846017975382,
+    -1.357618808746338
+   ],
+   "sceneSize": [
+    230,
+    65
+   ],
+   "poolWidth": 81.82791806458226,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Shadow_20#1",
+   "scene": "Shadow_20",
+   "sourceScene": "Shadow_20",
+   "go": "Surface Water Region (1)",
+   "kind": "water",
+   "mapZone": "DUSTPENS",
+   "group": "Swamp Bilewater Low",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    114.21321070004387,
+    23.132381439208984
+   ],
+   "sceneSize": [
+    230,
+    65
+   ],
+   "poolWidth": 18.320342597399986,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Shadow_20#2",
+   "scene": "Shadow_20",
+   "sourceScene": "Shadow_20",
+   "go": "Surface Water Region (2)",
+   "kind": "water",
+   "mapZone": "DUSTPENS",
+   "group": "Swamp Bilewater Low",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    154.16226890456255,
+    23.10038185119629
+   ],
+   "sceneSize": [
+    230,
+    65
+   ],
+   "poolWidth": 34.35064252154052,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Shadow_20#3",
+   "scene": "Shadow_20",
+   "sourceScene": "Shadow_20",
+   "go": "Surface Water Region (3)",
+   "kind": "water",
+   "mapZone": "DUSTPENS",
+   "group": "Swamp Bilewater Low",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    208.7462983213445,
+    3.9213809967041016
+   ],
+   "sceneSize": [
+    230,
+    65
+   ],
+   "poolWidth": 38.64453310012141,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Shadow_20#4",
+   "scene": "Shadow_20",
+   "sourceScene": "Shadow_20",
+   "go": "Surface Water Region (4)",
+   "kind": "water",
+   "mapZone": "DUSTPENS",
+   "group": "Swamp Bilewater Low",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    184.9563046264725,
+    43.38977813720703
+   ],
+   "sceneSize": [
+    230,
+    65
+   ],
+   "poolWidth": 20.288381331153005,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Shadow_20#5",
+   "scene": "Shadow_20",
+   "sourceScene": "Shadow_20",
+   "go": "Surface Water Region - phantom defeated",
+   "kind": "water",
+   "mapZone": "DUSTPENS",
+   "group": "Swamp Bilewater Low",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    5.864748012481414,
+    -1.3996187448501587
+   ],
+   "sceneSize": [
+    230,
+    65
+   ],
+   "poolWidth": 13.297036079832424,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Shadow_20#6",
+   "scene": "Shadow_20",
+   "sourceScene": "Shadow_20",
+   "go": "Surface Water Region - phantom undefeated",
+   "kind": "water",
+   "mapZone": "DUSTPENS",
+   "group": "Swamp Bilewater Junk Only",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    5.864748012481414,
+    -1.3996187448501587
+   ],
+   "sceneSize": [
+    230,
+    65
+   ],
+   "poolWidth": 13.297036079832424,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Shadow_21#0",
+   "scene": "Shadow_21",
+   "sourceScene": "Shadow_21",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "SWAMP",
+   "group": "Swamp Bilewater Low",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    15.861697474102584,
+    -1.5509867668151855
+   ],
+   "sceneSize": [
+    110,
+    24
+   ],
+   "poolWidth": 19.28094827517407,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Shadow_21#1",
+   "scene": "Shadow_21",
+   "sourceScene": "Shadow_21",
+   "go": "Surface Water Region (1)",
+   "kind": "water",
+   "mapZone": "SWAMP",
+   "group": "Swamp Bilewater Low",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    71.4922641739563,
+    -1.8776111602783203
+   ],
+   "sceneSize": [
+    110,
+    24
+   ],
+   "poolWidth": 19.332142477798925,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Shadow_22#0",
+   "scene": "Shadow_22",
+   "sourceScene": "Shadow_22",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "DUSTPENS",
+   "group": "Swamp Bilewater High",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    22.951643458689432,
+    1.77238130569458
+   ],
+   "sceneSize": [
+    70,
+    95
+   ],
+   "poolWidth": 67.06474703203912,
+   "oneOff": {
+    "group": "Item Shard Pouch",
+    "chance": 10.0,
+    "boolId": "Surface Water Region",
+    "boolScene": "Shadow_22"
+   },
+   "variant": null
+  },
+  {
+   "key": "Shadow_24#0",
+   "scene": "Shadow_24",
+   "sourceScene": "Shadow_24",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "SWAMP",
+   "group": "Shakra Master Cave",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    273.9709777610933,
+    1.6853814125061035
+   ],
+   "sceneSize": [
+    296,
+    34
+   ],
+   "poolWidth": 48.15972359019452,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Shadow_24#1",
+   "scene": "Shadow_24",
+   "sourceScene": "Shadow_24",
+   "go": "Surface Water Region (1)",
+   "kind": "water",
+   "mapZone": "SWAMP",
+   "group": "Shakra Master Cave Outer",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    182.59462226813412,
+    1.6853814125061035
+   ],
+   "sceneSize": [
+    296,
+    34
+   ],
+   "poolWidth": 60.801652425643624,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Shadow_24#2",
+   "scene": "Shadow_24",
+   "sourceScene": "Shadow_24",
+   "go": "Surface Water Region (2)",
+   "kind": "water",
+   "mapZone": "SWAMP",
+   "group": "Shakra Master Cave Outer",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    230.37885494602506,
+    7.602380752563477
+   ],
+   "sceneSize": [
+    296,
+    34
+   ],
+   "poolWidth": 26.60125289063899,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Shadow_27#0",
+   "scene": "Shadow_27",
+   "sourceScene": "Shadow_27",
+   "go": "Surface Water Region (1)",
+   "kind": "water",
+   "mapZone": "SWAMP",
+   "group": "Swamp Bilewater Pens Outer",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    87.15312705090582,
+    2.972381114959717
+   ],
+   "sceneSize": [
+    205,
+    25
+   ],
+   "poolWidth": 37.4560252179499,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Shadow_27#1",
+   "scene": "Shadow_27",
+   "sourceScene": "Shadow_27",
+   "go": "Surface Water Region (2)",
+   "kind": "water",
+   "mapZone": "SWAMP",
+   "group": "Swamp Bilewater Pens Outer",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    178.44312796643317,
+    2.972381114959717
+   ],
+   "sceneSize": [
+    205,
+    25
+   ],
+   "poolWidth": 37.4560252179499,
+   "oneOff": {
+    "group": "Item Rosary String Frayed",
+    "chance": 15.0,
+    "boolId": "Surface Water Region (2)",
+    "boolScene": "Shadow_27"
+   },
+   "variant": null
+  },
+  {
+   "key": "Shadow_28#0",
+   "scene": "Shadow_28",
+   "sourceScene": "Shadow_28",
+   "go": "Surface Water Region (3)",
+   "kind": "water",
+   "mapZone": "DUSTPENS",
+   "group": "Swamp Bilewater Low",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    52.710223528411916,
+    -0.45761871337890625
+   ],
+   "sceneSize": [
+    65,
+    34
+   ],
+   "poolWidth": 11.91381385885552,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Shadow_Weavehome#0",
+   "scene": "Shadow_Weavehome",
+   "sourceScene": "Shadow_Weavehome",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "DUSTPENS",
+   "group": "Swamp Bilewater Weavehome",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    65.06065528908948,
+    31.772382736206055
+   ],
+   "sceneSize": [
+    177,
+    68
+   ],
+   "poolWidth": 90.54921139582802,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Shadow_Weavehome#1",
+   "scene": "Shadow_Weavehome",
+   "sourceScene": "Shadow_Weavehome",
+   "go": "Surface Water Region (1)",
+   "kind": "water",
+   "mapZone": "DUSTPENS",
+   "group": "Swamp Bilewater Weavehome Salt",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    163.46940996365083,
+    31.64238166809082
+   ],
+   "sceneSize": [
+    177,
+    68
+   ],
+   "poolWidth": 45.06238166507501,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Shellwood_01#0",
+   "scene": "Shellwood_01",
+   "sourceScene": "Shellwood_01",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "SHELLWOOD_THICKET",
+   "group": "Shellwood Low",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    58.9166757644216,
+    -0.5476188659667969
+   ],
+   "sceneSize": [
+    132,
+    98
+   ],
+   "poolWidth": 77.13239350385356,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Shellwood_02#0",
+   "scene": "Shellwood_02",
+   "sourceScene": "Shellwood_02",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "SHELLWOOD_THICKET",
+   "group": "Shellwood Low",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    39.5620873072603,
+    0.23238110542297363
+   ],
+   "sceneSize": [
+    80,
+    102
+   ],
+   "poolWidth": 67.39354892401298,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Shellwood_04b#0",
+   "scene": "Shellwood_04b",
+   "sourceScene": "Shellwood_04b",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "SHELLWOOD_THICKET",
+   "group": "Shellwood Low",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    147.46462646720101,
+    -0.9776186943054199
+   ],
+   "sceneSize": [
+    230,
+    26
+   ],
+   "poolWidth": 119.20717923339362,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Shellwood_11#0",
+   "scene": "Shellwood_11",
+   "sourceScene": "Shellwood_11",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "SHELLWOOD_THICKET",
+   "group": "Shellwood High",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    71.01250100893958,
+    2.8063812255859375
+   ],
+   "sceneSize": [
+    102,
+    78
+   ],
+   "poolWidth": 28.785602665717306,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Shellwood_13#0",
+   "scene": "Shellwood_13",
+   "sourceScene": "Shellwood_13",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "SHELLWOOD_THICKET",
+   "group": "Shellwood High",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    32.5835186784152,
+    -0.6276187896728516
+   ],
+   "sceneSize": [
+    141,
+    80
+   ],
+   "poolWidth": 32.890514526471634,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Shellwood_14#0",
+   "scene": "Shellwood_14",
+   "sourceScene": "Shellwood_14",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "SHELLWOOD_THICKET",
+   "group": "Shellwood High",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    16.311644069040995,
+    -0.53761887550354
+   ],
+   "sceneSize": [
+    135,
+    19
+   ],
+   "poolWidth": 67.06474703203912,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Shellwood_16#0",
+   "scene": "Shellwood_16",
+   "sourceScene": "Shellwood_16",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "SHELLWOOD_THICKET",
+   "group": "Shellwood Low",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    19.269007197703104,
+    -1.5356645584106445
+   ],
+   "sceneSize": [
+    85,
+    25
+   ],
+   "poolWidth": 67.06474703203912,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Shellwood_18#0",
+   "scene": "Shellwood_18",
+   "sourceScene": "Shellwood_18",
+   "go": "Surface Water Region (1)",
+   "kind": "water",
+   "mapZone": "SHELLWOOD_THICKET",
+   "group": "Shellwood High",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    112.25784428611405,
+    2.395780563354492
+   ],
+   "sceneSize": [
+    140,
+    35
+   ],
+   "poolWidth": 17.267521216589557,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Shellwood_19#0",
+   "scene": "Shellwood_19",
+   "sourceScene": "Shellwood_19",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "SHELLWOOD_THICKET",
+   "group": "Shellwood High",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    34.64632437657838,
+    0.13238120079040527
+   ],
+   "sceneSize": [
+    127,
+    19
+   ],
+   "poolWidth": 13.056998827712505,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Shellwood_20#0",
+   "scene": "Shellwood_20",
+   "sourceScene": "Shellwood_20",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "SHELLWOOD_THICKET",
+   "group": "Shellwood High",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    48.311644069040995,
+    -1.0213747024536133
+   ],
+   "sceneSize": [
+    95,
+    43
+   ],
+   "poolWidth": 67.06474703203912,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Shellwood_25#0",
+   "scene": "Shellwood_25",
+   "sourceScene": "Shellwood_25",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "SHELLWOOD_THICKET",
+   "group": "Shellwood Under",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    102.47702441278307,
+    9.627623558044434
+   ],
+   "sceneSize": [
+    290,
+    40
+   ],
+   "poolWidth": 46.63148282476868,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Shellwood_25#1",
+   "scene": "Shellwood_25",
+   "sourceScene": "Shellwood_25",
+   "go": "Surface Water Region (2)",
+   "kind": "water",
+   "mapZone": "SHELLWOOD_THICKET",
+   "group": "Shellwood Under",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    223.31051742670752,
+    6.629620552062988
+   ],
+   "sceneSize": [
+    290,
+    40
+   ],
+   "poolWidth": 31.81138439127062,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Shellwood_25#2",
+   "scene": "Shellwood_25",
+   "sourceScene": "Shellwood_25",
+   "go": "Surface Water Region (3)",
+   "kind": "water",
+   "mapZone": "SHELLWOOD_THICKET",
+   "group": "Shellwood Under",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    273.57051193354346,
+    6.789623260498047
+   ],
+   "sceneSize": [
+    290,
+    40
+   ],
+   "poolWidth": 31.81138439127062,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Shellwood_26#0",
+   "scene": "Shellwood_26",
+   "sourceScene": "Shellwood_26",
+   "go": "Surface Water Region (1)",
+   "kind": "water",
+   "mapZone": "SHELLWOOD_THICKET",
+   "group": "Shellwood High",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    59.38122014158034,
+    47.3662166595459
+   ],
+   "sceneSize": [
+    135,
+    130
+   ],
+   "poolWidth": 52.82958260978285,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Shellwood_26#1",
+   "scene": "Shellwood_26",
+   "sourceScene": "Shellwood_26",
+   "go": "Surface Water Region (2)",
+   "kind": "water",
+   "mapZone": "SHELLWOOD_THICKET",
+   "group": "Shellwood High",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    24.628426797508837,
+    93.49238395690918
+   ],
+   "sceneSize": [
+    135,
+    130
+   ],
+   "poolWidth": 29.720926792182127,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Slab_03#0",
+   "scene": "Slab_03",
+   "sourceScene": "Slab_03",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "THE_SLAB",
+   "group": "Slab",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    11.301176164056415,
+    -0.7376186847686768
+   ],
+   "sceneSize": [
+    29,
+    285
+   ],
+   "poolWidth": 32.69406435981773,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Slab_07#0",
+   "scene": "Slab_07",
+   "sourceScene": "Slab_07",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "THE_SLAB",
+   "group": "Slab",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    48.37164544233201,
+    0.5523812770843506
+   ],
+   "sceneSize": [
+    88,
+    40
+   ],
+   "poolWidth": 67.06474703203912,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Slab_12#0",
+   "scene": "Slab_12",
+   "sourceScene": "Slab_12",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "THE_SLAB",
+   "group": "Slab",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    25.745822187108388,
+    9.602380752563477
+   ],
+   "sceneSize": [
+    110,
+    40
+   ],
+   "poolWidth": 33.53237351601956,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Song_07#0",
+   "scene": "Song_07",
+   "sourceScene": "Song_07",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "CITY_OF_SONG",
+   "group": "Citadel Junk Only",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    17.833620927015545,
+    -1.50761878490448
+   ],
+   "sceneSize": [
+    80,
+    24
+   ],
+   "poolWidth": 15.089562388984177,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Song_10#0",
+   "scene": "Song_10",
+   "sourceScene": "Song_10",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "CITY_OF_SONG",
+   "group": "Citadel Spa",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    67.45503983249819,
+    46.4583797454834
+   ],
+   "sceneSize": [
+    127,
+    70
+   ],
+   "poolWidth": 11.736330609474408,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Song_10#1",
+   "scene": "Song_10",
+   "sourceScene": "Song_10",
+   "go": "Surface Water Region (1)",
+   "kind": "water",
+   "mapZone": "CITY_OF_SONG",
+   "group": "Citadel Spa",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    90.40503678074037,
+    46.4583797454834
+   ],
+   "sceneSize": [
+    127,
+    70
+   ],
+   "poolWidth": 11.736330609474408,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Sprintmaster_Cave#0",
+   "scene": "Sprintmaster_Cave",
+   "sourceScene": "Sprintmaster_Cave",
+   "go": "Ankle Drip Region",
+   "kind": "water",
+   "mapZone": "WILDS",
+   "group": "Sprintmaster Cave",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    135.59404373168945,
+    5.095913887023926
+   ],
+   "sceneSize": [
+    236,
+    51
+   ],
+   "poolWidth": 92.1052474975586,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Tut_02#0",
+   "scene": "Tut_02",
+   "sourceScene": "Tut_02",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "MOSS_CAVE",
+   "group": "Moss",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    31.994295672117005,
+    6.162381172180176
+   ],
+   "sceneSize": [
+    150,
+    59
+   ],
+   "poolWidth": 52.906647067369704,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Under_07b#0",
+   "scene": "Under_07b",
+   "sourceScene": "Under_07b",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "CITY_OF_SONG",
+   "group": "Citadel Fountain",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    82.25034834103235,
+    79.97107124328613
+   ],
+   "sceneSize": [
+    105,
+    100
+   ],
+   "poolWidth": 9.71539503326369,
+   "oneOff": {
+    "group": "Item Rosary String Medium",
+    "chance": 35.0,
+    "boolId": "Surface Water Region",
+    "boolScene": "Under_07b"
+   },
+   "variant": null
+  },
+  {
+   "key": "Under_07b#1",
+   "scene": "Under_07b",
+   "sourceScene": "Under_07b",
+   "go": "Surface Water Region (1)",
+   "kind": "water",
+   "mapZone": "CITY_OF_SONG",
+   "group": "Citadel Fountain",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    85.85953923616376,
+    85.15107250213623
+   ],
+   "sceneSize": [
+    105,
+    100
+   ],
+   "poolWidth": 8.332407355656528,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Under_07b#2",
+   "scene": "Under_07b",
+   "sourceScene": "Under_07b",
+   "go": "Surface Water Region (3)",
+   "kind": "water",
+   "mapZone": "CITY_OF_SONG",
+   "group": "Citadel Fountain",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    85.85953923616376,
+    83.6610746383667
+   ],
+   "sceneSize": [
+    105,
+    100
+   ],
+   "poolWidth": 9.12753216305589,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Under_13#0",
+   "scene": "Under_13",
+   "sourceScene": "Under_13",
+   "go": "Lava Box",
+   "kind": "lava",
+   "mapZone": "UNDERSTORE",
+   "group": "Lava Cauldron",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    46.80540084838867,
+    4.179013252258301
+   ],
+   "sceneSize": [
+    52,
+    130
+   ],
+   "poolWidth": 134.7422637939453,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Under_18#0",
+   "scene": "Under_18",
+   "sourceScene": "Under_18",
+   "go": "Lava Box",
+   "kind": "lava",
+   "mapZone": "UNDERSTORE",
+   "group": "Lava Cauldron Core",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    65.2154655456543,
+    5.519013404846191
+   ],
+   "sceneSize": [
+    160,
+    50
+   ],
+   "poolWidth": 134.7422637939453,
+   "oneOff": {
+    "group": "Item Pristine Core",
+    "chance": 10.0,
+    "boolId": "Lava Box",
+    "boolScene": "Under_18"
+   },
+   "variant": null
+  },
+  {
+   "key": "Under_19#0",
+   "scene": "Under_19",
+   "sourceScene": "Under_19",
+   "go": "Lava Box (1)",
+   "kind": "lava",
+   "mapZone": "CITY_OF_SONG",
+   "group": "Lava Cauldron",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    87.18601435506753,
+    4.179013252258301
+   ],
+   "sceneSize": [
+    170,
+    24
+   ],
+   "poolWidth": 170.3439931412977,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Under_19b#0",
+   "scene": "Under_19b",
+   "sourceScene": "Under_19b",
+   "go": "Lava Box (1)",
+   "kind": "lava",
+   "mapZone": "CITY_OF_SONG",
+   "group": "Lava Cauldron",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    104.41179602793909,
+    1.2490129470825195
+   ],
+   "sceneSize": [
+    135,
+    22
+   ],
+   "poolWidth": 35.24358312621371,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Weave_03#0",
+   "scene": "Weave_03",
+   "sourceScene": "Weave_03",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "WEAVER_SHRINE",
+   "group": "Moss Weave Low",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    44.27785300183132,
+    1.0323810577392578
+   ],
+   "sceneSize": [
+    284,
+    35
+   ],
+   "poolWidth": 38.849726606210425,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Weave_03#1",
+   "scene": "Weave_03",
+   "sourceScene": "Weave_03",
+   "go": "Surface Water Region (1)",
+   "kind": "water",
+   "mapZone": "WEAVER_SHRINE",
+   "group": "Moss Weave Low",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    230.88673254820787,
+    -0.21761870384216309
+   ],
+   "sceneSize": [
+    284,
+    35
+   ],
+   "poolWidth": 45.64842524945652,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Weave_03#2",
+   "scene": "Weave_03",
+   "sourceScene": "Weave_03",
+   "go": "Surface Water Region (2)",
+   "kind": "water",
+   "mapZone": "WEAVER_SHRINE",
+   "group": "Moss Weave Low",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    123.64501194009335,
+    -2.00761878490448
+   ],
+   "sceneSize": [
+    284,
+    35
+   ],
+   "poolWidth": 20.525249758673,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Weave_05b#0",
+   "scene": "Weave_05b",
+   "sourceScene": "Weave_05b",
+   "go": "Lava Box",
+   "kind": "lava",
+   "mapZone": "WEAVER_SHRINE",
+   "group": "Lava Marrow Weave",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    218.79546356201172,
+    -2.550986886024475
+   ],
+   "sceneSize": [
+    221,
+    43
+   ],
+   "poolWidth": 134.7422637939453,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Weave_07#0",
+   "scene": "Weave_07",
+   "sourceScene": "Weave_07",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "WEAVER_SHRINE",
+   "group": "Moss Weave Low",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    18.898076299105924,
+    98.5623836517334
+   ],
+   "sceneSize": [
+    60,
+    120
+   ],
+   "poolWidth": 36.1772615556024,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Weave_08#0",
+   "scene": "Weave_08",
+   "sourceScene": "Weave_08",
+   "go": "Lava Box",
+   "kind": "lava",
+   "mapZone": "WEAVER_SHRINE",
+   "group": "Lava",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    95.85546875,
+    0.9290132522583008
+   ],
+   "sceneSize": [
+    77,
+    67
+   ],
+   "poolWidth": 134.7422637939453,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Weave_11#0",
+   "scene": "Weave_11",
+   "sourceScene": "Weave_11",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "WEAVER_SHRINE",
+   "group": "Moss Weave",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    13.930737522861818,
+    0.12238121032714844
+   ],
+   "sceneSize": [
+    130,
+    32
+   ],
+   "poolWidth": 18.681592235764583,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Weave_11#1",
+   "scene": "Weave_11",
+   "sourceScene": "Weave_11",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "WEAVER_SHRINE",
+   "group": "Moss Weave",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    84.8989775622299,
+    -0.4139242172241211
+   ],
+   "sceneSize": [
+    130,
+    32
+   ],
+   "poolWidth": 12.91572812092113,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Wisp_02#0",
+   "scene": "Wisp_02",
+   "sourceScene": "Wisp_02",
+   "go": "Surface Water Region",
+   "kind": "water",
+   "mapZone": "WISP",
+   "group": "Greymoor Wisp",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    118.90912339510032,
+    7.3623809814453125
+   ],
+   "sceneSize": [
+    230,
+    46
+   ],
+   "poolWidth": 61.19664108219695,
+   "oneOff": null,
+   "variant": null
+  },
+  {
+   "key": "Wisp_07#0",
+   "scene": "Wisp_07",
+   "sourceScene": "Wisp_07",
+   "go": "Surface Water Region (1)",
+   "kind": "water",
+   "mapZone": "WISP",
+   "group": "Swamp Sinners High",
+   "groupIsZoneFallback": false,
+   "anchor": [
+    254.66164635785935,
+    0.48238110542297363
+   ],
+   "sceneSize": [
+    290,
+    39
+   ],
+   "poolWidth": 67.06474703203912,
+   "oneOff": null,
+   "variant": null
+  }
+ ]
+}
