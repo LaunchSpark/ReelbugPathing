@@ -15,6 +15,11 @@
     <Reference Include="Unity.InputSystem" HintPath="$(GameManaged)\Unity.InputSystem.dll" Private="false" />
   </ItemGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\ReelbugFishing.Core\ReelbugFishing.Core.csproj" />
+    <EmbeddedResource Include="Resources\snapshot.json" LogicalName="ReelbugFishing.snapshot.json" />
+  </ItemGroup>
+
   <!-- Copy the plugin into the mod manager profile after every build. -->
   <Target Name="Deploy" AfterTargets="Build" Condition="Exists('$(ProfileDir)\BepInEx')">
     <ItemGroup>
