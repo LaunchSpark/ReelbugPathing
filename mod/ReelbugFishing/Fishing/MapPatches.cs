@@ -40,8 +40,8 @@ namespace ReelbugFishing.Fishing
             AccessTools.FieldRefAccess<InventoryMapManager, TeamCherry.Localization.LocalisedString>("keyShowText");
 
         /// <summary>The sprite the S prompt shows in place of its label when the next press enters
-        /// fishing mode. Task 11 points this at the water marker sprite.</summary>
-        internal static Func<Sprite> PromptSprite = PromptSprites.Fallback;
+        /// fishing mode: the water marker.</summary>
+        internal static Func<Sprite> PromptSprite = () => Game.GameUi.FindSprite(Game.GameUi.WaterMarker);
 
         private const string PromptIconName = "ReelbugFishing Prompt Icon";
 
@@ -251,30 +251,5 @@ namespace ReelbugFishing.Fishing
                 if (!isZoomed) FishingMode.Instance?.Exit("map unzoomed");
             }
         }
-    }
-
-    /// <summary>Stand-in prompt sprite until Task 11 adds the water marker: a reelbug species icon.</summary>
-    internal static class PromptSprites
-    {
-        private static Sprite _cached;
-
-        internal static Sprite Fallback()
-        {
-            if (_cached != null) return _cached;
-            foreach (var item in Resources.FindObjectsOfTypeAll<CollectableItemReelbug>())
-            {
-                Sprite s = null;
-                try { s = item.GetIcon(CollectableItem.ReadSource.Inventory); } catch (Exception) { }
-                if (s == null) continue;
-                if (_cached == null || string.CompareOrdinal(item.name, _cachedName) < 0)
-                {
-                    _cached = s;
-                    _cachedName = item.name;
-                }
-            }
-            return _cached;
-        }
-
-        private static string _cachedName;
     }
 }

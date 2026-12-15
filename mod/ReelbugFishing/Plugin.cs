@@ -39,7 +39,7 @@ namespace ReelbugFishing
                 Odds.PrecomputeLifeblood();
                 Log.LogInfo($"Lifeblood odds ready in {sw.ElapsedMilliseconds} ms");
             });
-            gameObject.AddComponent<FishingMode>();
+            MarkerLayer.Install(gameObject.AddComponent<FishingMode>());
             if (Cfg.DebugCommands.Value) gameObject.AddComponent<Testing.DebugCommands>();
             new Harmony(Guid).PatchAll(typeof(Plugin).Assembly);
             Log.LogInfo($"Reelbug Fishing loaded: {Data.Spots.Count} spots, data from game build {Data.Meta.GameBuild}");
