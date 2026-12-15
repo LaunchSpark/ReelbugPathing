@@ -67,6 +67,54 @@ def world_pos(objs, transform_pid):
     return x, y, sx, sy
 
 
+TILEMAP_TAG = 20000  # first custom tag; GameManager.RefreshTilemapInfo looks for a root GameObject tagged "TileMap"
+
+
+def value_type(obj, path=("itemData", "Value")):
+    """Typetree type name of a nested field (UInt8 for PersistentBoolItem, int for PersistentIntItem)."""
+    def find(n, rest):
+        if n.m_Name != rest[0]:
+            return None
+        if len(rest) == 1:
+            return n.m_Type
+        for c in n.m_Children or []:
+            r = find(c, rest[1:])
+            if r:
+                return r
+        return None
+    for c in obj.serialized_type.node.m_Children:
+        r = find(c, path)
+        if r:
+            return r
+    return None
+
+
+def scene_info(env, objs_by_file, fallback):
+    """Real-case scene name from the bundle's AssetBundle container, and the scene tilemap size
+    (the tk2dTileMap the game picks: root GameObject tagged TileMap, else any tagged, else any)."""
+    name, candidates = fallback, []
+    for objs in objs_by_file:
+        for obj in objs.values():
+            if obj.type.name == "AssetBundle":
+                for path, _ in obj.read_typetree().get("m_Container", []):
+                    if path.endswith(".unity"):
+                        name = os.path.splitext(os.path.basename(path))[0]
+            elif obj.type.name == "MonoBehaviour":
+                try:
+                    tt = obj.read_typetree()
+                except Exception:  # noqa: BLE001
+                    continue
+                if "partitionSizeX" in tt and "width" in tt and "height" in tt:
+                    go, comps = go_info(objs, tt["m_GameObject"]["m_PathID"])
+                    root = any(objs[c].type.name == "Transform" and objs[c].read_typetree()["m_Father"]["m_PathID"] == 0
+                               for c in comps if c in objs)
+                    rank = 0 if (root and go["m_Tag"] == TILEMAP_TAG) else 1 if go["m_Tag"] == TILEMAP_TAG else 2
+                    candidates.append((rank, go["m_Name"], tt["width"], tt["height"]))
+    candidates.sort(key=lambda c: c[0])
+    size = [candidates[0][2], candidates[0][3]] if candidates else None
+    return name, size, len([c for c in candidates if c[0] == 0])
+
+
 def go_info(objs, go_pid):
     go = objs[go_pid].read_typetree()
     comps = [c["component"]["m_PathID"] for c in go["m_Component"]]
@@ -81,6 +129,9 @@ def scan_bundle(path):
         env = UnityPy.load(path)
     except Exception as e:  # noqa: BLE001
         return scene, [], {}, f"load error: {e}"
+    objs_by_file = [getattr(sf, "objects", None) or {} for f in env.files.values()
+                    for sf in getattr(f, "files", {f.name: f}).values()]
+    scene_name, scene_size, root_tilemaps = scene_info(env, objs_by_file, scene)
     for f in env.files.values():
         files = getattr(f, "files", {f.name: f})
         for sf in files.values():
@@ -170,11 +221,16 @@ def scan_bundle(path):
                                             break
                                     fsms.setdefault(f"Corpse Splash {logic_hash}", {"logic": logic})
                             elif "itemData" in ct and isinstance(ct["itemData"], dict) and "IsSemiPersistent" in ct["itemData"]:
+                                vt = value_type(c)
                                 entry.setdefault("persistentItems", []).append(
-                                    {"go": g["m_Name"], **{k: ct["itemData"].get(k) for k in ("ID", "SceneName", "IsSemiPersistent", "Value")}})
+                                    {"go": g["m_Name"], "kind": {"UInt8": "bool", "bool": "bool", "int": "int"}.get(vt, vt),
+                                     **{k: ct["itemData"].get(k) for k in ("ID", "SceneName", "IsSemiPersistent", "Value")}})
                 out.append(entry)
     for entry in out:
         entry["sceneMapZone"] = scene_map_zone
+        entry["sceneName"] = scene_name
+        entry["sceneSize"] = scene_size
+        entry["rootTilemaps"] = root_tilemaps
     return scene, out, fsms, None
 
 

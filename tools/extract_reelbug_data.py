@@ -55,6 +55,38 @@ def load_localisation(resources_assets):
     return table
 
 
+# WorldInfo.SubSceneNameSuffixes: additive sub-scenes share their base scene's map piece, tilemap and save keys.
+SUB_SCENE_SUFFIXES = ["_boss_defeated", "_boss", "_preload", "_bellway", "_mapper", "_boss_golem", "_boss_golem_rest",
+                      "_boss_beastfly", "_additive", "_pre", "_caravan", "_festival"]
+
+
+def base_scene_name(name):
+    """GameManager.InternalBaseSceneName: strip the first matching sub-scene suffix (case-insensitive)."""
+    for suffix in SUB_SCENE_SUFFIXES:
+        if name.lower().endswith(suffix):
+            return name[:-len(suffix)]
+    return name
+
+
+def game_build():
+    """Steam build id recorded when the game code was copied (gamecode/VERSION.txt)."""
+    path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "gamecode", "VERSION.txt")
+    m = re.search(r"buildid (\d+)", open(path, encoding="utf-8").read())
+    return m.group(1) if m else None
+
+
+def one_off(s):
+    """ReelbugSource one-off group and the PersistentBoolItem that saves caughtReelbugPersistent.
+    PersistentItem.EnsureSaveData: empty ID -> GameObject name, empty SceneName -> base scene name."""
+    if not s.get("persistentGroup"):
+        return None
+    bools = [p for p in s.get("persistentItems", []) if p.get("kind") == "bool" and p["go"] == s["go"]]
+    assert len(bools) == 1, f"{s['key']}: {len(bools)} bool items on the source object"
+    b = bools[0]
+    return {"group": s["persistentGroup"], "chance": s["persistentChance"],
+            "boolId": b["ID"] or s["go"], "boolScene": b["SceneName"] or s["baseScene"]}
+
+
 def main():
     data_dir, sources_path, out_path = sys.argv[1:4]
     aa = os.path.join(data_dir, "StreamingAssets", "aa", "StandaloneWindows64")
@@ -112,8 +144,19 @@ def main():
             zone_defaults = {MAP_ZONES[i]: name_of(p) for i, p in enumerate(t["mapZoneDefaultGroups"])}
 
     scan = json.load(open(sources_path, encoding="utf-8"))["sources"]
-    sources = []
+    sources, scene_sizes, per_scene = [], {}, {}
     for s in scan:
+        s = dict(s)
+        scene_name = s.get("sceneName") or s["scene"]
+        size = s.pop("sceneSize", None)
+        s.pop("rootTilemaps", None)
+        if size:
+            scene_sizes[scene_name] = size
+        index = per_scene.get(scene_name, 0)
+        per_scene[scene_name] = index + 1
+        s["sceneName"], s["index"], s["key"] = scene_name, index, f"{scene_name}#{index}"
+        s["baseScene"] = base_scene_name(scene_name)
+        s["oneOff"] = one_off(s)
         zone = MAP_ZONES[s["sceneMapZone"]] if s.get("sceneMapZone") is not None else None
         effective = s["group"] or (zone_defaults.get(zone) if zone else None)
         # ReelbugSource.CanCatchReelbug (rejectLure / flow hazard / lavafall) and the Linecaster Lure
@@ -127,11 +170,14 @@ def main():
     out = {
         "meta": {
             "source": "Extracted from the local game install by tools/extract_reelbug_data.py",
+            "gameBuild": game_build(),
+            "unityVersion": UnityPy.config.FALLBACK_UNITY_VERSION,
             "notes": "weights are raw ReelbugGroup.Probability values (not normalised)",
         },
         "reelbugs": dict(sorted(reelbugs.items())),
         "groups": dict(sorted(groups.items())),
         "mapZoneDefaultGroups": zone_defaults,
+        "sceneSizes": dict(sorted(scene_sizes.items())),
         "sources": sources,
     }
     os.makedirs(os.path.dirname(os.path.abspath(out_path)), exist_ok=True)
