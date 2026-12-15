@@ -27,6 +27,8 @@ namespace ReelbugFishing.Testing
     ///   shot &lt;name&gt;            screenshot to reelbug_debug/&lt;name&gt;.png
     ///   state                  one line of map, pin and fishing state
     ///   echo &lt;text&gt;            write text to out.txt
+    ///   lang [code]            print the game language; with a code (EN, DE, JA ...) switch to it at runtime.
+    ///                          The game remembers the switch (M2H_lastLanguage): switch back when done.
     ///   sprites &lt;regex&gt; [max]  list loaded sprites whose name matches (case-insensitive); tex=&lt;regex&gt; matches the atlas name
     ///   sheet &lt;regex&gt; &lt;name&gt; [max]  contact sheet PNG of matching sprites; cell numbers listed in out.txt
     ///   tree &lt;name&gt; [depth]    hierarchy (layer, active, components) of loaded objects with that name; default depth 2
@@ -132,8 +134,38 @@ namespace ReelbugFishing.Testing
                                 Write($"PD {f}={(fi == null ? "(no field)" : fi.GetValue(PlayerData.instance)?.ToString() ?? "null")}");
                             }
                             break;
+                        case "text":
+                            foreach (var t in Resources.FindObjectsOfTypeAll<TMProOld.TMP_Text>().Where(t => t != null && t.name == parts[1].Replace('_', ' ') && t.gameObject.scene.IsValid()).Take(int.Parse(parts.Length > 2 ? parts[2] : "5")))
+                            {
+                                var r = t.GetComponent<Renderer>();
+                                Write($"TEXT {PathOf(t.transform)} '{t.text}' size={t.fontSize} color={t.color} bounds={t.textBounds.size} "
+                                      + $"renderer={(r != null ? (r.enabled ? "on" : "off") + " " + r.sortingLayerName + "/" + r.sortingOrder + " mat=" + (r.sharedMaterial != null ? r.sharedMaterial.name : "-") : "-")}");
+                            }
+                            break;
+                        case "glyphs":
+                            Glyphs(parts[1], parts.Length > 2 ? parts[2] : "\u221e\u00d7%?!~0123456789.");
+                            break;
+                        case "items":
+                            Items(parts[1]);
+                            break;
+                        case "goto":
+                        {
+                            var target = MarkerLayer.Current?.Markers.FirstOrDefault(m => m.Keys.Contains(parts[1]));
+                            if (target == null || FishingCursor.Current == null) Write($"GOTO no marker {parts[1]} (fishing off, hidden or merged under another key)");
+                            else { FishingCursor.Current.JumpTo(target); Write($"GOTO {string.Join(",", target.Keys)}"); }
+                            break;
+                        }
                         case "markers":
                             Markers(parts.Length > 1 ? parts[1] : ".");
+                            break;
+                        case "lang":
+                            if (parts.Length > 1)
+                            {
+                                var ok = TeamCherry.Localization.Language.SwitchLanguage(parts[1]);
+                                GameManager.instance.RefreshLocalization();
+                                Write($"LANG switch {parts[1]} {(ok ? "ok" : "FAILED")}");
+                            }
+                            Write($"LANG current={TeamCherry.Localization.Language.CurrentLanguage()} available={string.Join(",", TeamCherry.Localization.Language.GetLanguages())}");
                             break;
                         case "echo":
                             Write(line.Substring(4).Trim());
@@ -375,6 +407,50 @@ namespace ReelbugFishing.Testing
                 Write($"CAM {PathOf(c.transform)} {(c.isActiveAndEnabled ? "on" : "off")} depth={c.depth} ortho={c.orthographic} size={c.orthographicSize} "
                       + $"target={(c.targetTexture != null ? c.targetTexture.name : "screen")} mask=[{string.Join(" ", layers)}]");
             }
+        }
+
+        /// <summary>For the TextMeshPro objects with this name: their font, size, and which of the characters
+        /// the font (with fallbacks) can draw.</summary>
+        private static void Glyphs(string objectName, string chars)
+        {
+            foreach (var t in Resources.FindObjectsOfTypeAll<TMProOld.TMP_Text>().Where(t => t != null && t.name == objectName.Replace('_', ' ')).Take(3))
+            {
+                var f = t.font;
+                string missing = f == null ? chars : new string(chars.Where(c => !f.HasCharacter(c, true)).ToArray());
+                Write($"GLYPHS {PathOf(t.transform)} font={(f != null ? f.name : "-")} size={t.fontSize} color={t.color} missing='{missing}'");
+            }
+            Write("GLYPHS done");
+        }
+
+        /// <summary>Loaded CollectableItems and ToolItems whose asset name or display name matches a regex:
+        /// asset name, localised display name, icon sprite.</summary>
+        private static void Items(string pattern)
+        {
+            var rx = new System.Text.RegularExpressions.Regex(pattern, System.Text.RegularExpressions.RegexOptions.IgnoreCase);
+            foreach (var it in Resources.FindObjectsOfTypeAll<CollectableItem>())
+            {
+                string dn = null;
+                Sprite icon = null;
+                try { dn = it.GetDisplayName(CollectableItem.ReadSource.Inventory); icon = it.GetIcon(CollectableItem.ReadSource.Inventory); } catch { }
+                if (!rx.IsMatch(it.name) && !(dn != null && rx.IsMatch(dn))) continue;
+                Write($"ITEM collectable {it.name} [{it.GetType().Name}] name='{dn}' icon={(icon != null ? icon.name : "-")}");
+            }
+            foreach (var t in Resources.FindObjectsOfTypeAll<ToolItem>())
+            {
+                string dn = null;
+                Sprite icon = null;
+                try { dn = t.DisplayName; icon = t.InventorySpriteBase; } catch { }
+                if (!rx.IsMatch(t.name) && !(dn != null && rx.IsMatch(dn))) continue;
+                Write($"ITEM tool {t.name} [{t.GetType().Name}] name='{dn}' icon={(icon != null ? icon.name : "-")}");
+            }
+            foreach (var r in Resources.FindObjectsOfTypeAll<EnemyJournalRecord>())
+            {
+                string dn = null;
+                try { dn = r.DisplayName; } catch { }
+                if (!rx.IsMatch(r.name) && !(dn != null && rx.IsMatch(dn))) continue;
+                Write($"ITEM journal {r.name} name='{dn}' icon={(r.IconSprite != null ? r.IconSprite.name : "-")}");
+            }
+            Write("ITEMS done");
         }
 
         /// <summary>The fishing markers whose spot keys or scene match a regex: keys, status, GameMap local position.</summary>

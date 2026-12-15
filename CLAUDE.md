@@ -59,12 +59,17 @@ Commands, one per argument:
 | `shot <name>` | Screenshot to `<profile>\BepInEx\reelbug_debug\<name>.png`. Open it with the Read tool to see it. |
 | `state` | One line: game state, UI state (`ui=<UIState>/<MainMenuState>`), scene, map pane (zoomed, zooming, map FSM state), pin state (0 PinsAndKey, 1 Pins, 2 None), pins shown, fishing mode, and while fishing the marker the cursor is locked on (`lock=<keys>` or `lock=-`). |
 | `markers [regex]` | Fishing markers whose spot keys or scene match: keys, group, P(new), dull, badge, GameMap local position. |
+| `goto <spot key>` | While fishing: pan the map to that spot's marker and put the cursor on it (the panel opens). |
+| `text <name> [n]` | TextMeshPro objects with that name (`_` for spaces): text, size, colour, bounds, renderer state. |
+| `items <regex>` | Loaded CollectableItems, ToolItems and Journal records: asset name, localised name, icon. |
+| `glyphs <name> [chars]` | Which characters the named text objects' fonts can draw. |
 | `pd <field> ...` | Read PlayerData fields (read only). |
 | `sprites <regex\|tex=regex> [max]` | List loaded sprites by name (or texture name). |
 | `sheet <regex> <name> [max]` | Contact sheet of matching sprites to `<name>.png`, with `CELL` lines naming each cell. |
 | `tree <name> [depth]` | Dump a loaded GameObject's children: layer, position, components, sprite and sorting. |
 | `cams` | List cameras with culling masks and render targets. |
 | `used <ComponentType>` | Count the sprites used by loaded components of that type. |
+| `lang [code]` | Print the game language and the available codes; with a code (`DE`, `JA` ...) switch to it. The game remembers the switch: switch back (`lang EN`) in the same session. |
 | `echo <text>` | Write a marker line to the output. |
 
 `game_cmd.py` prints the batch's output and returns at its `END` line. Everything also goes to the
