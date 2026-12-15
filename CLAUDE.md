@@ -58,6 +58,13 @@ Commands, one per argument:
 | `until <text> [seconds]` | Wait until the `state` line contains the text (default timeout 30 s); writes `UNTIL ok` or `UNTIL TIMEOUT`. |
 | `shot <name>` | Screenshot to `<profile>\BepInEx\reelbug_debug\<name>.png`. Open it with the Read tool to see it. |
 | `state` | One line: game state, UI state (`ui=<UIState>/<MainMenuState>`), scene, map pane (zoomed, zooming, map FSM state), pin state (0 PinsAndKey, 1 Pins, 2 None), pins shown, fishing mode. |
+| `markers [regex]` | Fishing markers whose spot keys or scene match: keys, group, P(new), dull, badge, GameMap local position. |
+| `pd <field> ...` | Read PlayerData fields (read only). |
+| `sprites <regex\|tex=regex> [max]` | List loaded sprites by name (or texture name). |
+| `sheet <regex> <name> [max]` | Contact sheet of matching sprites to `<name>.png`, with `CELL` lines naming each cell. |
+| `tree <name> [depth]` | Dump a loaded GameObject's children: layer, position, components, sprite and sorting. |
+| `cams` | List cameras with culling masks and render targets. |
+| `used <ComponentType>` | Count the sprites used by loaded components of that type. |
 | `echo <text>` | Write a marker line to the output. |
 
 `game_cmd.py` prints the batch's output and returns at its `END` line. Everything also goes to the
