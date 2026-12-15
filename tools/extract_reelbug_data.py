@@ -167,6 +167,15 @@ def main():
                         "groupIsZoneFallback": s["group"] is None, "castable": castable,
                         "hasStock": bool(cs)})
 
+    # Alternate-state water decoded from the scene FSMs (data/alt_states.json)
+    alt_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "alt_states.json")
+    alt = {v["key"]: v for v in json.load(open(alt_path, encoding="utf-8"))["variants"]}
+    keys = {s["key"] for s in sources}
+    assert set(alt) <= keys, f"alt_states keys not found: {set(alt) - keys}"
+    for s in sources:
+        v = alt.get(s["key"])
+        s["variant"] = {k: x for k, x in v.items() if k not in ("key", "source")} if v else None
+
     out = {
         "meta": {
             "source": "Extracted from the local game install by tools/extract_reelbug_data.py",

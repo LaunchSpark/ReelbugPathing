@@ -4772,7 +4772,8 @@
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": false,
    "castable": false,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "abyss_05",
@@ -4850,7 +4851,8 @@
    "effectiveGroup": "Pharloom Generic",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "abyss_05",
@@ -4928,7 +4930,8 @@
    "effectiveGroup": "Pharloom Generic",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "abyss_07",
@@ -5006,7 +5009,8 @@
    "effectiveGroup": "Pharloom Generic",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "abyss_08",
@@ -5084,7 +5088,8 @@
    "effectiveGroup": "Pharloom Generic",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "abyss_09",
@@ -5150,7 +5155,8 @@
    "effectiveGroup": "Lava Dock Low",
    "groupIsZoneFallback": false,
    "castable": false,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "abyss_09",
@@ -5216,7 +5222,8 @@
    "effectiveGroup": "Lava Dock Low",
    "groupIsZoneFallback": false,
    "castable": false,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "abyss_09",
@@ -5282,7 +5289,8 @@
    "effectiveGroup": "Lava Dock Low",
    "groupIsZoneFallback": false,
    "castable": false,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "abyss_09",
@@ -5348,7 +5356,8 @@
    "effectiveGroup": "Lava Dock Low",
    "groupIsZoneFallback": false,
    "castable": false,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "abyss_09",
@@ -5414,7 +5423,8 @@
    "effectiveGroup": "Lava Dock Low",
    "groupIsZoneFallback": false,
    "castable": false,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "abyss_09",
@@ -5480,7 +5490,8 @@
    "effectiveGroup": "Lava Dock Low",
    "groupIsZoneFallback": false,
    "castable": false,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "abyss_09",
@@ -5546,7 +5557,8 @@
    "effectiveGroup": "Lava Dock Low",
    "groupIsZoneFallback": false,
    "castable": false,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "abyss_09",
@@ -5612,7 +5624,8 @@
    "effectiveGroup": "Lava Dock Low",
    "groupIsZoneFallback": false,
    "castable": false,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "abyss_09",
@@ -5678,7 +5691,8 @@
    "effectiveGroup": "Lava Dock Low",
    "groupIsZoneFallback": false,
    "castable": false,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "abyss_09",
@@ -5744,7 +5758,8 @@
    "effectiveGroup": "Lava Dock Low",
    "groupIsZoneFallback": false,
    "castable": false,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "abyss_09",
@@ -5810,7 +5825,8 @@
    "effectiveGroup": "Lava Dock Low",
    "groupIsZoneFallback": false,
    "castable": false,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "abyss_09",
@@ -5876,7 +5892,8 @@
    "effectiveGroup": "Lava Dock Low",
    "groupIsZoneFallback": false,
    "castable": false,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "abyss_09",
@@ -5942,7 +5959,8 @@
    "effectiveGroup": "Lava Dock Low",
    "groupIsZoneFallback": false,
    "castable": false,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "abyss_09",
@@ -6008,7 +6026,8 @@
    "effectiveGroup": "Lava Dock Low",
    "groupIsZoneFallback": false,
    "castable": false,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "abyss_09",
@@ -6074,7 +6093,8 @@
    "effectiveGroup": "Lava Dock Low",
    "groupIsZoneFallback": false,
    "castable": false,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "abyss_09",
@@ -6140,7 +6160,8 @@
    "effectiveGroup": "Lava Dock Low",
    "groupIsZoneFallback": false,
    "castable": false,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "abyss_09",
@@ -6206,7 +6227,8 @@
    "effectiveGroup": "Lava Dock Low",
    "groupIsZoneFallback": false,
    "castable": false,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "abyss_09",
@@ -6272,7 +6294,8 @@
    "effectiveGroup": "Lava Dock Low",
    "groupIsZoneFallback": false,
    "castable": false,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "abyss_09",
@@ -6305,7 +6328,8 @@
    "effectiveGroup": "Pharloom Generic",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "abyss_09",
@@ -6338,7 +6362,8 @@
    "effectiveGroup": "Pharloom Generic",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "abyss_09",
@@ -6371,7 +6396,8 @@
    "effectiveGroup": "Pharloom Generic",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "abyss_09",
@@ -6404,7 +6430,8 @@
    "effectiveGroup": "Pharloom Generic",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "abyss_09",
@@ -6437,7 +6464,8 @@
    "effectiveGroup": "Pharloom Generic",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "abyss_09",
@@ -6470,7 +6498,8 @@
    "effectiveGroup": "Pharloom Generic",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "abyss_09",
@@ -6503,7 +6532,8 @@
    "effectiveGroup": "Pharloom Generic",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "abyss_09",
@@ -6536,7 +6566,8 @@
    "effectiveGroup": "Pharloom Generic",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "abyss_09",
@@ -6569,7 +6600,8 @@
    "effectiveGroup": "Pharloom Generic",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "abyss_09",
@@ -6602,7 +6634,8 @@
    "effectiveGroup": "Pharloom Generic",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "abyss_09",
@@ -6635,7 +6668,8 @@
    "effectiveGroup": "Pharloom Generic",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "abyss_09",
@@ -6668,7 +6702,8 @@
    "effectiveGroup": "Pharloom Generic",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "abyss_09",
@@ -6701,7 +6736,8 @@
    "effectiveGroup": "Pharloom Generic",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "abyss_09",
@@ -6734,7 +6770,8 @@
    "effectiveGroup": "Pharloom Generic",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "aqueduct_01",
@@ -6812,7 +6849,8 @@
    "effectiveGroup": "Swamp Aqueduct High",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "aqueduct_03",
@@ -6890,7 +6928,8 @@
    "effectiveGroup": "Swamp Aqueduct Low",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "aqueduct_04",
@@ -6968,7 +7007,8 @@
    "effectiveGroup": "Swamp Aqueduct Low",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "aqueduct_05",
@@ -7046,7 +7086,8 @@
    "effectiveGroup": "Swamp Aqueduct High",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "aqueduct_05",
@@ -7124,7 +7165,30 @@
    "effectiveGroup": "White Lake",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": {
+    "set": "aqueduct_05",
+    "label": "Before the Flea Festival",
+    "condition": {
+     "kind": "not",
+     "condition": {
+      "kind": "all",
+      "conditions": [
+       {
+        "kind": "playerDataInt",
+        "field": "CaravanTroupeLocation",
+        "op": "==",
+        "value": 3
+       },
+       {
+        "kind": "playerDataBool",
+        "field": "FleaGamesStarted",
+        "equals": true
+       }
+      ]
+     }
+    }
+   }
   },
   {
    "scene": "aqueduct_05_festival",
@@ -7202,7 +7266,27 @@
    "effectiveGroup": "White Lake",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": {
+    "set": "aqueduct_05",
+    "label": "During the Flea Festival",
+    "condition": {
+     "kind": "all",
+     "conditions": [
+      {
+       "kind": "playerDataInt",
+       "field": "CaravanTroupeLocation",
+       "op": "==",
+       "value": 3
+      },
+      {
+       "kind": "playerDataBool",
+       "field": "FleaGamesStarted",
+       "equals": true
+      }
+     ]
+    }
+   }
   },
   {
    "scene": "aqueduct_06",
@@ -7280,7 +7364,8 @@
    "effectiveGroup": "Swamp Aqueduct High",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "aqueduct_08",
@@ -7358,7 +7443,8 @@
    "effectiveGroup": "Swamp Aqueduct Low",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "arborium_05",
@@ -7436,7 +7522,8 @@
    "effectiveGroup": "Memorium Shellwood",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "arborium_05",
@@ -7514,7 +7601,8 @@
    "effectiveGroup": "Memorium Shellwood",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "arborium_05",
@@ -7592,7 +7680,8 @@
    "effectiveGroup": "Memorium Shellwood",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "arborium_09",
@@ -7670,7 +7759,8 @@
    "effectiveGroup": "Memorium Verdania",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_01",
@@ -7752,7 +7842,8 @@
    "effectiveGroup": "Bay Town",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_01",
@@ -7834,7 +7925,8 @@
    "effectiveGroup": "Bay Left",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_03",
@@ -7912,7 +8004,8 @@
    "effectiveGroup": "Bay Left",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_04",
@@ -7990,7 +8083,8 @@
    "effectiveGroup": "Bay Left",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_04",
@@ -8068,7 +8162,8 @@
    "effectiveGroup": "Bay Left",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_04",
@@ -8146,7 +8241,8 @@
    "effectiveGroup": "Swamp Bilewater Low",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_04",
@@ -8224,7 +8320,8 @@
    "effectiveGroup": "Swamp Bilewater Low",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_05",
@@ -8302,7 +8399,8 @@
    "effectiveGroup": "White Lake Descent",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_05",
@@ -8380,7 +8478,8 @@
    "effectiveGroup": "White Lake Descent",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_05",
@@ -8458,7 +8557,8 @@
    "effectiveGroup": "White Lake Descent",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_05",
@@ -8536,7 +8636,8 @@
    "effectiveGroup": "White Lake Descent",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_05",
@@ -8614,7 +8715,8 @@
    "effectiveGroup": "White Lake Descent",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_05",
@@ -8692,7 +8794,8 @@
    "effectiveGroup": "White Lake Descent",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_06",
@@ -8770,7 +8873,8 @@
    "effectiveGroup": "Swamp Bilewater Pens Outer",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_armada",
@@ -8852,7 +8956,8 @@
    "effectiveGroup": "Bay Generic",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_cave_01",
@@ -8930,7 +9035,8 @@
    "effectiveGroup": "Bay Kelp Entrance",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_cave_01",
@@ -9008,7 +9114,8 @@
    "effectiveGroup": "Bay Kelp Upper",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_cave_02",
@@ -9086,7 +9193,8 @@
    "effectiveGroup": "Bay Kelp East",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_cave_03",
@@ -9164,7 +9272,8 @@
    "effectiveGroup": "Bay Kelp West",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_cave_03",
@@ -9242,7 +9351,8 @@
    "effectiveGroup": "Bay Kelp West",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_cave_04",
@@ -9320,7 +9430,8 @@
    "effectiveGroup": "Bay Kelp Upper",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_cave_05",
@@ -9398,7 +9509,8 @@
    "effectiveGroup": "Bay Kelp Upper",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_cave_05",
@@ -9476,7 +9588,8 @@
    "effectiveGroup": "Bay Kelp Upper",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_cave_05",
@@ -9554,7 +9667,8 @@
    "effectiveGroup": "Bay Kelp Upper",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_cave_05",
@@ -9632,7 +9746,8 @@
    "effectiveGroup": "Bay Kelp Upper",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_cave_06",
@@ -9710,7 +9825,8 @@
    "effectiveGroup": "Bay Kelp West",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_cave_07",
@@ -9788,7 +9904,8 @@
    "effectiveGroup": "Bay Kelp Lower",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_cave_07",
@@ -9866,7 +9983,8 @@
    "effectiveGroup": "Bay Kelp Lower",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_cave_08",
@@ -9944,7 +10062,8 @@
    "effectiveGroup": "Bay Kelp West",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_cave_08",
@@ -10022,7 +10141,8 @@
    "effectiveGroup": "Bay Kelp West",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_cave_10",
@@ -10100,7 +10220,28 @@
    "effectiveGroup": "Bay Kelp Deep Boss",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": {
+    "set": "bay_cave_10",
+    "label": "Before the Plasmidia fight, the Lifeblood Lure on the left of the pool hooks Plasmidia",
+    "condition": {
+     "kind": "all",
+     "conditions": [
+      {
+       "kind": "playerDataBool",
+       "field": "encounteredBlueAngel",
+       "equals": false
+      },
+      {
+       "kind": "playerDataBool",
+       "field": "defeatedBlueAngel",
+       "equals": false
+      }
+     ]
+    },
+    "lure": "Lifeblood",
+    "attachTo": "Bay_Cave_10#1"
+   }
   },
   {
    "scene": "bay_cave_10",
@@ -10178,7 +10319,8 @@
    "effectiveGroup": "Bay Kelp Deep",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_cave_11",
@@ -10256,7 +10398,8 @@
    "effectiveGroup": "Bay Kelp East",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_cave_11",
@@ -10334,7 +10477,8 @@
    "effectiveGroup": "Bay Kelp East",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_cave_11",
@@ -10412,7 +10556,8 @@
    "effectiveGroup": "Bay Kelp East",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_cave_11",
@@ -10490,7 +10635,8 @@
    "effectiveGroup": "Bay Kelp East",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_cave_12",
@@ -10568,7 +10714,8 @@
    "effectiveGroup": "Bay Kelp Lower",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_cave_12",
@@ -10646,7 +10793,8 @@
    "effectiveGroup": "Bay Kelp Lower",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_cave_12",
@@ -10724,7 +10872,8 @@
    "effectiveGroup": "Bay Kelp Lower",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_cave_12",
@@ -10802,7 +10951,8 @@
    "effectiveGroup": "Bay Kelp Lower",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_cave_sub",
@@ -10880,7 +11030,8 @@
    "effectiveGroup": "Bay Kelp Lower",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_fort_01",
@@ -10962,7 +11113,8 @@
    "effectiveGroup": "Bay Fort",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_fort_02",
@@ -11040,7 +11192,8 @@
    "effectiveGroup": "Bay Fort Inside",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_fort_07",
@@ -11122,7 +11275,8 @@
    "effectiveGroup": "Bay Fort",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_island",
@@ -11204,7 +11358,8 @@
    "effectiveGroup": "Bay Blue Island Left",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_island",
@@ -11282,7 +11437,8 @@
    "effectiveGroup": "Bay Blue Island",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_island",
@@ -11364,7 +11520,8 @@
    "effectiveGroup": "Bay Blue Island Right",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_island_basement",
@@ -11442,7 +11599,8 @@
    "effectiveGroup": "Bay Blue Island Basement",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_island_basement_03",
@@ -11520,7 +11678,8 @@
    "effectiveGroup": "Bay Blue Island Basement",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_island_basement_03",
@@ -11598,7 +11757,8 @@
    "effectiveGroup": "Bay Blue Island Basement",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_island_clam",
@@ -11680,7 +11840,8 @@
    "effectiveGroup": "Bay Clam",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_island_pillars",
@@ -11762,7 +11923,8 @@
    "effectiveGroup": "Bay Pillars",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_island_tavern",
@@ -11844,7 +12006,8 @@
    "effectiveGroup": "Bay Tavern",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_island_test",
@@ -11926,7 +12089,8 @@
    "effectiveGroup": "Bay Reef Left",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_island_test",
@@ -12008,7 +12172,8 @@
    "effectiveGroup": "Bay Reef Mid",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_island_test",
@@ -12090,7 +12255,8 @@
    "effectiveGroup": "Bay Reef Right",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_island_twins",
@@ -12172,7 +12338,8 @@
    "effectiveGroup": "Bay Twins",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_mansion",
@@ -12254,7 +12421,8 @@
    "effectiveGroup": "Bay Mansion",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_mansion_basement",
@@ -12332,7 +12500,8 @@
    "effectiveGroup": "Bay Mansion Basement",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_mansion_basement",
@@ -12410,7 +12579,8 @@
    "effectiveGroup": "Bay Mansion Basement",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_open_sea",
@@ -12492,7 +12662,8 @@
    "effectiveGroup": "Bay Open Sea",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_pirate_intro",
@@ -12574,7 +12745,8 @@
    "effectiveGroup": "Bay Generic",
    "groupIsZoneFallback": true,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_raft",
@@ -12656,7 +12828,8 @@
    "effectiveGroup": "Bay Raft",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_ship_01",
@@ -12738,7 +12911,8 @@
    "effectiveGroup": "Bay Generic",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_ship_01",
@@ -12820,7 +12994,8 @@
    "effectiveGroup": "Bay Generic",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_ship_02",
@@ -12902,7 +13077,8 @@
    "effectiveGroup": "Bay Generic",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_ship_02",
@@ -12984,7 +13160,8 @@
    "effectiveGroup": "Bay Generic",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_ship_02",
@@ -13066,7 +13243,8 @@
    "effectiveGroup": "Bay Generic",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_ship_03",
@@ -13148,7 +13326,8 @@
    "effectiveGroup": "Bay Generic",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_ship_04",
@@ -13230,7 +13409,8 @@
    "effectiveGroup": "Bay Generic",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_ship_05",
@@ -13312,7 +13492,8 @@
    "effectiveGroup": "Bay Generic",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_ship_08",
@@ -13394,7 +13575,8 @@
    "effectiveGroup": "Bay Generic",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_ship_08",
@@ -13476,7 +13658,8 @@
    "effectiveGroup": "Bay Generic",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_treasure_island",
@@ -13558,7 +13741,8 @@
    "effectiveGroup": "Bay Treasure Island",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_treasure_island",
@@ -13640,7 +13824,8 @@
    "effectiveGroup": "Bay Generic",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bay_treasure_island",
@@ -13726,7 +13911,8 @@
    "effectiveGroup": "Bay Generic",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "belltown_room_spare",
@@ -13804,7 +13990,8 @@
    "effectiveGroup": "No Reelbugs",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bone_02",
@@ -13870,7 +14057,8 @@
    "effectiveGroup": "Lava Marrow Left",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bone_09",
@@ -13936,7 +14124,8 @@
    "effectiveGroup": "Lava Marrow Right",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bone_16",
@@ -14002,7 +14191,8 @@
    "effectiveGroup": "Lava Marrow Left",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bone_east_01",
@@ -14068,7 +14258,8 @@
    "effectiveGroup": "Lava Dock High",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bone_east_02",
@@ -14134,7 +14325,8 @@
    "effectiveGroup": "Lava Fields Left",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bone_east_02b",
@@ -14200,7 +14392,8 @@
    "effectiveGroup": "Lava Fields Left",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bone_east_07",
@@ -14266,7 +14459,8 @@
    "effectiveGroup": "Lava Fields Left",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bone_east_08",
@@ -14332,7 +14526,8 @@
    "effectiveGroup": "Lava Fields_Mid",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bone_east_09",
@@ -14398,7 +14593,8 @@
    "effectiveGroup": "Lava Fields_Mid",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bone_east_12",
@@ -14464,7 +14660,8 @@
    "effectiveGroup": "Lava Dock High",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bone_east_14",
@@ -14530,7 +14727,8 @@
    "effectiveGroup": "Lava Fields Right",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bone_east_14b",
@@ -14596,7 +14794,8 @@
    "effectiveGroup": "Lava Fields Right",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bone_east_14b",
@@ -14675,7 +14874,8 @@
    "effectiveGroup": "Lava Fields Right",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bone_east_lavachallenge",
@@ -14741,7 +14941,8 @@
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "bone_east_lavachallenge",
@@ -14807,7 +15008,14 @@
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": {
+    "set": "bone_east_lavachallenge",
+    "label": "Only during the lava challenge's rising lava",
+    "condition": {
+     "kind": "never"
+    }
+   }
   },
   {
    "scene": "bonegrave",
@@ -14898,7 +15106,8 @@
    "effectiveGroup": "Bonegrave",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "clover_01",
@@ -14976,7 +15185,8 @@
    "effectiveGroup": "Verdania",
    "groupIsZoneFallback": true,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "clover_01b",
@@ -15054,7 +15264,8 @@
    "effectiveGroup": "Verdania",
    "groupIsZoneFallback": true,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "clover_01b",
@@ -15132,7 +15343,8 @@
    "effectiveGroup": "Verdania",
    "groupIsZoneFallback": true,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "clover_02c",
@@ -15210,7 +15422,8 @@
    "effectiveGroup": "Verdania",
    "groupIsZoneFallback": true,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "clover_02c",
@@ -15288,7 +15501,8 @@
    "effectiveGroup": "Verdania",
    "groupIsZoneFallback": true,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "clover_02c",
@@ -15366,7 +15580,8 @@
    "effectiveGroup": "Verdania",
    "groupIsZoneFallback": true,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "clover_02c",
@@ -15444,7 +15659,8 @@
    "effectiveGroup": "Verdania",
    "groupIsZoneFallback": true,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "clover_03",
@@ -15522,7 +15738,8 @@
    "effectiveGroup": "Verdania",
    "groupIsZoneFallback": true,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "clover_04b",
@@ -15600,7 +15817,8 @@
    "effectiveGroup": "Verdania",
    "groupIsZoneFallback": true,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "clover_04b",
@@ -15678,7 +15896,8 @@
    "effectiveGroup": "Verdania",
    "groupIsZoneFallback": true,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "clover_06",
@@ -15756,7 +15975,8 @@
    "effectiveGroup": "Verdania",
    "groupIsZoneFallback": true,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "clover_10",
@@ -15834,7 +16054,8 @@
    "effectiveGroup": "Verdania",
    "groupIsZoneFallback": true,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "clover_10",
@@ -15912,7 +16133,8 @@
    "effectiveGroup": "Verdania",
    "groupIsZoneFallback": true,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "clover_16",
@@ -15990,7 +16212,8 @@
    "effectiveGroup": "Verdania",
    "groupIsZoneFallback": true,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "clover_16",
@@ -16068,7 +16291,8 @@
    "effectiveGroup": "Verdania",
    "groupIsZoneFallback": true,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "clover_16",
@@ -16146,7 +16370,8 @@
    "effectiveGroup": "Verdania",
    "groupIsZoneFallback": true,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "clover_16",
@@ -16224,7 +16449,8 @@
    "effectiveGroup": "Verdania",
    "groupIsZoneFallback": true,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "clover_18",
@@ -16302,7 +16528,8 @@
    "effectiveGroup": "Verdania",
    "groupIsZoneFallback": true,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "clover_19",
@@ -16380,7 +16607,8 @@
    "effectiveGroup": "Verdania",
    "groupIsZoneFallback": true,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "clover_21",
@@ -16458,7 +16686,8 @@
    "effectiveGroup": "Verdania",
    "groupIsZoneFallback": true,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "crawl_02",
@@ -16536,7 +16765,8 @@
    "effectiveGroup": "Moss Crawl",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "dock_02",
@@ -16602,7 +16832,8 @@
    "effectiveGroup": "Lava Dock Mid",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "dock_02b",
@@ -16668,7 +16899,8 @@
    "effectiveGroup": "Lava Dock Mid",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "dock_03c",
@@ -16734,7 +16966,8 @@
    "effectiveGroup": "Lava Dock Mid",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "dock_03d",
@@ -16800,7 +17033,8 @@
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "dock_04",
@@ -16866,7 +17100,8 @@
    "effectiveGroup": "Lava Dock Mid",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "dock_05",
@@ -16932,7 +17167,8 @@
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "dock_08",
@@ -16998,7 +17234,8 @@
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "dock_09",
@@ -17064,7 +17301,8 @@
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "dock_09",
@@ -17097,7 +17335,8 @@
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "dock_09",
@@ -17130,7 +17369,8 @@
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "dock_09",
@@ -17163,7 +17403,8 @@
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "dock_09",
@@ -17196,7 +17437,8 @@
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "dock_09",
@@ -17229,7 +17471,8 @@
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "dock_09",
@@ -17262,7 +17505,8 @@
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "dock_09",
@@ -17295,7 +17539,8 @@
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "dock_09",
@@ -17328,7 +17573,8 @@
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "dock_09",
@@ -17361,7 +17607,8 @@
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "dock_09",
@@ -17394,7 +17641,8 @@
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "dock_09",
@@ -17427,7 +17675,8 @@
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "dock_09",
@@ -17460,7 +17709,8 @@
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "dock_09",
@@ -17493,7 +17743,8 @@
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "dock_09",
@@ -17526,7 +17777,8 @@
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "dock_09",
@@ -17559,7 +17811,8 @@
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "dock_09",
@@ -17592,7 +17845,8 @@
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "dock_09",
@@ -17625,7 +17879,8 @@
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "dock_09",
@@ -17658,7 +17913,8 @@
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "dock_09",
@@ -17691,7 +17947,8 @@
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "dock_11",
@@ -17757,7 +18014,8 @@
    "effectiveGroup": "Lava Dock Low",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "dock_12",
@@ -17823,7 +18081,8 @@
    "effectiveGroup": "Lava Dock Low",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "dock_13",
@@ -17889,7 +18148,8 @@
    "effectiveGroup": "Lava Dock Low",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "dock_15",
@@ -17955,7 +18215,8 @@
    "effectiveGroup": "Lava Dock Low",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "dock_16",
@@ -18021,7 +18282,8 @@
    "effectiveGroup": "Lava Marrow Right",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "dock_16",
@@ -18054,7 +18316,8 @@
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "dock_16",
@@ -18087,7 +18350,8 @@
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "dock_16",
@@ -18120,7 +18384,8 @@
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "dock_16",
@@ -18153,7 +18418,8 @@
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "dock_16",
@@ -18186,7 +18452,8 @@
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "dock_16",
@@ -18219,7 +18486,8 @@
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "dock_16",
@@ -18252,7 +18520,8 @@
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "dock_16",
@@ -18285,7 +18554,8 @@
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "dock_16",
@@ -18318,7 +18588,8 @@
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "dock_16",
@@ -18351,7 +18622,8 @@
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "dock_16",
@@ -18384,7 +18656,8 @@
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "dock_16",
@@ -18417,7 +18690,8 @@
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "dock_16",
@@ -18450,7 +18724,8 @@
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "dock_16",
@@ -18483,7 +18758,8 @@
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "dock_16",
@@ -18516,7 +18792,8 @@
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "dock_16",
@@ -18549,7 +18826,8 @@
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "dust_02",
@@ -18627,7 +18905,8 @@
    "effectiveGroup": "Swamp Sinners Low",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "dust_04",
@@ -18705,7 +18984,8 @@
    "effectiveGroup": "Swamp Sinners Mid",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "dust_04",
@@ -18783,7 +19063,8 @@
    "effectiveGroup": "Swamp Sinners Mid",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "dust_05",
@@ -18861,7 +19142,8 @@
    "effectiveGroup": "Swamp Sinners High",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "dust_05",
@@ -18939,7 +19221,8 @@
    "effectiveGroup": "Swamp Sinners High",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "dust_06",
@@ -19017,7 +19300,8 @@
    "effectiveGroup": "Swamp Sinners High",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "dust_09",
@@ -19095,7 +19379,8 @@
    "effectiveGroup": "Swamp Bilewater Low",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "dust_09",
@@ -19173,7 +19458,8 @@
    "effectiveGroup": "Swamp Bilewater Low",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "dust_10",
@@ -19251,7 +19537,8 @@
    "effectiveGroup": "Swamp Sinners Mid",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "dust_10",
@@ -19329,7 +19616,8 @@
    "effectiveGroup": "Swamp Sinners Mid",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "dust_10",
@@ -19407,7 +19695,8 @@
    "effectiveGroup": "Swamp Sinners Mid",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "dust_11",
@@ -19485,7 +19774,8 @@
    "effectiveGroup": "Swamp Sinners Low",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "dust_barb",
@@ -19563,7 +19853,8 @@
    "effectiveGroup": "Swamp Sinners Low",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "greymoor_03",
@@ -19641,7 +19932,8 @@
    "effectiveGroup": "Greymoor High",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "greymoor_08",
@@ -19719,7 +20011,8 @@
    "effectiveGroup": "Greymoor Low",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "greymoor_12",
@@ -19797,7 +20090,8 @@
    "effectiveGroup": "Greymoor High",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "greymoor_13",
@@ -19875,7 +20169,8 @@
    "effectiveGroup": "Greymoor High",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "greymoor_13",
@@ -19953,7 +20248,8 @@
    "effectiveGroup": "Greymoor High",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "greymoor_15",
@@ -20044,7 +20340,8 @@
    "effectiveGroup": "Greymoor Craw",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "greymoor_15b",
@@ -20122,7 +20419,8 @@
    "effectiveGroup": "Greymoor Craw",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "greymoor_16",
@@ -20213,7 +20511,8 @@
    "effectiveGroup": "Greymoor Low",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "greymoor_21",
@@ -20291,7 +20590,8 @@
    "effectiveGroup": "Greymoor Low",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "greymoor_24",
@@ -20369,7 +20669,8 @@
    "effectiveGroup": "Greymoor High",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "hang_01",
@@ -20460,7 +20761,8 @@
    "effectiveGroup": "Citadel Junk Only",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "hang_01",
@@ -20538,7 +20840,8 @@
    "effectiveGroup": "Citadel Junk Only",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "hang_02",
@@ -20616,7 +20919,8 @@
    "effectiveGroup": "Citadel Towers Low",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "hang_02",
@@ -20694,7 +20998,8 @@
    "effectiveGroup": "Citadel Towers Low",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "hang_03",
@@ -20772,7 +21077,8 @@
    "effectiveGroup": "Citadel Towers Low",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "hang_09",
@@ -20863,7 +21169,8 @@
    "effectiveGroup": "Citadel Towers High",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "hang_09",
@@ -20941,7 +21248,8 @@
    "effectiveGroup": "Citadel Towers High",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "hang_10",
@@ -21019,7 +21327,8 @@
    "effectiveGroup": "Citadel Towers Low",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "hang_13",
@@ -21097,7 +21406,8 @@
    "effectiveGroup": "Citadel Towers High",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "hang_13",
@@ -21175,7 +21485,8 @@
    "effectiveGroup": "Citadel Towers High",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "hang_13",
@@ -21253,7 +21564,8 @@
    "effectiveGroup": "Citadel Towers High",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "mosstown_02c",
@@ -21327,7 +21639,8 @@
    "effectiveGroup": "No Reelbugs",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "peak_02",
@@ -21405,7 +21718,8 @@
    "effectiveGroup": "Peak Low",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "peak_04",
@@ -21483,7 +21797,8 @@
    "effectiveGroup": "Peak Mid",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "peak_05c",
@@ -21561,7 +21876,8 @@
    "effectiveGroup": "Peak Mid",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "peak_05e",
@@ -21639,7 +21955,8 @@
    "effectiveGroup": "Peak Mid",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "peak_05e",
@@ -21717,7 +22034,8 @@
    "effectiveGroup": "Peak High",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "peak_06",
@@ -21795,7 +22113,8 @@
    "effectiveGroup": "Peak Core",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "room_caravan_spa",
@@ -21873,7 +22192,8 @@
    "effectiveGroup": "Flea Spa",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "room_crowcourt_02",
@@ -21951,7 +22271,8 @@
    "effectiveGroup": "Greymoor Craw Room",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "room_crowcourt_02",
@@ -22029,7 +22350,8 @@
    "effectiveGroup": "Greymoor Craw Room",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "room_forge",
@@ -22108,7 +22430,8 @@
    "effectiveGroup": "Lava Dock Mid",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "shadow_01",
@@ -22186,7 +22509,8 @@
    "effectiveGroup": "Swamp Bilewater High",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "shadow_02",
@@ -22264,7 +22588,8 @@
    "effectiveGroup": "Swamp Bilewater Low",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "shadow_03",
@@ -22342,7 +22667,8 @@
    "effectiveGroup": "Swamp Bilewater Low",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "shadow_03",
@@ -22420,7 +22746,8 @@
    "effectiveGroup": "Swamp Bilewater Low",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "shadow_03",
@@ -22498,7 +22825,8 @@
    "effectiveGroup": "Swamp Bilewater Low",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "shadow_03",
@@ -22576,7 +22904,8 @@
    "effectiveGroup": "Swamp Bilewater Low",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "shadow_04",
@@ -22654,7 +22983,8 @@
    "effectiveGroup": "Swamp Bilewater Low",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "shadow_04b",
@@ -22732,7 +23062,8 @@
    "effectiveGroup": "Swamp Bilewater Low",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "shadow_04b",
@@ -22810,7 +23141,8 @@
    "effectiveGroup": "Swamp Bilewater Low",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "shadow_04b",
@@ -22888,7 +23220,8 @@
    "effectiveGroup": "Swamp Bilewater Low",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "shadow_05",
@@ -22966,7 +23299,8 @@
    "effectiveGroup": "Swamp Bilewater Low",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "shadow_05",
@@ -23044,7 +23378,8 @@
    "effectiveGroup": "Swamp Bilewater Low",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "shadow_05",
@@ -23122,7 +23457,8 @@
    "effectiveGroup": "Swamp Bilewater Low",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "shadow_05",
@@ -23200,7 +23536,8 @@
    "effectiveGroup": "Swamp Bilewater Low",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "shadow_08",
@@ -23278,7 +23615,8 @@
    "effectiveGroup": "Swamp Bilewater Pens Outer",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "shadow_09",
@@ -23356,7 +23694,8 @@
    "effectiveGroup": "Swamp Bilewater Low",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "shadow_10",
@@ -23434,7 +23773,8 @@
    "effectiveGroup": "Swamp Bilewater High",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "shadow_10",
@@ -23512,7 +23852,8 @@
    "effectiveGroup": "Swamp Bilewater High",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "shadow_10",
@@ -23590,7 +23931,8 @@
    "effectiveGroup": "Swamp Bilewater High",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "shadow_10",
@@ -23668,7 +24010,8 @@
    "effectiveGroup": "Swamp Bilewater High",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "shadow_10",
@@ -23746,7 +24089,8 @@
    "effectiveGroup": "Swamp Bilewater High",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "shadow_10",
@@ -23824,7 +24168,8 @@
    "effectiveGroup": "Swamp Bilewater High",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "shadow_10",
@@ -23902,7 +24247,8 @@
    "effectiveGroup": "Swamp Bilewater High",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "shadow_10",
@@ -23980,7 +24326,8 @@
    "effectiveGroup": "Swamp Bilewater High",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "shadow_11",
@@ -24058,7 +24405,8 @@
    "effectiveGroup": "Swamp Bilewater Pens Outer",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "shadow_12",
@@ -24136,7 +24484,8 @@
    "effectiveGroup": "Swamp Bilewater High",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "shadow_12",
@@ -24214,7 +24563,8 @@
    "effectiveGroup": "Swamp Bilewater High",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "shadow_13",
@@ -24292,7 +24642,8 @@
    "effectiveGroup": "Swamp Bilewater Pens",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "shadow_13",
@@ -24370,7 +24721,8 @@
    "effectiveGroup": "Swamp Bilewater Pens",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "shadow_15",
@@ -24448,7 +24800,8 @@
    "effectiveGroup": "Swamp Bilewater High",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "shadow_16",
@@ -24526,7 +24879,8 @@
    "effectiveGroup": "Swamp Bilewater High",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "shadow_16",
@@ -24604,7 +24958,8 @@
    "effectiveGroup": "Swamp Bilewater High",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "shadow_18",
@@ -24682,7 +25037,8 @@
    "effectiveGroup": "Swamp Bilewater High",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "shadow_19",
@@ -24760,7 +25116,8 @@
    "effectiveGroup": "Swamp Bilewater High",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "shadow_20",
@@ -24838,7 +25195,8 @@
    "effectiveGroup": "Swamp Bilewater Low",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "shadow_20",
@@ -24916,7 +25274,8 @@
    "effectiveGroup": "Swamp Bilewater Low",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "shadow_20",
@@ -24994,7 +25353,8 @@
    "effectiveGroup": "Swamp Bilewater Low",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "shadow_20",
@@ -25072,7 +25432,8 @@
    "effectiveGroup": "Swamp Bilewater Low",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "shadow_20",
@@ -25150,7 +25511,8 @@
    "effectiveGroup": "Swamp Bilewater Low",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "shadow_20",
@@ -25228,7 +25590,8 @@
    "effectiveGroup": "Swamp Bilewater Low",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "shadow_20",
@@ -25306,7 +25669,8 @@
    "effectiveGroup": "Swamp Bilewater Junk Only",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "shadow_21",
@@ -25384,7 +25748,8 @@
    "effectiveGroup": "Swamp Bilewater Low",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "shadow_21",
@@ -25462,7 +25827,8 @@
    "effectiveGroup": "Swamp Bilewater Low",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "shadow_22",
@@ -25553,7 +25919,8 @@
    "effectiveGroup": "Swamp Bilewater High",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "shadow_24",
@@ -25631,7 +25998,8 @@
    "effectiveGroup": "Shakra Master Cave",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "shadow_24",
@@ -25709,7 +26077,8 @@
    "effectiveGroup": "Shakra Master Cave Outer",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "shadow_24",
@@ -25787,7 +26156,8 @@
    "effectiveGroup": "Shakra Master Cave Outer",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "shadow_27",
@@ -25865,7 +26235,8 @@
    "effectiveGroup": "Swamp Bilewater Pens Outer",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "shadow_27",
@@ -25956,7 +26327,8 @@
    "effectiveGroup": "Swamp Bilewater Pens Outer",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "shadow_28",
@@ -26034,7 +26406,8 @@
    "effectiveGroup": "Swamp Bilewater Low",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "shadow_weavehome",
@@ -26112,7 +26485,8 @@
    "effectiveGroup": "Swamp Bilewater Weavehome",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "shadow_weavehome",
@@ -26190,7 +26564,8 @@
    "effectiveGroup": "Swamp Bilewater Weavehome Salt",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "shellwood_01",
@@ -26268,7 +26643,8 @@
    "effectiveGroup": "Shellwood Low",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "shellwood_02",
@@ -26346,7 +26722,8 @@
    "effectiveGroup": "Shellwood Low",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "shellwood_04b",
@@ -26424,7 +26801,8 @@
    "effectiveGroup": "Shellwood Low",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "shellwood_11",
@@ -26502,7 +26880,8 @@
    "effectiveGroup": "Shellwood High",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "shellwood_13",
@@ -26580,7 +26959,8 @@
    "effectiveGroup": "Shellwood High",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "shellwood_14",
@@ -26658,7 +27038,8 @@
    "effectiveGroup": "Shellwood High",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "shellwood_16",
@@ -26736,7 +27117,8 @@
    "effectiveGroup": "Shellwood Low",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "shellwood_18",
@@ -26814,7 +27196,8 @@
    "effectiveGroup": "Shellwood High",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "shellwood_19",
@@ -26892,7 +27275,8 @@
    "effectiveGroup": "Shellwood High",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "shellwood_20",
@@ -26970,7 +27354,8 @@
    "effectiveGroup": "Shellwood High",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "shellwood_25",
@@ -27048,7 +27433,8 @@
    "effectiveGroup": "Shellwood Under",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "shellwood_25",
@@ -27126,7 +27512,8 @@
    "effectiveGroup": "Shellwood Under",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "shellwood_25",
@@ -27204,7 +27591,8 @@
    "effectiveGroup": "Shellwood Under",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "shellwood_26",
@@ -27282,7 +27670,8 @@
    "effectiveGroup": "Shellwood High",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "shellwood_26",
@@ -27360,7 +27749,8 @@
    "effectiveGroup": "Shellwood High",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "slab_03",
@@ -27438,7 +27828,8 @@
    "effectiveGroup": "Slab",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "slab_07",
@@ -27516,7 +27907,8 @@
    "effectiveGroup": "Slab",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "slab_12",
@@ -27594,7 +27986,8 @@
    "effectiveGroup": "Slab",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "song_07",
@@ -27672,7 +28065,8 @@
    "effectiveGroup": "Citadel Junk Only",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "song_10",
@@ -27750,7 +28144,8 @@
    "effectiveGroup": "Citadel Spa",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "song_10",
@@ -27828,7 +28223,8 @@
    "effectiveGroup": "Citadel Spa",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "sprintmaster_cave",
@@ -27902,7 +28298,8 @@
    "effectiveGroup": "Sprintmaster Cave",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "tut_02",
@@ -27980,7 +28377,8 @@
    "effectiveGroup": "Moss",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "under_07b",
@@ -28071,7 +28469,8 @@
    "effectiveGroup": "Citadel Fountain",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "under_07b",
@@ -28149,7 +28548,8 @@
    "effectiveGroup": "Citadel Fountain",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "under_07b",
@@ -28227,7 +28627,8 @@
    "effectiveGroup": "Citadel Fountain",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "under_13",
@@ -28293,7 +28694,8 @@
    "effectiveGroup": "Lava Cauldron",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "under_18",
@@ -28372,7 +28774,8 @@
    "effectiveGroup": "Lava Cauldron Core",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "under_19",
@@ -28438,7 +28841,8 @@
    "effectiveGroup": "Lava Cauldron",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "under_19",
@@ -28471,7 +28875,8 @@
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "under_19",
@@ -28504,7 +28909,8 @@
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "under_19",
@@ -28537,7 +28943,8 @@
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "under_19",
@@ -28570,7 +28977,8 @@
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "under_19",
@@ -28603,7 +29011,8 @@
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "under_19",
@@ -28636,7 +29045,8 @@
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "under_19",
@@ -28669,7 +29079,8 @@
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "under_19",
@@ -28702,7 +29113,8 @@
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "under_19",
@@ -28735,7 +29147,8 @@
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "under_19",
@@ -28768,7 +29181,8 @@
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "under_19",
@@ -28801,7 +29215,8 @@
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "under_19",
@@ -28834,7 +29249,8 @@
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "under_19",
@@ -28867,7 +29283,8 @@
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "under_19",
@@ -28900,7 +29317,8 @@
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "under_19",
@@ -28933,7 +29351,8 @@
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "under_19",
@@ -28966,7 +29385,8 @@
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "under_19",
@@ -28999,7 +29419,8 @@
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "under_19",
@@ -29032,7 +29453,8 @@
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "under_19",
@@ -29065,7 +29487,8 @@
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "under_19",
@@ -29098,7 +29521,8 @@
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "under_19",
@@ -29131,7 +29555,8 @@
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "under_19",
@@ -29164,7 +29589,8 @@
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "under_19",
@@ -29197,7 +29623,8 @@
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "under_19",
@@ -29230,7 +29657,8 @@
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "under_19",
@@ -29263,7 +29691,8 @@
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "under_19",
@@ -29296,7 +29725,8 @@
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "under_19",
@@ -29329,7 +29759,8 @@
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "under_19",
@@ -29362,7 +29793,8 @@
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "under_19",
@@ -29395,7 +29827,8 @@
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "under_19",
@@ -29428,7 +29861,8 @@
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "under_19",
@@ -29461,7 +29895,8 @@
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "under_19",
@@ -29494,7 +29929,8 @@
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "under_19",
@@ -29527,7 +29963,8 @@
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "under_19",
@@ -29560,7 +29997,8 @@
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "under_19",
@@ -29593,7 +30031,8 @@
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "under_19",
@@ -29626,7 +30065,8 @@
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "under_19b",
@@ -29692,7 +30132,8 @@
    "effectiveGroup": "Lava Cauldron",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "under_19b",
@@ -29725,7 +30166,8 @@
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "under_19b",
@@ -29758,7 +30200,8 @@
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "under_19b",
@@ -29791,7 +30234,8 @@
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "under_19b",
@@ -29824,7 +30268,8 @@
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "under_19b",
@@ -29857,7 +30302,8 @@
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "under_19b",
@@ -29890,7 +30336,8 @@
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "under_19b",
@@ -29923,7 +30370,8 @@
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "under_19b",
@@ -29956,7 +30404,8 @@
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "under_19b",
@@ -29989,7 +30438,8 @@
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "under_19b",
@@ -30022,7 +30472,8 @@
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "under_19b",
@@ -30055,7 +30506,8 @@
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "under_19b",
@@ -30088,7 +30540,8 @@
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "under_19b",
@@ -30121,7 +30574,8 @@
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "under_19b",
@@ -30154,7 +30608,8 @@
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "under_19b",
@@ -30187,7 +30642,8 @@
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "under_19b",
@@ -30220,7 +30676,8 @@
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "under_19b",
@@ -30253,7 +30710,8 @@
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "under_19b",
@@ -30286,7 +30744,8 @@
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "under_19b",
@@ -30319,7 +30778,8 @@
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "under_19b",
@@ -30352,7 +30812,8 @@
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "under_19b",
@@ -30385,7 +30846,8 @@
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "under_19b",
@@ -30418,7 +30880,8 @@
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "under_19b",
@@ -30451,7 +30914,8 @@
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "under_19b",
@@ -30484,7 +30948,8 @@
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "under_19b",
@@ -30517,7 +30982,8 @@
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "under_19b",
@@ -30550,7 +31016,8 @@
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "under_19b",
@@ -30583,7 +31050,8 @@
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "under_19b",
@@ -30616,7 +31084,8 @@
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "under_19b",
@@ -30649,7 +31118,8 @@
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "under_19b",
@@ -30682,7 +31152,8 @@
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "weave_03",
@@ -30760,7 +31231,8 @@
    "effectiveGroup": "Moss Weave Low",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "weave_03",
@@ -30838,7 +31310,8 @@
    "effectiveGroup": "Moss Weave Low",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "weave_03",
@@ -30916,7 +31389,8 @@
    "effectiveGroup": "Moss Weave Low",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "weave_05b",
@@ -30982,7 +31456,8 @@
    "effectiveGroup": "Lava Marrow Weave",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "weave_05b",
@@ -31015,7 +31490,8 @@
    "effectiveGroup": "Pharloom Generic",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "weave_05b",
@@ -31048,7 +31524,8 @@
    "effectiveGroup": "Pharloom Generic",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "weave_05b",
@@ -31081,7 +31558,8 @@
    "effectiveGroup": "Pharloom Generic",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "weave_05b",
@@ -31114,7 +31592,8 @@
    "effectiveGroup": "Pharloom Generic",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "weave_05b",
@@ -31147,7 +31626,8 @@
    "effectiveGroup": "Pharloom Generic",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "weave_05b",
@@ -31180,7 +31660,8 @@
    "effectiveGroup": "Pharloom Generic",
    "groupIsZoneFallback": true,
    "castable": false,
-   "hasStock": false
+   "hasStock": false,
+   "variant": null
   },
   {
    "scene": "weave_07",
@@ -31258,7 +31739,8 @@
    "effectiveGroup": "Moss Weave Low",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "weave_08",
@@ -31324,7 +31806,8 @@
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "weave_11",
@@ -31402,7 +31885,8 @@
    "effectiveGroup": "Moss Weave",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "weave_11",
@@ -31480,7 +31964,8 @@
    "effectiveGroup": "Moss Weave",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "wisp_02",
@@ -31558,7 +32043,8 @@
    "effectiveGroup": "Greymoor Wisp",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   },
   {
    "scene": "wisp_07",
@@ -31636,7 +32122,8 @@
    "effectiveGroup": "Swamp Sinners High",
    "groupIsZoneFallback": false,
    "castable": true,
-   "hasStock": true
+   "hasStock": true,
+   "variant": null
   }
  ]
 }
