@@ -16,7 +16,7 @@ mod build and setup: `mod/README.md`.
 - No new player-facing text: the mod shows only the game's own localised strings, numbers and game
   sprites. Log lines and config descriptions may be English.
 - Python: `./gamecode/.venv/Scripts/python -I ...` from the repo root (Git Bash). Print ASCII only.
-- Commit messages end with the `Co-Authored-By` line the session gives you.
+- No AI attribution: commit messages and PR descriptions carry no `Co-Authored-By` trailer and no "Generated with" line.
 
 ## Build and test
 

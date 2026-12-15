@@ -23,7 +23,7 @@
 - Config keys: `ToggleKey` (default `F`), `AddToSuperCycle` (default `true`), `Enabled` (default `true`), `ShowUnreachableSpots` (default `false`, added in Task 10b).
 - **No new player-facing text** (player's rule, 2026-12-15). Everything the player sees is the game's own localised text (species, item, lure and area names, the map's key-prompt strings), a number or percentage, or a game sprite. Core view models carry data (ids, flags, numbers), never display sentences. Developer-only text stays in English: BepInEx log lines, config descriptions, and the unreachable note shown only with `ShowUnreachableSpots` on.
 - Stale data: a warning sprite in the panel footer; the log line, verbatim: `Fishing data may be out of date: re-run the extractor`, followed by the details.
-- Commit messages end with `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`.
+- Commit messages carry no AI attribution (no `Co-Authored-By` trailer).
 
 ## Review Focus
 
