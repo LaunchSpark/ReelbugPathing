@@ -235,7 +235,8 @@ namespace ReelbugFishing.Testing
             var ui = UIManager.instance;
             string uiState = ui != null ? $"ui={ui.uiState}/{ui.menuState}" : "ui=none";
             return $"game={(gm != null ? gm.GameState.ToString() : "none")} {uiState} scene={(gm != null ? gm.sceneName : "-")} {mapState} "
-                   + $"pinState={(int)MapPin.CurrentState} pinsShown={shown}/{ActivePins.Count} fishing={FishingMode.IsActive}";
+                   + $"pinState={(int)MapPin.CurrentState} pinsShown={shown}/{ActivePins.Count} fishing={FishingMode.IsActive}"
+                   + (FishingCursor.Current != null ? $" lock={(FishingCursor.Current.LockedMarker != null ? string.Join(",", FishingCursor.Current.LockedMarker.Keys) : "-")}" : "");
         }
 
         private static IEnumerable<Sprite> MatchingSprites(string pattern, int max)

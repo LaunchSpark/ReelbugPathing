@@ -57,7 +57,7 @@ Commands, one per argument:
 | `wait <seconds>` | Wait, in real time. |
 | `until <text> [seconds]` | Wait until the `state` line contains the text (default timeout 30 s); writes `UNTIL ok` or `UNTIL TIMEOUT`. |
 | `shot <name>` | Screenshot to `<profile>\BepInEx\reelbug_debug\<name>.png`. Open it with the Read tool to see it. |
-| `state` | One line: game state, UI state (`ui=<UIState>/<MainMenuState>`), scene, map pane (zoomed, zooming, map FSM state), pin state (0 PinsAndKey, 1 Pins, 2 None), pins shown, fishing mode. |
+| `state` | One line: game state, UI state (`ui=<UIState>/<MainMenuState>`), scene, map pane (zoomed, zooming, map FSM state), pin state (0 PinsAndKey, 1 Pins, 2 None), pins shown, fishing mode, and while fishing the marker the cursor is locked on (`lock=<keys>` or `lock=-`). |
 | `markers [regex]` | Fishing markers whose spot keys or scene match: keys, group, P(new), dull, badge, GameMap local position. |
 | `pd <field> ...` | Read PlayerData fields (read only). |
 | `sprites <regex\|tex=regex> [max]` | List loaded sprites by name (or texture name). |
@@ -81,9 +81,12 @@ Needolin key, `D`, not `S`. The mod's fishing toggle is `F`.
 
 ### Recipes
 
-Launch to gameplay on the last-used save slot (about 35 s in all, 20 s of it intro screens). Wait
-for the menu with `until`: `game=MAIN_MENU` is already true during the intro screens, and presses made
-before the menu has faded in are lost.
+Launch to gameplay (about 35 s in all, 20 s of it intro screens). Wait for the menu with `until`:
+`game=MAIN_MENU` is already true during the intro screens, and presses made before the menu has faded
+in are lost. The profile screen does not always highlight the slot you want: test on **save slot 1**
+(the player's main save; slot 2 is a fresh file). Stop at `/SAVE_PROFILES`, take a `shot`, and press
+`LeftArrow`/`RightArrow` until slot 1 is highlighted (the selected card has the arrows beside it)
+before the second `key Z`.
 
 ```
 until ui=MAIN_MENU_HOME/MAIN_MENU 90 / wait 3 / key Z / until /SAVE_PROFILES 10 / wait 2 / key Z / until game=PLAYING 60 / wait 2 / state

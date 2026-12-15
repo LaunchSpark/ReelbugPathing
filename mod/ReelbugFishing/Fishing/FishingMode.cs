@@ -56,6 +56,10 @@ namespace ReelbugFishing.Fishing
 
         public static bool MapIsZoomed(InventoryMapManager map) => map != null && IsZoomed(map);
 
+        /// <summary>Open, zoomed and with the map FSM in "Zoomed In" (not zooming out, no marker menu).</summary>
+        internal static bool IsIdleZoomedIn(InventoryMapManager map) =>
+            map != null && map.isActiveAndEnabled && IsZoomed(map) && ControlFsm(map)?.ActiveStateName == ZoomedInState;
+
         /// <summary>Zoomed, not animating, and the map FSM idle in "Zoomed In" (so the marker menu is closed).</summary>
         private bool MapIsIdleZoomed(InventoryMapManager map, out string why)
         {
