@@ -42,6 +42,7 @@ namespace ReelbugFishing
             var mode = gameObject.AddComponent<FishingMode>();
             MarkerLayer.Install(mode);  // markers first: the cursor reads them
             FishingCursor.Install(mode);
+            FishingPanel.Install(mode);  // after the cursor: the panel follows it
             if (Cfg.DebugCommands.Value) gameObject.AddComponent<Testing.DebugCommands>();
             new Harmony(Guid).PatchAll(typeof(Plugin).Assembly);
             Log.LogInfo($"Reelbug Fishing loaded: {Data.Spots.Count} spots, data from game build {Data.Meta.GameBuild}");

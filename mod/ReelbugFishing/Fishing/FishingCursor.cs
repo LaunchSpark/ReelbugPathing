@@ -13,6 +13,10 @@ namespace ReelbugFishing.Fishing
 
         public FishingMarker LockedMarker { get; private set; }
         public event Action<FishingMarker> LockChanged;
+        /// <summary>The cursor visual, in the marker menu's space (HUD), and the menu whose cursor bounds
+        /// frame the map view.</summary>
+        public Transform Cursor => _cursor;
+        public MapMarkerMenu Menu => _menu;
 
         private MapMarkerMenu _menu;
         private GameMap _map;
@@ -97,6 +101,20 @@ namespace ReelbugFishing.Fishing
                 LockedMarker = nearest;
                 LockChanged?.Invoke(nearest);
             }
+        }
+
+        /// <summary>Test channel only: pan the map so the marker sits at the cursor's start point, and put the
+        /// cursor on it.</summary>
+        internal void JumpTo(FishingMarker marker)
+        {
+            if (marker?.Go == null || _cursor == null) return;
+            Vector2 offset = _map.transform.parent.position;
+            Vector2 origin = _cursor.parent.TransformPoint(_menu.placementCursorOrigin);
+            Vector2 delta = origin - ((Vector2)marker.Go.transform.position - offset);
+            Vector2 local = _map.transform.parent.InverseTransformVector(delta);
+            _map.transform.SetLocalPosition2D((Vector2)_map.transform.localPosition + local);
+            _map.KeepWithinBounds(_map.transform.localScale);
+            _cursor.SetPosition2D((Vector2)marker.Go.transform.position - offset);
         }
 
         /// <summary>MapMarkerMenu.PanMap at the zoomed map's own scale: move the cursor; at the cursor bounds,
