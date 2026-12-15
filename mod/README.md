@@ -44,9 +44,10 @@ The plugin logs to `<profile>\BepInEx\LogOutput.log`. Look for `Fishing mode on/
 - Open the map and zoom in. Press **F** (`ToggleKey`) to turn fishing mode on or off. With
   `AddToSuperCycle` on, the map's pin-cycle button also steps through it: None, then Fishing, then Pins
   and key. On keyboard that button is the Needolin key (D by default), not S.
-- Fishing mode hides the map pins and puts a marker on each spot where something bites: water, lava,
-  and a small Lifeblood badge where the Lifeblood lure changes the catch. A dull marker means
-  nothing new is left to catch there.
+- Fishing mode hides the map pins and puts a marker on each spot where something bites, with a water
+  or lava icon. A dull marker means nothing new is left to catch there with the lures you own. If a
+  lure you don't own yet (Lava or Lifeblood) would catch something new there, the dull marker carries
+  that lure's icon as a small badge.
 - Move the cursor onto a marker to open its panel. It shows the area name, the chance that the next
   catch is a new species, whether the spot runs out, and one section per lure with each fish's chance.
 - Back, the map key or zooming out leaves fishing mode. Your previous pin state comes back, and the game
@@ -92,9 +93,16 @@ dotnet test mod/ReelbugFishing.Core.Tests
 dotnet build mod/ReelbugFishing.sln
 ```
 
-If `check_data.py` fails because an unreachable entry now points at another object, the patch moved
-or renamed that spot. Find its new key in `data/reelbug_data.json`, fix the entry in
-`data/unreachable_spots.json`, and run steps 2 to 6 again.
+`check_data.py` pins facts about the current build, so after a patch expect it to fail until you
+update them. It checks `meta.gameBuild`, the castable count (263), the one-off count (11) and the
+list of variant keys. Check what changed (diff the new `data/reelbug_data.json` against the old one),
+then update those values in `tools/check_data.py`.
+
+The hand-kept lists `data/unreachable_spots.json` and `data/alt_states.json` name spots by their
+scan-order key (`scene#index`), plus the object's scene, GameObject name and, where two objects in a
+scene share a name, its x position. If a patch moves, renames or reorders a spot, extraction (step 2)
+and `check_data.py` stop with a "drift" error naming the entry. They never hide a different spot.
+Find the spot's new key in `data/reelbug_data.json`, fix the entry, and run steps 2 to 6 again.
 
 If the running game's catch tables no longer match the snapshot, the panel shows a "!". The log then
 has a warning naming the Unity version or the group that changed. That means it is time to re-export.

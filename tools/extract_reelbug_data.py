@@ -18,7 +18,7 @@ import sys
 import warnings
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from unreachable_spots import apply_entries, load_entries
+from unreachable_spots import apply_entries, apply_variants, load_entries
 
 warnings.filterwarnings("ignore")
 import UnityPy  # noqa: E402
@@ -172,12 +172,7 @@ def main():
 
     # Alternate-state water decoded from the scene FSMs (data/alt_states.json)
     alt_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "alt_states.json")
-    alt = {v["key"]: v for v in json.load(open(alt_path, encoding="utf-8"))["variants"]}
-    keys = {s["key"] for s in sources}
-    assert set(alt) <= keys, f"alt_states keys not found: {set(alt) - keys}"
-    for s in sources:
-        v = alt.get(s["key"])
-        s["variant"] = {k: x for k, x in v.items() if k not in ("key", "source")} if v else None
+    apply_variants(sources, json.load(open(alt_path, encoding="utf-8"))["variants"])
 
     apply_entries(sources, load_entries())
 

@@ -8,7 +8,7 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from unreachable_spots import load_entries, validate_entries
+from unreachable_spots import load_entries, validate_entries, validate_variants
 
 
 def main():
@@ -47,6 +47,9 @@ def main():
     # Alternate-state water (data/alt_states.json, Task 3 of the fishing-mode plan)
     by_key = {s["key"]: s for s in sources}
     variants = {s["key"]: s["variant"] for s in sources if s.get("variant")}
+    alt_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "alt_states.json")
+    check(validate_variants(sources, json.load(open(alt_path, encoding="utf-8"))["variants"]) == variants,
+          "data/alt_states.json differs from the extracted variants: re-run extract_reelbug_data.py")
     check(sorted(variants) == ["Aqueduct_05#1", "Aqueduct_05_festival#0", "Bay_Cave_10#0", "Bone_East_LavaChallenge#1"],
           f"variant sources: {sorted(variants)}")
 

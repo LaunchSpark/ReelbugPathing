@@ -95,18 +95,25 @@ namespace ReelbugFishing.Fishing
             ApplyToPins(MapPin.PinVisibilityStates.None);
             MapPatches.RefreshKeyPrompt(Map);
             Plugin.Log.LogInfo($"Fishing mode on (pin state {(int)MapPin.CurrentState})");
-            Entered?.Invoke();
-            return true;
+            if (SafeEvents.Raise(Entered, e => MapPatches.LogErrorOnce("fishing mode enter", e))) return true;
+            Exit("enter failed");  // roll back: pins back, no half-built markers, cursor or panel left behind
+            return false;
         }
 
+        /// <summary>Never throws: the exit patches call it from inside the game's own map methods, which
+        /// must still run (a skipped ZoomOut would leave the map FSM stuck).</summary>
         public void Exit(string reason)
         {
             if (!Active) return;
             Active = false;
-            ApplyToPins(MapPin.CurrentState);
-            MapPatches.RefreshKeyPrompt(_map);
+            try
+            {
+                ApplyToPins(MapPin.CurrentState);
+                MapPatches.RefreshKeyPrompt(_map);
+            }
+            catch (Exception e) { MapPatches.LogErrorOnce("fishing mode exit", e); }
             Plugin.Log.LogInfo($"Fishing mode off: {reason} (MapPinVisibilityState {(int)MapPin.CurrentState})");
-            Exited?.Invoke();
+            SafeEvents.Raise(Exited, e => MapPatches.LogErrorOnce("fishing mode exit", e));
         }
 
         private static void ApplyToPins(MapPin.PinVisibilityStates state)
