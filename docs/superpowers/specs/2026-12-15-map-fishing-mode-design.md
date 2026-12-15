@@ -28,7 +28,8 @@ needed while playing.
 
 - **Live odds** (current ×1.4 anti-repeat state, bites left right now). Planned next; see Future.
 - The **top-of-screen HUD** that updates while fishing. Planned; see Future.
-- Physical routing or distance between spots.
+- Physical routing or distance between spots. This is the long-term goal, though; see Future.
+- Looking up spots by species. Planned; see Future.
 - Reading catch tables from game assets at runtime (approach 2 below). Only a staleness check is in scope.
 - A per-item junk breakdown. Junk is one combined line; one-off items are shown, see Odds.
 - A controller binding for the direct toggle. The S/Super cycle covers controllers.
@@ -156,6 +157,17 @@ build a data-source seam now, plus a **stale-data check** that covers most of ap
       line (for example "Before Plasmidia is defeated: Plasmidia 100%" and "After: …").
   - **Spots that never bite** (`belltown_room_spare`, `mosstown_02c` use the "No Reelbugs" group) get a
     dull marker. Their panel says "Nothing bites here".
+  - **Unreachable spots** *(added 2026-12-15)*: the code allows a cast at some spots that can't actually
+    be fished, such as a lava volume with no visible surface, water with nowhere to stand, or water that
+    only exists during a fight.
+    - A hand-kept `data/unreachable_spots.json` lists them by spot key, with scene and GameObject name
+      as a drift check, plus a reason and the evidence.
+    - Only entries the player has confirmed in game exclude a spot. Suspected entries are listed for
+      checking only.
+    - Excluded spots stay in the data with a flag, and get no marker unless the `ShowUnreachableSpots`
+      config is on. `pool_odds.py` skips them too.
+    - The strongest lead: the 7 lava spots that roll the generic `Lava` group. They match the lava spots
+      SilkFishing, another reelbug mod, removed as "obstructed or encounter-specific".
 - **Marker anchor** *(my call)*: the world-space centre of the source's `BoxCollider2D`, meaning
   `pos + colliderOffset × scale`, at the water surface. This is the part you cast into. The snapshot
   stores this anchor rather than the raw transform.
@@ -297,6 +309,7 @@ the column always sums to 100%. A fish that is 40% of catches next to 60% junk s
 - `ToggleKey` (default `F`).
 - `AddToSuperCycle` (default true).
 - `Enabled` (default true).
+- `ShowUnreachableSpots` (default false): show unreachable spots as dull markers, for checking the list.
 
 ### Packaging and development
 
@@ -338,6 +351,67 @@ the column always sums to 100%. A fish that is 40% of catches next to 60% junk s
   roll, for example via a Harmony postfix on `ReelbugGroup.GetReelbug`. It reuses the odds engine and the
   state readers.
 - **Runtime data source** (approach 2) behind `IReelbugDataSource`.
+
+### Species lookup: "pick a fish, see where to go"
+
+- In fishing mode a key (the builder's choice, with a controller binding) opens a Journal-style species
+  list. Uncaught species come first, each with its best per-catch chance anywhere using owned lures.
+- Picking a species highlights every marker that can give it and dims the rest. Each highlighted marker
+  is labelled with:
+  - the per-catch chance there;
+  - the expected catches to get it from a fresh state, simulated with the ×1.4 rule like
+    `catches_to_first_new` with a single target.
+  Best spots come first.
+- If a species needs a lure the player doesn't own, the list names that lure. If no reachable spot can
+  give a species, the list says so.
+- It uses the same odds engine, variant rules, one-off rules and unreachable list. Core gets
+  `SpeciesLookup.SpotsFor(reelbugId, progress)`; Python comes first, as `pool_odds.py --species <name>`.
+- Once routing exists, spots are ranked by expected time including travel instead of by odds.
+
+### Speedrun routing with luck-aware decisions (long-term goal)
+
+The player plans to support the speedrun routing community for categories that need reelbugs, for
+example all bosses and max%. Catches are random, so the best route is a **policy**, not a fixed list:
+a lucky early catch can make it right to leave a pool early or to take a different route.
+
+1. **Category requirements as data**: which species, how many, and which lures each category needs,
+   supplied by runners rather than assumed.
+2. **Time per catch, in seconds**:
+   - Cast.
+   - Bite wait: High 3-9 s or Low 10-22 s, from the interest score.
+   - Nibbles and hook windows by difficulty, and the reel HP.
+   - Misses, which re-roll the catch.
+   - Lifeblood 0.5 s retries.
+   The parameters are in `docs/reelbug-mechanics.md`; the times are measured in game.
+3. **Travel graph**:
+   - A scene graph from the `TransitionPoint` gates in the scene bundles, from a `scan_scenes.py`
+     extension.
+   - Bench and fast-travel nodes, and movement-ability gates.
+   - Edge costs from measured times and runner splits, not geometry.
+4. **Live state**: the ×1.4 state and the hole's stock (see Live odds above).
+   - **To settle first**: whether a scene-assigned `ReelbugGroup` keeps its ×1.4 state across scene
+     loads. The mechanics doc lists this as unverified. It decides whether leaving and coming back resets
+     the odds, and whether holes that share a group share luck.
+5. **Policy engine**: at each catch, compare the expected remaining time of staying, moving to the next
+   spot, or reordering the route.
+   - Computed with Monte Carlo rollouts on the odds engine.
+   - Python reference first (`tools/route_policy.py`), then a UI-free Core port.
+   - Runners choose the objective: mean time, or a percentile such as p90 for consistency.
+6. **Outputs**:
+   - An offline planner that compares routes by their time distribution.
+   - Printable decision tables, for example "leave Bay Kelp East once you have X and Y", which need no
+     mod.
+   - The in-game HUD ("stay" or "leave, next: …") for practice and route testing.
+7. **Leaderboard rules**: speedrun leaderboards usually ban gameplay mods in runs. The planner and the
+   decision tables are what runners would use in a run; the in-game advice is for practice. Check the
+   Silksong leaderboard rules before promising more.
+
+Seams to keep while building v1:
+
+- `GroupState` exposes the ×1.4 state.
+- Spot keys and scene names stay stable.
+- The unreachable list stays authoritative: no route may send anyone to one of those spots.
+- The per-catch hook planned for the HUD (`ReelbugGroup.GetReelbug` postfix).
 
 ## Left to the builder
 
