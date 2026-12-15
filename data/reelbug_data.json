@@ -1,6 +1,8 @@
 {
  "meta": {
   "source": "Extracted from the local game install by tools/extract_reelbug_data.py",
+  "gameBuild": "27374781",
+  "unityVersion": "6000.0.61f1",
   "notes": "weights are raw ReelbugGroup.Probability values (not normalised)"
  },
  "reelbugs": {
@@ -3983,6 +3985,728 @@
   "BAY_FORT": "Bay Generic",
   "UNDERSEA": "Bay Generic"
  },
+ "sceneSizes": {
+  "Abyss_03": [
+   82,
+   85
+  ],
+  "Abyss_05": [
+   190,
+   105
+  ],
+  "Abyss_07": [
+   130,
+   20
+  ],
+  "Abyss_08": [
+   164,
+   106
+  ],
+  "Abyss_09": [
+   60,
+   1023
+  ],
+  "Aqueduct_01": [
+   265,
+   42
+  ],
+  "Aqueduct_03": [
+   261,
+   44
+  ],
+  "Aqueduct_04": [
+   185,
+   60
+  ],
+  "Aqueduct_05": [
+   332,
+   100
+  ],
+  "Aqueduct_06": [
+   150,
+   120
+  ],
+  "Aqueduct_08": [
+   60,
+   20
+  ],
+  "Arborium_05": [
+   132,
+   29
+  ],
+  "Arborium_09": [
+   66,
+   112
+  ],
+  "Bay_01": [
+   300,
+   105
+  ],
+  "Bay_03": [
+   29,
+   96
+  ],
+  "Bay_04": [
+   310,
+   25
+  ],
+  "Bay_05": [
+   130,
+   148
+  ],
+  "Bay_06": [
+   90,
+   90
+  ],
+  "Bay_Armada": [
+   1024,
+   150
+  ],
+  "Bay_Cave_01": [
+   150,
+   60
+  ],
+  "Bay_Cave_02": [
+   220,
+   44
+  ],
+  "Bay_Cave_03": [
+   185,
+   26
+  ],
+  "Bay_Cave_04": [
+   190,
+   40
+  ],
+  "Bay_Cave_05": [
+   194,
+   68
+  ],
+  "Bay_Cave_06": [
+   80,
+   156
+  ],
+  "Bay_Cave_07": [
+   126,
+   57
+  ],
+  "Bay_Cave_08": [
+   148,
+   38
+  ],
+  "Bay_Cave_10": [
+   120,
+   120
+  ],
+  "Bay_Cave_11": [
+   190,
+   70
+  ],
+  "Bay_Cave_12": [
+   64,
+   145
+  ],
+  "Bay_Cave_Sub": [
+   140,
+   45
+  ],
+  "Bay_Fort_01": [
+   400,
+   55
+  ],
+  "Bay_Fort_02": [
+   55,
+   148
+  ],
+  "Bay_Fort_07": [
+   600,
+   70
+  ],
+  "Bay_Island": [
+   630,
+   198
+  ],
+  "Bay_Island_Basement": [
+   360,
+   264
+  ],
+  "Bay_Island_Basement_03": [
+   300,
+   76
+  ],
+  "Bay_Island_Clam": [
+   600,
+   250
+  ],
+  "Bay_Island_Pillars": [
+   400,
+   220
+  ],
+  "Bay_Island_Tavern": [
+   600,
+   150
+  ],
+  "Bay_Island_Test": [
+   1024,
+   150
+  ],
+  "Bay_Island_Twins": [
+   600,
+   140
+  ],
+  "Bay_Mansion": [
+   600,
+   150
+  ],
+  "Bay_Mansion_Basement": [
+   120,
+   60
+  ],
+  "Bay_Open_Sea": [
+   600,
+   140
+  ],
+  "Bay_Pirate_Intro": [
+   150,
+   150
+  ],
+  "Bay_Raft": [
+   600,
+   140
+  ],
+  "Bay_Ship_01": [
+   380,
+   135
+  ],
+  "Bay_Ship_02": [
+   235,
+   135
+  ],
+  "Bay_Ship_03": [
+   177,
+   135
+  ],
+  "Bay_Ship_04": [
+   324,
+   135
+  ],
+  "Bay_Ship_05": [
+   400,
+   135
+  ],
+  "Bay_Ship_08": [
+   182,
+   110
+  ],
+  "Bay_Treasure_Island": [
+   600,
+   200
+  ],
+  "Belltown_Room_Spare": [
+   55,
+   26
+  ],
+  "Bone_02": [
+   155,
+   46
+  ],
+  "Bone_09": [
+   164,
+   45
+  ],
+  "Bone_16": [
+   135,
+   75
+  ],
+  "Bone_East_01": [
+   47,
+   83
+  ],
+  "Bone_East_02": [
+   162,
+   35
+  ],
+  "Bone_East_02b": [
+   330,
+   35
+  ],
+  "Bone_East_07": [
+   40,
+   190
+  ],
+  "Bone_East_08": [
+   150,
+   50
+  ],
+  "Bone_East_09": [
+   100,
+   97
+  ],
+  "Bone_East_12": [
+   180,
+   32
+  ],
+  "Bone_East_14": [
+   140,
+   80
+  ],
+  "Bone_East_14b": [
+   309,
+   75
+  ],
+  "Bone_East_LavaChallenge": [
+   29,
+   289
+  ],
+  "Bonegrave": [
+   315,
+   82
+  ],
+  "Clover_01": [
+   175,
+   22
+  ],
+  "Clover_01b": [
+   175,
+   21
+  ],
+  "Clover_02c": [
+   209,
+   75
+  ],
+  "Clover_03": [
+   30,
+   176
+  ],
+  "Clover_04b": [
+   200,
+   95
+  ],
+  "Clover_06": [
+   270,
+   30
+  ],
+  "Clover_10": [
+   136,
+   54
+  ],
+  "Clover_16": [
+   140,
+   100
+  ],
+  "Clover_18": [
+   195,
+   80
+  ],
+  "Clover_19": [
+   100,
+   30
+  ],
+  "Clover_21": [
+   170,
+   26
+  ],
+  "Crawl_02": [
+   30,
+   150
+  ],
+  "Dock_02": [
+   125,
+   101
+  ],
+  "Dock_02b": [
+   94,
+   120
+  ],
+  "Dock_03c": [
+   163,
+   80
+  ],
+  "Dock_03d": [
+   110,
+   78
+  ],
+  "Dock_04": [
+   30,
+   105
+  ],
+  "Dock_05": [
+   30,
+   18
+  ],
+  "Dock_08": [
+   110,
+   35
+  ],
+  "Dock_09": [
+   77,
+   35
+  ],
+  "Dock_11": [
+   148,
+   77
+  ],
+  "Dock_12": [
+   48,
+   67
+  ],
+  "Dock_13": [
+   35,
+   76
+  ],
+  "Dock_15": [
+   29,
+   77
+  ],
+  "Dock_16": [
+   75,
+   39
+  ],
+  "Dust_02": [
+   40,
+   130
+  ],
+  "Dust_04": [
+   110,
+   90
+  ],
+  "Dust_05": [
+   352,
+   31
+  ],
+  "Dust_06": [
+   30,
+   190
+  ],
+  "Dust_09": [
+   180,
+   52
+  ],
+  "Dust_10": [
+   160,
+   80
+  ],
+  "Dust_11": [
+   140,
+   40
+  ],
+  "Dust_Barb": [
+   45,
+   32
+  ],
+  "Greymoor_03": [
+   120,
+   140
+  ],
+  "Greymoor_08": [
+   161,
+   38
+  ],
+  "Greymoor_12": [
+   180,
+   35
+  ],
+  "Greymoor_13": [
+   180,
+   23
+  ],
+  "Greymoor_15": [
+   78,
+   84
+  ],
+  "Greymoor_15b": [
+   220,
+   141
+  ],
+  "Greymoor_16": [
+   171,
+   60
+  ],
+  "Greymoor_21": [
+   80,
+   25
+  ],
+  "Greymoor_24": [
+   84,
+   26
+  ],
+  "Hang_01": [
+   50,
+   100
+  ],
+  "Hang_02": [
+   114,
+   48
+  ],
+  "Hang_03": [
+   30,
+   98
+  ],
+  "Hang_09": [
+   114,
+   48
+  ],
+  "Hang_10": [
+   92,
+   48
+  ],
+  "Hang_13": [
+   92,
+   60
+  ],
+  "Mosstown_02c": [
+   55,
+   16
+  ],
+  "Peak_02": [
+   100,
+   212
+  ],
+  "Peak_04": [
+   352,
+   41
+  ],
+  "Peak_05c": [
+   268,
+   125
+  ],
+  "Peak_05e": [
+   115,
+   64
+  ],
+  "Peak_06": [
+   51,
+   233
+  ],
+  "Room_Caravan_Spa": [
+   33,
+   30
+  ],
+  "Room_CrowCourt_02": [
+   70,
+   92
+  ],
+  "Room_Forge": [
+   140,
+   69
+  ],
+  "Shadow_01": [
+   87,
+   177
+  ],
+  "Shadow_02": [
+   70,
+   207
+  ],
+  "Shadow_03": [
+   145,
+   43
+  ],
+  "Shadow_04": [
+   78,
+   89
+  ],
+  "Shadow_04b": [
+   185,
+   74
+  ],
+  "Shadow_05": [
+   212,
+   55
+  ],
+  "Shadow_08": [
+   100,
+   55
+  ],
+  "Shadow_09": [
+   156,
+   136
+  ],
+  "Shadow_10": [
+   210,
+   70
+  ],
+  "Shadow_11": [
+   29,
+   112
+  ],
+  "Shadow_12": [
+   210,
+   48
+  ],
+  "Shadow_13": [
+   320,
+   74
+  ],
+  "Shadow_15": [
+   55,
+   66
+  ],
+  "Shadow_16": [
+   122,
+   48
+  ],
+  "Shadow_18": [
+   117,
+   45
+  ],
+  "Shadow_19": [
+   80,
+   96
+  ],
+  "Shadow_20": [
+   230,
+   65
+  ],
+  "Shadow_21": [
+   110,
+   24
+  ],
+  "Shadow_22": [
+   70,
+   95
+  ],
+  "Shadow_24": [
+   296,
+   34
+  ],
+  "Shadow_27": [
+   205,
+   25
+  ],
+  "Shadow_28": [
+   65,
+   34
+  ],
+  "Shadow_Weavehome": [
+   177,
+   68
+  ],
+  "Shellwood_01": [
+   132,
+   98
+  ],
+  "Shellwood_02": [
+   80,
+   102
+  ],
+  "Shellwood_04b": [
+   230,
+   26
+  ],
+  "Shellwood_11": [
+   102,
+   78
+  ],
+  "Shellwood_13": [
+   141,
+   80
+  ],
+  "Shellwood_14": [
+   135,
+   19
+  ],
+  "Shellwood_16": [
+   85,
+   25
+  ],
+  "Shellwood_18": [
+   140,
+   35
+  ],
+  "Shellwood_19": [
+   127,
+   19
+  ],
+  "Shellwood_20": [
+   95,
+   43
+  ],
+  "Shellwood_25": [
+   290,
+   40
+  ],
+  "Shellwood_26": [
+   135,
+   130
+  ],
+  "Slab_03": [
+   29,
+   285
+  ],
+  "Slab_07": [
+   88,
+   40
+  ],
+  "Slab_12": [
+   110,
+   40
+  ],
+  "Song_07": [
+   80,
+   24
+  ],
+  "Song_10": [
+   127,
+   70
+  ],
+  "Sprintmaster_Cave": [
+   236,
+   51
+  ],
+  "Tut_02": [
+   150,
+   59
+  ],
+  "Under_07b": [
+   105,
+   100
+  ],
+  "Under_13": [
+   52,
+   130
+  ],
+  "Under_18": [
+   160,
+   50
+  ],
+  "Under_19": [
+   170,
+   24
+  ],
+  "Under_19b": [
+   135,
+   22
+  ],
+  "Weave_03": [
+   284,
+   35
+  ],
+  "Weave_05b": [
+   221,
+   43
+  ],
+  "Weave_07": [
+   60,
+   120
+  ],
+  "Weave_08": [
+   77,
+   67
+  ],
+  "Weave_11": [
+   130,
+   32
+  ],
+  "Wisp_02": [
+   230,
+   46
+  ],
+  "Wisp_07": [
+   290,
+   39
+  ]
+ },
  "sources": [
   {
    "scene": "abyss_03",
@@ -4022,6 +4746,7 @@
    "persistentItems": [
     {
      "go": "Lava Box",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -4038,6 +4763,11 @@
     "poolWidth": 42.10669240387051
    },
    "sceneMapZone": 37,
+   "sceneName": "Abyss_03",
+   "index": 0,
+   "key": "Abyss_03#0",
+   "baseScene": "Abyss_03",
+   "oneOff": null,
    "sceneMapZoneName": "ABYSS",
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": false,
@@ -4103,6 +4833,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -4110,6 +4841,11 @@
     }
    ],
    "sceneMapZone": 37,
+   "sceneName": "Abyss_05",
+   "index": 0,
+   "key": "Abyss_05#0",
+   "baseScene": "Abyss_05",
+   "oneOff": null,
    "sceneMapZoneName": "ABYSS",
    "effectiveGroup": "Pharloom Generic",
    "groupIsZoneFallback": true,
@@ -4175,6 +4911,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -4182,6 +4919,11 @@
     }
    ],
    "sceneMapZone": 37,
+   "sceneName": "Abyss_05",
+   "index": 1,
+   "key": "Abyss_05#1",
+   "baseScene": "Abyss_05",
+   "oneOff": null,
    "sceneMapZoneName": "ABYSS",
    "effectiveGroup": "Pharloom Generic",
    "groupIsZoneFallback": true,
@@ -4247,6 +4989,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -4254,6 +4997,11 @@
     }
    ],
    "sceneMapZone": 37,
+   "sceneName": "Abyss_07",
+   "index": 0,
+   "key": "Abyss_07#0",
+   "baseScene": "Abyss_07",
+   "oneOff": null,
    "sceneMapZoneName": "ABYSS",
    "effectiveGroup": "Pharloom Generic",
    "groupIsZoneFallback": true,
@@ -4319,6 +5067,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -4326,6 +5075,11 @@
     }
    ],
    "sceneMapZone": 37,
+   "sceneName": "Abyss_08",
+   "index": 0,
+   "key": "Abyss_08#0",
+   "baseScene": "Abyss_08",
+   "oneOff": null,
    "sceneMapZoneName": "ABYSS",
    "effectiveGroup": "Pharloom Generic",
    "groupIsZoneFallback": true,
@@ -4370,6 +5124,7 @@
    "persistentItems": [
     {
      "go": "Lava Box",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -4386,6 +5141,11 @@
     "poolWidth": 8.42138947930539
    },
    "sceneMapZone": 37,
+   "sceneName": "Abyss_09",
+   "index": 0,
+   "key": "Abyss_09#0",
+   "baseScene": "Abyss_09",
+   "oneOff": null,
    "sceneMapZoneName": "ABYSS",
    "effectiveGroup": "Lava Dock Low",
    "groupIsZoneFallback": false,
@@ -4430,6 +5190,7 @@
    "persistentItems": [
     {
      "go": "Lava Box",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -4446,6 +5207,11 @@
     "poolWidth": 134.7422637939453
    },
    "sceneMapZone": 37,
+   "sceneName": "Abyss_09",
+   "index": 1,
+   "key": "Abyss_09#1",
+   "baseScene": "Abyss_09",
+   "oneOff": null,
    "sceneMapZoneName": "ABYSS",
    "effectiveGroup": "Lava Dock Low",
    "groupIsZoneFallback": false,
@@ -4490,6 +5256,7 @@
    "persistentItems": [
     {
      "go": "Lava Box (1)",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -4506,6 +5273,11 @@
     "poolWidth": 19.89552092423196
    },
    "sceneMapZone": 37,
+   "sceneName": "Abyss_09",
+   "index": 2,
+   "key": "Abyss_09#2",
+   "baseScene": "Abyss_09",
+   "oneOff": null,
    "sceneMapZoneName": "ABYSS",
    "effectiveGroup": "Lava Dock Low",
    "groupIsZoneFallback": false,
@@ -4550,6 +5322,7 @@
    "persistentItems": [
     {
      "go": "Lava Box (10)",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -4566,6 +5339,11 @@
     "poolWidth": 9.248308578152546
    },
    "sceneMapZone": 37,
+   "sceneName": "Abyss_09",
+   "index": 3,
+   "key": "Abyss_09#3",
+   "baseScene": "Abyss_09",
+   "oneOff": null,
    "sceneMapZoneName": "ABYSS",
    "effectiveGroup": "Lava Dock Low",
    "groupIsZoneFallback": false,
@@ -4610,6 +5388,7 @@
    "persistentItems": [
     {
      "go": "Lava Box (11)",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -4626,6 +5405,11 @@
     "poolWidth": 9.248308578152546
    },
    "sceneMapZone": 37,
+   "sceneName": "Abyss_09",
+   "index": 4,
+   "key": "Abyss_09#4",
+   "baseScene": "Abyss_09",
+   "oneOff": null,
    "sceneMapZoneName": "ABYSS",
    "effectiveGroup": "Lava Dock Low",
    "groupIsZoneFallback": false,
@@ -4670,6 +5454,7 @@
    "persistentItems": [
     {
      "go": "Lava Box (12)",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -4686,6 +5471,11 @@
     "poolWidth": 9.248308578152546
    },
    "sceneMapZone": 37,
+   "sceneName": "Abyss_09",
+   "index": 5,
+   "key": "Abyss_09#5",
+   "baseScene": "Abyss_09",
+   "oneOff": null,
    "sceneMapZoneName": "ABYSS",
    "effectiveGroup": "Lava Dock Low",
    "groupIsZoneFallback": false,
@@ -4730,6 +5520,7 @@
    "persistentItems": [
     {
      "go": "Lava Box (13)",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -4746,6 +5537,11 @@
     "poolWidth": 7.745458158128031
    },
    "sceneMapZone": 37,
+   "sceneName": "Abyss_09",
+   "index": 6,
+   "key": "Abyss_09#6",
+   "baseScene": "Abyss_09",
+   "oneOff": null,
    "sceneMapZoneName": "ABYSS",
    "effectiveGroup": "Lava Dock Low",
    "groupIsZoneFallback": false,
@@ -4790,6 +5586,7 @@
    "persistentItems": [
     {
      "go": "Lava Box (14)",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -4806,6 +5603,11 @@
     "poolWidth": 7.745458158128031
    },
    "sceneMapZone": 37,
+   "sceneName": "Abyss_09",
+   "index": 7,
+   "key": "Abyss_09#7",
+   "baseScene": "Abyss_09",
+   "oneOff": null,
    "sceneMapZoneName": "ABYSS",
    "effectiveGroup": "Lava Dock Low",
    "groupIsZoneFallback": false,
@@ -4850,6 +5652,7 @@
    "persistentItems": [
     {
      "go": "Lava Box (15)",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -4866,6 +5669,11 @@
     "poolWidth": 7.745458158128031
    },
    "sceneMapZone": 37,
+   "sceneName": "Abyss_09",
+   "index": 8,
+   "key": "Abyss_09#8",
+   "baseScene": "Abyss_09",
+   "oneOff": null,
    "sceneMapZoneName": "ABYSS",
    "effectiveGroup": "Lava Dock Low",
    "groupIsZoneFallback": false,
@@ -4910,6 +5718,7 @@
    "persistentItems": [
     {
      "go": "Lava Box (16)",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -4926,6 +5735,11 @@
     "poolWidth": 7.745458158128031
    },
    "sceneMapZone": 37,
+   "sceneName": "Abyss_09",
+   "index": 9,
+   "key": "Abyss_09#9",
+   "baseScene": "Abyss_09",
+   "oneOff": null,
    "sceneMapZoneName": "ABYSS",
    "effectiveGroup": "Lava Dock Low",
    "groupIsZoneFallback": false,
@@ -4970,6 +5784,7 @@
    "persistentItems": [
     {
      "go": "Lava Box (17)",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -4986,6 +5801,11 @@
     "poolWidth": 7.745458158128031
    },
    "sceneMapZone": 37,
+   "sceneName": "Abyss_09",
+   "index": 10,
+   "key": "Abyss_09#10",
+   "baseScene": "Abyss_09",
+   "oneOff": null,
    "sceneMapZoneName": "ABYSS",
    "effectiveGroup": "Lava Dock Low",
    "groupIsZoneFallback": false,
@@ -5030,6 +5850,7 @@
    "persistentItems": [
     {
      "go": "Lava Box (18)",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -5046,6 +5867,11 @@
     "poolWidth": 7.745458158128031
    },
    "sceneMapZone": 37,
+   "sceneName": "Abyss_09",
+   "index": 11,
+   "key": "Abyss_09#11",
+   "baseScene": "Abyss_09",
+   "oneOff": null,
    "sceneMapZoneName": "ABYSS",
    "effectiveGroup": "Lava Dock Low",
    "groupIsZoneFallback": false,
@@ -5090,6 +5916,7 @@
    "persistentItems": [
     {
      "go": "Lava Box (19)",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -5106,6 +5933,11 @@
     "poolWidth": 7.745458158128031
    },
    "sceneMapZone": 37,
+   "sceneName": "Abyss_09",
+   "index": 12,
+   "key": "Abyss_09#12",
+   "baseScene": "Abyss_09",
+   "oneOff": null,
    "sceneMapZoneName": "ABYSS",
    "effectiveGroup": "Lava Dock Low",
    "groupIsZoneFallback": false,
@@ -5150,6 +5982,7 @@
    "persistentItems": [
     {
      "go": "Lava Box (20)",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -5166,6 +5999,11 @@
     "poolWidth": 7.745458158128031
    },
    "sceneMapZone": 37,
+   "sceneName": "Abyss_09",
+   "index": 13,
+   "key": "Abyss_09#13",
+   "baseScene": "Abyss_09",
+   "oneOff": null,
    "sceneMapZoneName": "ABYSS",
    "effectiveGroup": "Lava Dock Low",
    "groupIsZoneFallback": false,
@@ -5210,6 +6048,7 @@
    "persistentItems": [
     {
      "go": "Lava Box (6)",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -5226,6 +6065,11 @@
     "poolWidth": 21.138991609439017
    },
    "sceneMapZone": 37,
+   "sceneName": "Abyss_09",
+   "index": 14,
+   "key": "Abyss_09#14",
+   "baseScene": "Abyss_09",
+   "oneOff": null,
    "sceneMapZoneName": "ABYSS",
    "effectiveGroup": "Lava Dock Low",
    "groupIsZoneFallback": false,
@@ -5270,6 +6114,7 @@
    "persistentItems": [
     {
      "go": "Lava Box (7)",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -5286,6 +6131,11 @@
     "poolWidth": 21.138991609439017
    },
    "sceneMapZone": 37,
+   "sceneName": "Abyss_09",
+   "index": 15,
+   "key": "Abyss_09#15",
+   "baseScene": "Abyss_09",
+   "oneOff": null,
    "sceneMapZoneName": "ABYSS",
    "effectiveGroup": "Lava Dock Low",
    "groupIsZoneFallback": false,
@@ -5330,6 +6180,7 @@
    "persistentItems": [
     {
      "go": "Lava Box (8)",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -5346,6 +6197,11 @@
     "poolWidth": 21.138991609439017
    },
    "sceneMapZone": 37,
+   "sceneName": "Abyss_09",
+   "index": 16,
+   "key": "Abyss_09#16",
+   "baseScene": "Abyss_09",
+   "oneOff": null,
    "sceneMapZoneName": "ABYSS",
    "effectiveGroup": "Lava Dock Low",
    "groupIsZoneFallback": false,
@@ -5390,6 +6246,7 @@
    "persistentItems": [
     {
      "go": "Lava Box (9)",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -5406,6 +6263,11 @@
     "poolWidth": 9.248308578152546
    },
    "sceneMapZone": 37,
+   "sceneName": "Abyss_09",
+   "index": 17,
+   "key": "Abyss_09#17",
+   "baseScene": "Abyss_09",
+   "oneOff": null,
    "sceneMapZoneName": "ABYSS",
    "effectiveGroup": "Lava Dock Low",
    "groupIsZoneFallback": false,
@@ -5434,6 +6296,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 37,
+   "sceneName": "Abyss_09",
+   "index": 18,
+   "key": "Abyss_09#18",
+   "baseScene": "Abyss_09",
+   "oneOff": null,
    "sceneMapZoneName": "ABYSS",
    "effectiveGroup": "Pharloom Generic",
    "groupIsZoneFallback": true,
@@ -5462,6 +6329,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 37,
+   "sceneName": "Abyss_09",
+   "index": 19,
+   "key": "Abyss_09#19",
+   "baseScene": "Abyss_09",
+   "oneOff": null,
    "sceneMapZoneName": "ABYSS",
    "effectiveGroup": "Pharloom Generic",
    "groupIsZoneFallback": true,
@@ -5490,6 +6362,11 @@
     0.8819253547002357
    ],
    "sceneMapZone": 37,
+   "sceneName": "Abyss_09",
+   "index": 20,
+   "key": "Abyss_09#20",
+   "baseScene": "Abyss_09",
+   "oneOff": null,
    "sceneMapZoneName": "ABYSS",
    "effectiveGroup": "Pharloom Generic",
    "groupIsZoneFallback": true,
@@ -5518,6 +6395,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 37,
+   "sceneName": "Abyss_09",
+   "index": 21,
+   "key": "Abyss_09#21",
+   "baseScene": "Abyss_09",
+   "oneOff": null,
    "sceneMapZoneName": "ABYSS",
    "effectiveGroup": "Pharloom Generic",
    "groupIsZoneFallback": true,
@@ -5546,6 +6428,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 37,
+   "sceneName": "Abyss_09",
+   "index": 22,
+   "key": "Abyss_09#22",
+   "baseScene": "Abyss_09",
+   "oneOff": null,
    "sceneMapZoneName": "ABYSS",
    "effectiveGroup": "Pharloom Generic",
    "groupIsZoneFallback": true,
@@ -5574,6 +6461,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 37,
+   "sceneName": "Abyss_09",
+   "index": 23,
+   "key": "Abyss_09#23",
+   "baseScene": "Abyss_09",
+   "oneOff": null,
    "sceneMapZoneName": "ABYSS",
    "effectiveGroup": "Pharloom Generic",
    "groupIsZoneFallback": true,
@@ -5602,6 +6494,11 @@
     0.8819253547002357
    ],
    "sceneMapZone": 37,
+   "sceneName": "Abyss_09",
+   "index": 24,
+   "key": "Abyss_09#24",
+   "baseScene": "Abyss_09",
+   "oneOff": null,
    "sceneMapZoneName": "ABYSS",
    "effectiveGroup": "Pharloom Generic",
    "groupIsZoneFallback": true,
@@ -5630,6 +6527,11 @@
     0.8819253547002357
    ],
    "sceneMapZone": 37,
+   "sceneName": "Abyss_09",
+   "index": 25,
+   "key": "Abyss_09#25",
+   "baseScene": "Abyss_09",
+   "oneOff": null,
    "sceneMapZoneName": "ABYSS",
    "effectiveGroup": "Pharloom Generic",
    "groupIsZoneFallback": true,
@@ -5658,6 +6560,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 37,
+   "sceneName": "Abyss_09",
+   "index": 26,
+   "key": "Abyss_09#26",
+   "baseScene": "Abyss_09",
+   "oneOff": null,
    "sceneMapZoneName": "ABYSS",
    "effectiveGroup": "Pharloom Generic",
    "groupIsZoneFallback": true,
@@ -5686,6 +6593,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 37,
+   "sceneName": "Abyss_09",
+   "index": 27,
+   "key": "Abyss_09#27",
+   "baseScene": "Abyss_09",
+   "oneOff": null,
    "sceneMapZoneName": "ABYSS",
    "effectiveGroup": "Pharloom Generic",
    "groupIsZoneFallback": true,
@@ -5714,6 +6626,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 37,
+   "sceneName": "Abyss_09",
+   "index": 28,
+   "key": "Abyss_09#28",
+   "baseScene": "Abyss_09",
+   "oneOff": null,
    "sceneMapZoneName": "ABYSS",
    "effectiveGroup": "Pharloom Generic",
    "groupIsZoneFallback": true,
@@ -5742,6 +6659,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 37,
+   "sceneName": "Abyss_09",
+   "index": 29,
+   "key": "Abyss_09#29",
+   "baseScene": "Abyss_09",
+   "oneOff": null,
    "sceneMapZoneName": "ABYSS",
    "effectiveGroup": "Pharloom Generic",
    "groupIsZoneFallback": true,
@@ -5770,6 +6692,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 37,
+   "sceneName": "Abyss_09",
+   "index": 30,
+   "key": "Abyss_09#30",
+   "baseScene": "Abyss_09",
+   "oneOff": null,
    "sceneMapZoneName": "ABYSS",
    "effectiveGroup": "Pharloom Generic",
    "groupIsZoneFallback": true,
@@ -5798,6 +6725,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 37,
+   "sceneName": "Abyss_09",
+   "index": 31,
+   "key": "Abyss_09#31",
+   "baseScene": "Abyss_09",
+   "oneOff": null,
    "sceneMapZoneName": "ABYSS",
    "effectiveGroup": "Pharloom Generic",
    "groupIsZoneFallback": true,
@@ -5863,6 +6795,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -5870,6 +6803,11 @@
     }
    ],
    "sceneMapZone": 38,
+   "sceneName": "Aqueduct_01",
+   "index": 0,
+   "key": "Aqueduct_01#0",
+   "baseScene": "Aqueduct_01",
+   "oneOff": null,
    "sceneMapZoneName": "AQUEDUCT",
    "effectiveGroup": "Swamp Aqueduct High",
    "groupIsZoneFallback": false,
@@ -5935,6 +6873,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -5942,6 +6881,11 @@
     }
    ],
    "sceneMapZone": 38,
+   "sceneName": "Aqueduct_03",
+   "index": 0,
+   "key": "Aqueduct_03#0",
+   "baseScene": "Aqueduct_03",
+   "oneOff": null,
    "sceneMapZoneName": "AQUEDUCT",
    "effectiveGroup": "Swamp Aqueduct Low",
    "groupIsZoneFallback": false,
@@ -6007,6 +6951,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -6014,6 +6959,11 @@
     }
    ],
    "sceneMapZone": 38,
+   "sceneName": "Aqueduct_04",
+   "index": 0,
+   "key": "Aqueduct_04#0",
+   "baseScene": "Aqueduct_04",
+   "oneOff": null,
    "sceneMapZoneName": "AQUEDUCT",
    "effectiveGroup": "Swamp Aqueduct Low",
    "groupIsZoneFallback": false,
@@ -6079,6 +7029,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -6086,6 +7037,11 @@
     }
    ],
    "sceneMapZone": 38,
+   "sceneName": "Aqueduct_05",
+   "index": 0,
+   "key": "Aqueduct_05#0",
+   "baseScene": "Aqueduct_05",
+   "oneOff": null,
    "sceneMapZoneName": "AQUEDUCT",
    "effectiveGroup": "Swamp Aqueduct High",
    "groupIsZoneFallback": false,
@@ -6151,6 +7107,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -6158,6 +7115,11 @@
     }
    ],
    "sceneMapZone": 38,
+   "sceneName": "Aqueduct_05",
+   "index": 1,
+   "key": "Aqueduct_05#1",
+   "baseScene": "Aqueduct_05",
+   "oneOff": null,
    "sceneMapZoneName": "AQUEDUCT",
    "effectiveGroup": "White Lake",
    "groupIsZoneFallback": false,
@@ -6223,6 +7185,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -6230,6 +7193,11 @@
     }
    ],
    "sceneMapZone": null,
+   "sceneName": "Aqueduct_05_festival",
+   "index": 0,
+   "key": "Aqueduct_05_festival#0",
+   "baseScene": "Aqueduct_05",
+   "oneOff": null,
    "sceneMapZoneName": null,
    "effectiveGroup": "White Lake",
    "groupIsZoneFallback": false,
@@ -6295,6 +7263,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -6302,6 +7271,11 @@
     }
    ],
    "sceneMapZone": 38,
+   "sceneName": "Aqueduct_06",
+   "index": 0,
+   "key": "Aqueduct_06#0",
+   "baseScene": "Aqueduct_06",
+   "oneOff": null,
    "sceneMapZoneName": "AQUEDUCT",
    "effectiveGroup": "Swamp Aqueduct High",
    "groupIsZoneFallback": false,
@@ -6367,6 +7341,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -6374,6 +7349,11 @@
     }
    ],
    "sceneMapZone": 38,
+   "sceneName": "Aqueduct_08",
+   "index": 0,
+   "key": "Aqueduct_08#0",
+   "baseScene": "Aqueduct_08",
+   "oneOff": null,
    "sceneMapZoneName": "AQUEDUCT",
    "effectiveGroup": "Swamp Aqueduct Low",
    "groupIsZoneFallback": false,
@@ -6439,6 +7419,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -6446,6 +7427,11 @@
     }
    ],
    "sceneMapZone": 6,
+   "sceneName": "Arborium_05",
+   "index": 0,
+   "key": "Arborium_05#0",
+   "baseScene": "Arborium_05",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Memorium Shellwood",
    "groupIsZoneFallback": false,
@@ -6511,6 +7497,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -6518,6 +7505,11 @@
     }
    ],
    "sceneMapZone": 6,
+   "sceneName": "Arborium_05",
+   "index": 1,
+   "key": "Arborium_05#1",
+   "baseScene": "Arborium_05",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Memorium Shellwood",
    "groupIsZoneFallback": false,
@@ -6583,6 +7575,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -6590,6 +7583,11 @@
     }
    ],
    "sceneMapZone": 6,
+   "sceneName": "Arborium_05",
+   "index": 2,
+   "key": "Arborium_05#2",
+   "baseScene": "Arborium_05",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Memorium Shellwood",
    "groupIsZoneFallback": false,
@@ -6655,6 +7653,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -6662,6 +7661,11 @@
     }
    ],
    "sceneMapZone": 6,
+   "sceneName": "Arborium_09",
+   "index": 0,
+   "key": "Arborium_09#0",
+   "baseScene": "Arborium_09",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Memorium Verdania",
    "groupIsZoneFallback": false,
@@ -6731,6 +7735,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -6738,6 +7743,11 @@
     }
    ],
    "sceneMapZone": 14,
+   "sceneName": "Bay_01",
+   "index": 0,
+   "key": "Bay_01#0",
+   "baseScene": "Bay_01",
+   "oneOff": null,
    "sceneMapZoneName": "PHARLOOM_BAY",
    "effectiveGroup": "Bay Town",
    "groupIsZoneFallback": false,
@@ -6807,6 +7817,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -6814,6 +7825,11 @@
     }
    ],
    "sceneMapZone": 14,
+   "sceneName": "Bay_01",
+   "index": 1,
+   "key": "Bay_01#1",
+   "baseScene": "Bay_01",
+   "oneOff": null,
    "sceneMapZoneName": "PHARLOOM_BAY",
    "effectiveGroup": "Bay Left",
    "groupIsZoneFallback": false,
@@ -6879,6 +7895,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -6886,6 +7903,11 @@
     }
    ],
    "sceneMapZone": 14,
+   "sceneName": "Bay_03",
+   "index": 0,
+   "key": "Bay_03#0",
+   "baseScene": "Bay_03",
+   "oneOff": null,
    "sceneMapZoneName": "PHARLOOM_BAY",
    "effectiveGroup": "Bay Left",
    "groupIsZoneFallback": false,
@@ -6951,6 +7973,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -6958,6 +7981,11 @@
     }
    ],
    "sceneMapZone": 36,
+   "sceneName": "Bay_04",
+   "index": 0,
+   "key": "Bay_04#0",
+   "baseScene": "Bay_04",
+   "oneOff": null,
    "sceneMapZoneName": "SWAMP",
    "effectiveGroup": "Bay Left",
    "groupIsZoneFallback": false,
@@ -7023,6 +8051,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -7030,6 +8059,11 @@
     }
    ],
    "sceneMapZone": 36,
+   "sceneName": "Bay_04",
+   "index": 1,
+   "key": "Bay_04#1",
+   "baseScene": "Bay_04",
+   "oneOff": null,
    "sceneMapZoneName": "SWAMP",
    "effectiveGroup": "Bay Left",
    "groupIsZoneFallback": false,
@@ -7095,6 +8129,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -7102,6 +8137,11 @@
     }
    ],
    "sceneMapZone": 36,
+   "sceneName": "Bay_04",
+   "index": 2,
+   "key": "Bay_04#2",
+   "baseScene": "Bay_04",
+   "oneOff": null,
    "sceneMapZoneName": "SWAMP",
    "effectiveGroup": "Swamp Bilewater Low",
    "groupIsZoneFallback": false,
@@ -7167,6 +8207,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -7174,6 +8215,11 @@
     }
    ],
    "sceneMapZone": 36,
+   "sceneName": "Bay_04",
+   "index": 3,
+   "key": "Bay_04#3",
+   "baseScene": "Bay_04",
+   "oneOff": null,
    "sceneMapZoneName": "SWAMP",
    "effectiveGroup": "Swamp Bilewater Low",
    "groupIsZoneFallback": false,
@@ -7239,6 +8285,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -7246,6 +8293,11 @@
     }
    ],
    "sceneMapZone": 14,
+   "sceneName": "Bay_05",
+   "index": 0,
+   "key": "Bay_05#0",
+   "baseScene": "Bay_05",
+   "oneOff": null,
    "sceneMapZoneName": "PHARLOOM_BAY",
    "effectiveGroup": "White Lake Descent",
    "groupIsZoneFallback": false,
@@ -7311,6 +8363,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -7318,6 +8371,11 @@
     }
    ],
    "sceneMapZone": 14,
+   "sceneName": "Bay_05",
+   "index": 1,
+   "key": "Bay_05#1",
+   "baseScene": "Bay_05",
+   "oneOff": null,
    "sceneMapZoneName": "PHARLOOM_BAY",
    "effectiveGroup": "White Lake Descent",
    "groupIsZoneFallback": false,
@@ -7383,6 +8441,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -7390,6 +8449,11 @@
     }
    ],
    "sceneMapZone": 14,
+   "sceneName": "Bay_05",
+   "index": 2,
+   "key": "Bay_05#2",
+   "baseScene": "Bay_05",
+   "oneOff": null,
    "sceneMapZoneName": "PHARLOOM_BAY",
    "effectiveGroup": "White Lake Descent",
    "groupIsZoneFallback": false,
@@ -7455,6 +8519,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -7462,6 +8527,11 @@
     }
    ],
    "sceneMapZone": 14,
+   "sceneName": "Bay_05",
+   "index": 3,
+   "key": "Bay_05#3",
+   "baseScene": "Bay_05",
+   "oneOff": null,
    "sceneMapZoneName": "PHARLOOM_BAY",
    "effectiveGroup": "White Lake Descent",
    "groupIsZoneFallback": false,
@@ -7527,6 +8597,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -7534,6 +8605,11 @@
     }
    ],
    "sceneMapZone": 14,
+   "sceneName": "Bay_05",
+   "index": 4,
+   "key": "Bay_05#4",
+   "baseScene": "Bay_05",
+   "oneOff": null,
    "sceneMapZoneName": "PHARLOOM_BAY",
    "effectiveGroup": "White Lake Descent",
    "groupIsZoneFallback": false,
@@ -7599,6 +8675,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -7606,6 +8683,11 @@
     }
    ],
    "sceneMapZone": 14,
+   "sceneName": "Bay_05",
+   "index": 5,
+   "key": "Bay_05#5",
+   "baseScene": "Bay_05",
+   "oneOff": null,
    "sceneMapZoneName": "PHARLOOM_BAY",
    "effectiveGroup": "White Lake Descent",
    "groupIsZoneFallback": false,
@@ -7671,6 +8753,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -7678,6 +8761,11 @@
     }
    ],
    "sceneMapZone": 14,
+   "sceneName": "Bay_06",
+   "index": 0,
+   "key": "Bay_06#0",
+   "baseScene": "Bay_06",
+   "oneOff": null,
    "sceneMapZoneName": "PHARLOOM_BAY",
    "effectiveGroup": "Swamp Bilewater Pens Outer",
    "groupIsZoneFallback": false,
@@ -7747,6 +8835,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -7754,6 +8843,11 @@
     }
    ],
    "sceneMapZone": 44,
+   "sceneName": "Bay_Armada",
+   "index": 0,
+   "key": "Bay_Armada#0",
+   "baseScene": "Bay_Armada",
+   "oneOff": null,
    "sceneMapZoneName": "UNDERSEA",
    "effectiveGroup": "Bay Generic",
    "groupIsZoneFallback": true,
@@ -7819,6 +8913,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -7826,6 +8921,11 @@
     }
    ],
    "sceneMapZone": 42,
+   "sceneName": "Bay_Cave_01",
+   "index": 0,
+   "key": "Bay_Cave_01#0",
+   "baseScene": "Bay_Cave_01",
+   "oneOff": null,
    "sceneMapZoneName": "KELP_FOREST",
    "effectiveGroup": "Bay Kelp Entrance",
    "groupIsZoneFallback": false,
@@ -7891,6 +8991,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -7898,6 +8999,11 @@
     }
    ],
    "sceneMapZone": 42,
+   "sceneName": "Bay_Cave_01",
+   "index": 1,
+   "key": "Bay_Cave_01#1",
+   "baseScene": "Bay_Cave_01",
+   "oneOff": null,
    "sceneMapZoneName": "KELP_FOREST",
    "effectiveGroup": "Bay Kelp Upper",
    "groupIsZoneFallback": false,
@@ -7963,6 +9069,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -7970,6 +9077,11 @@
     }
    ],
    "sceneMapZone": 42,
+   "sceneName": "Bay_Cave_02",
+   "index": 0,
+   "key": "Bay_Cave_02#0",
+   "baseScene": "Bay_Cave_02",
+   "oneOff": null,
    "sceneMapZoneName": "KELP_FOREST",
    "effectiveGroup": "Bay Kelp East",
    "groupIsZoneFallback": false,
@@ -8035,6 +9147,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -8042,6 +9155,11 @@
     }
    ],
    "sceneMapZone": 42,
+   "sceneName": "Bay_Cave_03",
+   "index": 0,
+   "key": "Bay_Cave_03#0",
+   "baseScene": "Bay_Cave_03",
+   "oneOff": null,
    "sceneMapZoneName": "KELP_FOREST",
    "effectiveGroup": "Bay Kelp West",
    "groupIsZoneFallback": false,
@@ -8107,6 +9225,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -8114,6 +9233,11 @@
     }
    ],
    "sceneMapZone": 42,
+   "sceneName": "Bay_Cave_03",
+   "index": 1,
+   "key": "Bay_Cave_03#1",
+   "baseScene": "Bay_Cave_03",
+   "oneOff": null,
    "sceneMapZoneName": "KELP_FOREST",
    "effectiveGroup": "Bay Kelp West",
    "groupIsZoneFallback": false,
@@ -8179,6 +9303,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -8186,6 +9311,11 @@
     }
    ],
    "sceneMapZone": 42,
+   "sceneName": "Bay_Cave_04",
+   "index": 0,
+   "key": "Bay_Cave_04#0",
+   "baseScene": "Bay_Cave_04",
+   "oneOff": null,
    "sceneMapZoneName": "KELP_FOREST",
    "effectiveGroup": "Bay Kelp Upper",
    "groupIsZoneFallback": false,
@@ -8251,6 +9381,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -8258,6 +9389,11 @@
     }
    ],
    "sceneMapZone": 42,
+   "sceneName": "Bay_Cave_05",
+   "index": 0,
+   "key": "Bay_Cave_05#0",
+   "baseScene": "Bay_Cave_05",
+   "oneOff": null,
    "sceneMapZoneName": "KELP_FOREST",
    "effectiveGroup": "Bay Kelp Upper",
    "groupIsZoneFallback": false,
@@ -8323,6 +9459,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -8330,6 +9467,11 @@
     }
    ],
    "sceneMapZone": 42,
+   "sceneName": "Bay_Cave_05",
+   "index": 1,
+   "key": "Bay_Cave_05#1",
+   "baseScene": "Bay_Cave_05",
+   "oneOff": null,
    "sceneMapZoneName": "KELP_FOREST",
    "effectiveGroup": "Bay Kelp Upper",
    "groupIsZoneFallback": false,
@@ -8395,6 +9537,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -8402,6 +9545,11 @@
     }
    ],
    "sceneMapZone": 42,
+   "sceneName": "Bay_Cave_05",
+   "index": 2,
+   "key": "Bay_Cave_05#2",
+   "baseScene": "Bay_Cave_05",
+   "oneOff": null,
    "sceneMapZoneName": "KELP_FOREST",
    "effectiveGroup": "Bay Kelp Upper",
    "groupIsZoneFallback": false,
@@ -8467,6 +9615,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -8474,6 +9623,11 @@
     }
    ],
    "sceneMapZone": 42,
+   "sceneName": "Bay_Cave_05",
+   "index": 3,
+   "key": "Bay_Cave_05#3",
+   "baseScene": "Bay_Cave_05",
+   "oneOff": null,
    "sceneMapZoneName": "KELP_FOREST",
    "effectiveGroup": "Bay Kelp Upper",
    "groupIsZoneFallback": false,
@@ -8539,6 +9693,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -8546,6 +9701,11 @@
     }
    ],
    "sceneMapZone": 42,
+   "sceneName": "Bay_Cave_06",
+   "index": 0,
+   "key": "Bay_Cave_06#0",
+   "baseScene": "Bay_Cave_06",
+   "oneOff": null,
    "sceneMapZoneName": "KELP_FOREST",
    "effectiveGroup": "Bay Kelp West",
    "groupIsZoneFallback": false,
@@ -8611,6 +9771,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -8618,6 +9779,11 @@
     }
    ],
    "sceneMapZone": 42,
+   "sceneName": "Bay_Cave_07",
+   "index": 0,
+   "key": "Bay_Cave_07#0",
+   "baseScene": "Bay_Cave_07",
+   "oneOff": null,
    "sceneMapZoneName": "KELP_FOREST",
    "effectiveGroup": "Bay Kelp Lower",
    "groupIsZoneFallback": false,
@@ -8683,6 +9849,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -8690,6 +9857,11 @@
     }
    ],
    "sceneMapZone": 42,
+   "sceneName": "Bay_Cave_07",
+   "index": 1,
+   "key": "Bay_Cave_07#1",
+   "baseScene": "Bay_Cave_07",
+   "oneOff": null,
    "sceneMapZoneName": "KELP_FOREST",
    "effectiveGroup": "Bay Kelp Lower",
    "groupIsZoneFallback": false,
@@ -8755,6 +9927,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -8762,6 +9935,11 @@
     }
    ],
    "sceneMapZone": 42,
+   "sceneName": "Bay_Cave_08",
+   "index": 0,
+   "key": "Bay_Cave_08#0",
+   "baseScene": "Bay_Cave_08",
+   "oneOff": null,
    "sceneMapZoneName": "KELP_FOREST",
    "effectiveGroup": "Bay Kelp West",
    "groupIsZoneFallback": false,
@@ -8827,6 +10005,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -8834,6 +10013,11 @@
     }
    ],
    "sceneMapZone": 42,
+   "sceneName": "Bay_Cave_08",
+   "index": 1,
+   "key": "Bay_Cave_08#1",
+   "baseScene": "Bay_Cave_08",
+   "oneOff": null,
    "sceneMapZoneName": "KELP_FOREST",
    "effectiveGroup": "Bay Kelp West",
    "groupIsZoneFallback": false,
@@ -8899,6 +10083,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -8906,6 +10091,11 @@
     }
    ],
    "sceneMapZone": 42,
+   "sceneName": "Bay_Cave_10",
+   "index": 0,
+   "key": "Bay_Cave_10#0",
+   "baseScene": "Bay_Cave_10",
+   "oneOff": null,
    "sceneMapZoneName": "KELP_FOREST",
    "effectiveGroup": "Bay Kelp Deep Boss",
    "groupIsZoneFallback": false,
@@ -8971,6 +10161,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -8978,6 +10169,11 @@
     }
    ],
    "sceneMapZone": 42,
+   "sceneName": "Bay_Cave_10",
+   "index": 1,
+   "key": "Bay_Cave_10#1",
+   "baseScene": "Bay_Cave_10",
+   "oneOff": null,
    "sceneMapZoneName": "KELP_FOREST",
    "effectiveGroup": "Bay Kelp Deep",
    "groupIsZoneFallback": false,
@@ -9043,6 +10239,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -9050,6 +10247,11 @@
     }
    ],
    "sceneMapZone": 42,
+   "sceneName": "Bay_Cave_11",
+   "index": 0,
+   "key": "Bay_Cave_11#0",
+   "baseScene": "Bay_Cave_11",
+   "oneOff": null,
    "sceneMapZoneName": "KELP_FOREST",
    "effectiveGroup": "Bay Kelp East",
    "groupIsZoneFallback": false,
@@ -9115,6 +10317,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -9122,6 +10325,11 @@
     }
    ],
    "sceneMapZone": 42,
+   "sceneName": "Bay_Cave_11",
+   "index": 1,
+   "key": "Bay_Cave_11#1",
+   "baseScene": "Bay_Cave_11",
+   "oneOff": null,
    "sceneMapZoneName": "KELP_FOREST",
    "effectiveGroup": "Bay Kelp East",
    "groupIsZoneFallback": false,
@@ -9187,6 +10395,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -9194,6 +10403,11 @@
     }
    ],
    "sceneMapZone": 42,
+   "sceneName": "Bay_Cave_11",
+   "index": 2,
+   "key": "Bay_Cave_11#2",
+   "baseScene": "Bay_Cave_11",
+   "oneOff": null,
    "sceneMapZoneName": "KELP_FOREST",
    "effectiveGroup": "Bay Kelp East",
    "groupIsZoneFallback": false,
@@ -9259,6 +10473,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -9266,6 +10481,11 @@
     }
    ],
    "sceneMapZone": 42,
+   "sceneName": "Bay_Cave_11",
+   "index": 3,
+   "key": "Bay_Cave_11#3",
+   "baseScene": "Bay_Cave_11",
+   "oneOff": null,
    "sceneMapZoneName": "KELP_FOREST",
    "effectiveGroup": "Bay Kelp East",
    "groupIsZoneFallback": false,
@@ -9331,6 +10551,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -9338,6 +10559,11 @@
     }
    ],
    "sceneMapZone": 42,
+   "sceneName": "Bay_Cave_12",
+   "index": 0,
+   "key": "Bay_Cave_12#0",
+   "baseScene": "Bay_Cave_12",
+   "oneOff": null,
    "sceneMapZoneName": "KELP_FOREST",
    "effectiveGroup": "Bay Kelp Lower",
    "groupIsZoneFallback": false,
@@ -9403,6 +10629,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -9410,6 +10637,11 @@
     }
    ],
    "sceneMapZone": 42,
+   "sceneName": "Bay_Cave_12",
+   "index": 1,
+   "key": "Bay_Cave_12#1",
+   "baseScene": "Bay_Cave_12",
+   "oneOff": null,
    "sceneMapZoneName": "KELP_FOREST",
    "effectiveGroup": "Bay Kelp Lower",
    "groupIsZoneFallback": false,
@@ -9475,6 +10707,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -9482,6 +10715,11 @@
     }
    ],
    "sceneMapZone": 42,
+   "sceneName": "Bay_Cave_12",
+   "index": 2,
+   "key": "Bay_Cave_12#2",
+   "baseScene": "Bay_Cave_12",
+   "oneOff": null,
    "sceneMapZoneName": "KELP_FOREST",
    "effectiveGroup": "Bay Kelp Lower",
    "groupIsZoneFallback": false,
@@ -9547,6 +10785,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -9554,6 +10793,11 @@
     }
    ],
    "sceneMapZone": 42,
+   "sceneName": "Bay_Cave_12",
+   "index": 3,
+   "key": "Bay_Cave_12#3",
+   "baseScene": "Bay_Cave_12",
+   "oneOff": null,
    "sceneMapZoneName": "KELP_FOREST",
    "effectiveGroup": "Bay Kelp Lower",
    "groupIsZoneFallback": false,
@@ -9619,6 +10863,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -9626,6 +10871,11 @@
     }
    ],
    "sceneMapZone": 42,
+   "sceneName": "Bay_Cave_Sub",
+   "index": 0,
+   "key": "Bay_Cave_Sub#0",
+   "baseScene": "Bay_Cave_Sub",
+   "oneOff": null,
    "sceneMapZoneName": "KELP_FOREST",
    "effectiveGroup": "Bay Kelp Lower",
    "groupIsZoneFallback": false,
@@ -9695,6 +10945,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -9702,6 +10953,11 @@
     }
    ],
    "sceneMapZone": 43,
+   "sceneName": "Bay_Fort_01",
+   "index": 0,
+   "key": "Bay_Fort_01#0",
+   "baseScene": "Bay_Fort_01",
+   "oneOff": null,
    "sceneMapZoneName": "BAY_FORT",
    "effectiveGroup": "Bay Fort",
    "groupIsZoneFallback": false,
@@ -9767,6 +11023,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -9774,6 +11031,11 @@
     }
    ],
    "sceneMapZone": 43,
+   "sceneName": "Bay_Fort_02",
+   "index": 0,
+   "key": "Bay_Fort_02#0",
+   "baseScene": "Bay_Fort_02",
+   "oneOff": null,
    "sceneMapZoneName": "BAY_FORT",
    "effectiveGroup": "Bay Fort Inside",
    "groupIsZoneFallback": false,
@@ -9843,6 +11105,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -9850,6 +11113,11 @@
     }
    ],
    "sceneMapZone": 43,
+   "sceneName": "Bay_Fort_07",
+   "index": 0,
+   "key": "Bay_Fort_07#0",
+   "baseScene": "Bay_Fort_07",
+   "oneOff": null,
    "sceneMapZoneName": "BAY_FORT",
    "effectiveGroup": "Bay Fort",
    "groupIsZoneFallback": false,
@@ -9919,6 +11187,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -9926,6 +11195,11 @@
     }
    ],
    "sceneMapZone": 44,
+   "sceneName": "Bay_Island",
+   "index": 0,
+   "key": "Bay_Island#0",
+   "baseScene": "Bay_Island",
+   "oneOff": null,
    "sceneMapZoneName": "UNDERSEA",
    "effectiveGroup": "Bay Blue Island Left",
    "groupIsZoneFallback": false,
@@ -9991,6 +11265,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -9998,6 +11273,11 @@
     }
    ],
    "sceneMapZone": 44,
+   "sceneName": "Bay_Island",
+   "index": 1,
+   "key": "Bay_Island#1",
+   "baseScene": "Bay_Island",
+   "oneOff": null,
    "sceneMapZoneName": "UNDERSEA",
    "effectiveGroup": "Bay Blue Island",
    "groupIsZoneFallback": false,
@@ -10067,6 +11347,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -10074,6 +11355,11 @@
     }
    ],
    "sceneMapZone": 44,
+   "sceneName": "Bay_Island",
+   "index": 2,
+   "key": "Bay_Island#2",
+   "baseScene": "Bay_Island",
+   "oneOff": null,
    "sceneMapZoneName": "UNDERSEA",
    "effectiveGroup": "Bay Blue Island Right",
    "groupIsZoneFallback": false,
@@ -10139,6 +11425,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -10146,6 +11433,11 @@
     }
    ],
    "sceneMapZone": 44,
+   "sceneName": "Bay_Island_Basement",
+   "index": 0,
+   "key": "Bay_Island_Basement#0",
+   "baseScene": "Bay_Island_Basement",
+   "oneOff": null,
    "sceneMapZoneName": "UNDERSEA",
    "effectiveGroup": "Bay Blue Island Basement",
    "groupIsZoneFallback": false,
@@ -10211,6 +11503,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -10218,6 +11511,11 @@
     }
    ],
    "sceneMapZone": 44,
+   "sceneName": "Bay_Island_Basement_03",
+   "index": 0,
+   "key": "Bay_Island_Basement_03#0",
+   "baseScene": "Bay_Island_Basement_03",
+   "oneOff": null,
    "sceneMapZoneName": "UNDERSEA",
    "effectiveGroup": "Bay Blue Island Basement",
    "groupIsZoneFallback": false,
@@ -10283,6 +11581,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -10290,6 +11589,11 @@
     }
    ],
    "sceneMapZone": 44,
+   "sceneName": "Bay_Island_Basement_03",
+   "index": 1,
+   "key": "Bay_Island_Basement_03#1",
+   "baseScene": "Bay_Island_Basement_03",
+   "oneOff": null,
    "sceneMapZoneName": "UNDERSEA",
    "effectiveGroup": "Bay Blue Island Basement",
    "groupIsZoneFallback": false,
@@ -10359,6 +11663,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -10366,6 +11671,11 @@
     }
    ],
    "sceneMapZone": 44,
+   "sceneName": "Bay_Island_Clam",
+   "index": 0,
+   "key": "Bay_Island_Clam#0",
+   "baseScene": "Bay_Island_Clam",
+   "oneOff": null,
    "sceneMapZoneName": "UNDERSEA",
    "effectiveGroup": "Bay Clam",
    "groupIsZoneFallback": false,
@@ -10435,6 +11745,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -10442,6 +11753,11 @@
     }
    ],
    "sceneMapZone": 44,
+   "sceneName": "Bay_Island_Pillars",
+   "index": 0,
+   "key": "Bay_Island_Pillars#0",
+   "baseScene": "Bay_Island_Pillars",
+   "oneOff": null,
    "sceneMapZoneName": "UNDERSEA",
    "effectiveGroup": "Bay Pillars",
    "groupIsZoneFallback": false,
@@ -10511,6 +11827,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -10518,6 +11835,11 @@
     }
    ],
    "sceneMapZone": 44,
+   "sceneName": "Bay_Island_Tavern",
+   "index": 0,
+   "key": "Bay_Island_Tavern#0",
+   "baseScene": "Bay_Island_Tavern",
+   "oneOff": null,
    "sceneMapZoneName": "UNDERSEA",
    "effectiveGroup": "Bay Tavern",
    "groupIsZoneFallback": false,
@@ -10587,6 +11909,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -10594,6 +11917,11 @@
     }
    ],
    "sceneMapZone": 44,
+   "sceneName": "Bay_Island_Test",
+   "index": 0,
+   "key": "Bay_Island_Test#0",
+   "baseScene": "Bay_Island_Test",
+   "oneOff": null,
    "sceneMapZoneName": "UNDERSEA",
    "effectiveGroup": "Bay Reef Left",
    "groupIsZoneFallback": false,
@@ -10663,6 +11991,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -10670,6 +11999,11 @@
     }
    ],
    "sceneMapZone": 44,
+   "sceneName": "Bay_Island_Test",
+   "index": 1,
+   "key": "Bay_Island_Test#1",
+   "baseScene": "Bay_Island_Test",
+   "oneOff": null,
    "sceneMapZoneName": "UNDERSEA",
    "effectiveGroup": "Bay Reef Mid",
    "groupIsZoneFallback": false,
@@ -10739,6 +12073,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -10746,6 +12081,11 @@
     }
    ],
    "sceneMapZone": 44,
+   "sceneName": "Bay_Island_Test",
+   "index": 2,
+   "key": "Bay_Island_Test#2",
+   "baseScene": "Bay_Island_Test",
+   "oneOff": null,
    "sceneMapZoneName": "UNDERSEA",
    "effectiveGroup": "Bay Reef Right",
    "groupIsZoneFallback": false,
@@ -10815,6 +12155,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -10822,6 +12163,11 @@
     }
    ],
    "sceneMapZone": 44,
+   "sceneName": "Bay_Island_Twins",
+   "index": 0,
+   "key": "Bay_Island_Twins#0",
+   "baseScene": "Bay_Island_Twins",
+   "oneOff": null,
    "sceneMapZoneName": "UNDERSEA",
    "effectiveGroup": "Bay Twins",
    "groupIsZoneFallback": false,
@@ -10891,6 +12237,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -10898,6 +12245,11 @@
     }
    ],
    "sceneMapZone": 44,
+   "sceneName": "Bay_Mansion",
+   "index": 0,
+   "key": "Bay_Mansion#0",
+   "baseScene": "Bay_Mansion",
+   "oneOff": null,
    "sceneMapZoneName": "UNDERSEA",
    "effectiveGroup": "Bay Mansion",
    "groupIsZoneFallback": false,
@@ -10963,6 +12315,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -10970,6 +12323,11 @@
     }
    ],
    "sceneMapZone": 44,
+   "sceneName": "Bay_Mansion_Basement",
+   "index": 0,
+   "key": "Bay_Mansion_Basement#0",
+   "baseScene": "Bay_Mansion_Basement",
+   "oneOff": null,
    "sceneMapZoneName": "UNDERSEA",
    "effectiveGroup": "Bay Mansion Basement",
    "groupIsZoneFallback": false,
@@ -11035,6 +12393,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -11042,6 +12401,11 @@
     }
    ],
    "sceneMapZone": 44,
+   "sceneName": "Bay_Mansion_Basement",
+   "index": 1,
+   "key": "Bay_Mansion_Basement#1",
+   "baseScene": "Bay_Mansion_Basement",
+   "oneOff": null,
    "sceneMapZoneName": "UNDERSEA",
    "effectiveGroup": "Bay Mansion Basement",
    "groupIsZoneFallback": false,
@@ -11111,6 +12475,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -11118,6 +12483,11 @@
     }
    ],
    "sceneMapZone": 44,
+   "sceneName": "Bay_Open_Sea",
+   "index": 0,
+   "key": "Bay_Open_Sea#0",
+   "baseScene": "Bay_Open_Sea",
+   "oneOff": null,
    "sceneMapZoneName": "UNDERSEA",
    "effectiveGroup": "Bay Open Sea",
    "groupIsZoneFallback": false,
@@ -11187,6 +12557,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -11194,6 +12565,11 @@
     }
    ],
    "sceneMapZone": 14,
+   "sceneName": "Bay_Pirate_Intro",
+   "index": 0,
+   "key": "Bay_Pirate_Intro#0",
+   "baseScene": "Bay_Pirate_Intro",
+   "oneOff": null,
    "sceneMapZoneName": "PHARLOOM_BAY",
    "effectiveGroup": "Bay Generic",
    "groupIsZoneFallback": true,
@@ -11263,6 +12639,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -11270,6 +12647,11 @@
     }
    ],
    "sceneMapZone": 44,
+   "sceneName": "Bay_Raft",
+   "index": 0,
+   "key": "Bay_Raft#0",
+   "baseScene": "Bay_Raft",
+   "oneOff": null,
    "sceneMapZoneName": "UNDERSEA",
    "effectiveGroup": "Bay Raft",
    "groupIsZoneFallback": false,
@@ -11339,6 +12721,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -11346,6 +12729,11 @@
     }
    ],
    "sceneMapZone": 14,
+   "sceneName": "Bay_Ship_01",
+   "index": 0,
+   "key": "Bay_Ship_01#0",
+   "baseScene": "Bay_Ship_01",
+   "oneOff": null,
    "sceneMapZoneName": "PHARLOOM_BAY",
    "effectiveGroup": "Bay Generic",
    "groupIsZoneFallback": true,
@@ -11415,6 +12803,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -11422,6 +12811,11 @@
     }
    ],
    "sceneMapZone": 14,
+   "sceneName": "Bay_Ship_01",
+   "index": 1,
+   "key": "Bay_Ship_01#1",
+   "baseScene": "Bay_Ship_01",
+   "oneOff": null,
    "sceneMapZoneName": "PHARLOOM_BAY",
    "effectiveGroup": "Bay Generic",
    "groupIsZoneFallback": true,
@@ -11491,6 +12885,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -11498,6 +12893,11 @@
     }
    ],
    "sceneMapZone": 14,
+   "sceneName": "Bay_Ship_02",
+   "index": 0,
+   "key": "Bay_Ship_02#0",
+   "baseScene": "Bay_Ship_02",
+   "oneOff": null,
    "sceneMapZoneName": "PHARLOOM_BAY",
    "effectiveGroup": "Bay Generic",
    "groupIsZoneFallback": true,
@@ -11567,6 +12967,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -11574,6 +12975,11 @@
     }
    ],
    "sceneMapZone": 14,
+   "sceneName": "Bay_Ship_02",
+   "index": 1,
+   "key": "Bay_Ship_02#1",
+   "baseScene": "Bay_Ship_02",
+   "oneOff": null,
    "sceneMapZoneName": "PHARLOOM_BAY",
    "effectiveGroup": "Bay Generic",
    "groupIsZoneFallback": true,
@@ -11643,6 +13049,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -11650,6 +13057,11 @@
     }
    ],
    "sceneMapZone": 14,
+   "sceneName": "Bay_Ship_02",
+   "index": 2,
+   "key": "Bay_Ship_02#2",
+   "baseScene": "Bay_Ship_02",
+   "oneOff": null,
    "sceneMapZoneName": "PHARLOOM_BAY",
    "effectiveGroup": "Bay Generic",
    "groupIsZoneFallback": true,
@@ -11719,6 +13131,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -11726,6 +13139,11 @@
     }
    ],
    "sceneMapZone": 14,
+   "sceneName": "Bay_Ship_03",
+   "index": 0,
+   "key": "Bay_Ship_03#0",
+   "baseScene": "Bay_Ship_03",
+   "oneOff": null,
    "sceneMapZoneName": "PHARLOOM_BAY",
    "effectiveGroup": "Bay Generic",
    "groupIsZoneFallback": true,
@@ -11795,6 +13213,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -11802,6 +13221,11 @@
     }
    ],
    "sceneMapZone": 14,
+   "sceneName": "Bay_Ship_04",
+   "index": 0,
+   "key": "Bay_Ship_04#0",
+   "baseScene": "Bay_Ship_04",
+   "oneOff": null,
    "sceneMapZoneName": "PHARLOOM_BAY",
    "effectiveGroup": "Bay Generic",
    "groupIsZoneFallback": true,
@@ -11871,6 +13295,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -11878,6 +13303,11 @@
     }
    ],
    "sceneMapZone": 14,
+   "sceneName": "Bay_Ship_05",
+   "index": 0,
+   "key": "Bay_Ship_05#0",
+   "baseScene": "Bay_Ship_05",
+   "oneOff": null,
    "sceneMapZoneName": "PHARLOOM_BAY",
    "effectiveGroup": "Bay Generic",
    "groupIsZoneFallback": true,
@@ -11947,6 +13377,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -11954,6 +13385,11 @@
     }
    ],
    "sceneMapZone": 14,
+   "sceneName": "Bay_Ship_08",
+   "index": 0,
+   "key": "Bay_Ship_08#0",
+   "baseScene": "Bay_Ship_08",
+   "oneOff": null,
    "sceneMapZoneName": "PHARLOOM_BAY",
    "effectiveGroup": "Bay Generic",
    "groupIsZoneFallback": true,
@@ -12023,6 +13459,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -12030,6 +13467,11 @@
     }
    ],
    "sceneMapZone": 14,
+   "sceneName": "Bay_Ship_08",
+   "index": 1,
+   "key": "Bay_Ship_08#1",
+   "baseScene": "Bay_Ship_08",
+   "oneOff": null,
    "sceneMapZoneName": "PHARLOOM_BAY",
    "effectiveGroup": "Bay Generic",
    "groupIsZoneFallback": true,
@@ -12099,6 +13541,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -12106,6 +13549,11 @@
     }
    ],
    "sceneMapZone": 44,
+   "sceneName": "Bay_Treasure_Island",
+   "index": 0,
+   "key": "Bay_Treasure_Island#0",
+   "baseScene": "Bay_Treasure_Island",
+   "oneOff": null,
    "sceneMapZoneName": "UNDERSEA",
    "effectiveGroup": "Bay Treasure Island",
    "groupIsZoneFallback": false,
@@ -12175,6 +13623,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -12182,6 +13631,11 @@
     }
    ],
    "sceneMapZone": 44,
+   "sceneName": "Bay_Treasure_Island",
+   "index": 1,
+   "key": "Bay_Treasure_Island#1",
+   "baseScene": "Bay_Treasure_Island",
+   "oneOff": null,
    "sceneMapZoneName": "UNDERSEA",
    "effectiveGroup": "Bay Generic",
    "groupIsZoneFallback": true,
@@ -12255,6 +13709,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -12262,6 +13717,11 @@
     }
    ],
    "sceneMapZone": 44,
+   "sceneName": "Bay_Treasure_Island",
+   "index": 2,
+   "key": "Bay_Treasure_Island#2",
+   "baseScene": "Bay_Treasure_Island",
+   "oneOff": null,
    "sceneMapZoneName": "UNDERSEA",
    "effectiveGroup": "Bay Generic",
    "groupIsZoneFallback": true,
@@ -12327,6 +13787,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -12334,6 +13795,11 @@
     }
    ],
    "sceneMapZone": 10,
+   "sceneName": "Belltown_Room_Spare",
+   "index": 0,
+   "key": "Belltown_Room_Spare#0",
+   "baseScene": "Belltown_Room_Spare",
+   "oneOff": null,
    "sceneMapZoneName": "BELLTOWN",
    "effectiveGroup": "No Reelbugs",
    "groupIsZoneFallback": false,
@@ -12378,6 +13844,7 @@
    "persistentItems": [
     {
      "go": "Lava Box",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -12394,6 +13861,11 @@
     "poolWidth": 134.7422637939453
    },
    "sceneMapZone": 2,
+   "sceneName": "Bone_02",
+   "index": 0,
+   "key": "Bone_02#0",
+   "baseScene": "Bone_02",
+   "oneOff": null,
    "sceneMapZoneName": "PATH_OF_BONE",
    "effectiveGroup": "Lava Marrow Left",
    "groupIsZoneFallback": false,
@@ -12438,6 +13910,7 @@
    "persistentItems": [
     {
      "go": "Lava Box",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -12454,6 +13927,11 @@
     "poolWidth": 134.7422637939453
    },
    "sceneMapZone": 2,
+   "sceneName": "Bone_09",
+   "index": 0,
+   "key": "Bone_09#0",
+   "baseScene": "Bone_09",
+   "oneOff": null,
    "sceneMapZoneName": "PATH_OF_BONE",
    "effectiveGroup": "Lava Marrow Right",
    "groupIsZoneFallback": false,
@@ -12498,6 +13976,7 @@
    "persistentItems": [
     {
      "go": "Lava Box",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -12514,6 +13993,11 @@
     "poolWidth": 134.7422637939453
    },
    "sceneMapZone": 2,
+   "sceneName": "Bone_16",
+   "index": 0,
+   "key": "Bone_16#0",
+   "baseScene": "Bone_16",
+   "oneOff": null,
    "sceneMapZoneName": "PATH_OF_BONE",
    "effectiveGroup": "Lava Marrow Left",
    "groupIsZoneFallback": false,
@@ -12558,6 +14042,7 @@
    "persistentItems": [
     {
      "go": "Lava Box",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -12574,6 +14059,11 @@
     "poolWidth": 134.7422637939453
    },
    "sceneMapZone": 15,
+   "sceneName": "Bone_East_01",
+   "index": 0,
+   "key": "Bone_East_01#0",
+   "baseScene": "Bone_East_01",
+   "oneOff": null,
    "sceneMapZoneName": "DOCKS",
    "effectiveGroup": "Lava Dock High",
    "groupIsZoneFallback": false,
@@ -12618,6 +14108,7 @@
    "persistentItems": [
     {
      "go": "Lava Box",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -12634,6 +14125,11 @@
     "poolWidth": 339.66363525390625
    },
    "sceneMapZone": 16,
+   "sceneName": "Bone_East_02",
+   "index": 0,
+   "key": "Bone_East_02#0",
+   "baseScene": "Bone_East_02",
+   "oneOff": null,
    "sceneMapZoneName": "WILDS",
    "effectiveGroup": "Lava Fields Left",
    "groupIsZoneFallback": false,
@@ -12678,6 +14174,7 @@
    "persistentItems": [
     {
      "go": "Lava Box",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -12694,6 +14191,11 @@
     "poolWidth": 332.12127685546875
    },
    "sceneMapZone": 16,
+   "sceneName": "Bone_East_02b",
+   "index": 0,
+   "key": "Bone_East_02b#0",
+   "baseScene": "Bone_East_02b",
+   "oneOff": null,
    "sceneMapZoneName": "WILDS",
    "effectiveGroup": "Lava Fields Left",
    "groupIsZoneFallback": false,
@@ -12738,6 +14240,7 @@
    "persistentItems": [
     {
      "go": "Lava Box",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -12754,6 +14257,11 @@
     "poolWidth": 134.7422637939453
    },
    "sceneMapZone": 16,
+   "sceneName": "Bone_East_07",
+   "index": 0,
+   "key": "Bone_East_07#0",
+   "baseScene": "Bone_East_07",
+   "oneOff": null,
    "sceneMapZoneName": "WILDS",
    "effectiveGroup": "Lava Fields Left",
    "groupIsZoneFallback": false,
@@ -12798,6 +14306,7 @@
    "persistentItems": [
     {
      "go": "Lava Box",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -12814,6 +14323,11 @@
     "poolWidth": 154.9536001505312
    },
    "sceneMapZone": 16,
+   "sceneName": "Bone_East_08",
+   "index": 0,
+   "key": "Bone_East_08#0",
+   "baseScene": "Bone_East_08",
+   "oneOff": null,
    "sceneMapZoneName": "WILDS",
    "effectiveGroup": "Lava Fields_Mid",
    "groupIsZoneFallback": false,
@@ -12858,6 +14372,7 @@
    "persistentItems": [
     {
      "go": "Lava Box",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -12874,6 +14389,11 @@
     "poolWidth": 134.7422637939453
    },
    "sceneMapZone": 16,
+   "sceneName": "Bone_East_09",
+   "index": 0,
+   "key": "Bone_East_09#0",
+   "baseScene": "Bone_East_09",
+   "oneOff": null,
    "sceneMapZoneName": "WILDS",
    "effectiveGroup": "Lava Fields_Mid",
    "groupIsZoneFallback": false,
@@ -12918,6 +14438,7 @@
    "persistentItems": [
     {
      "go": "Lava Box",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -12934,6 +14455,11 @@
     "poolWidth": 48.678741455078125
    },
    "sceneMapZone": 15,
+   "sceneName": "Bone_East_12",
+   "index": 0,
+   "key": "Bone_East_12#0",
+   "baseScene": "Bone_East_12",
+   "oneOff": null,
    "sceneMapZoneName": "DOCKS",
    "effectiveGroup": "Lava Dock High",
    "groupIsZoneFallback": false,
@@ -12978,6 +14504,7 @@
    "persistentItems": [
     {
      "go": "Lava Box",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -12994,6 +14521,11 @@
     "poolWidth": 385.35813793197303
    },
    "sceneMapZone": 16,
+   "sceneName": "Bone_East_14",
+   "index": 0,
+   "key": "Bone_East_14#0",
+   "baseScene": "Bone_East_14",
+   "oneOff": null,
    "sceneMapZoneName": "WILDS",
    "effectiveGroup": "Lava Fields Right",
    "groupIsZoneFallback": false,
@@ -13038,6 +14570,7 @@
    "persistentItems": [
     {
      "go": "Lava Box",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -13054,6 +14587,11 @@
     "poolWidth": 385.35813793197303
    },
    "sceneMapZone": 16,
+   "sceneName": "Bone_East_14b",
+   "index": 0,
+   "key": "Bone_East_14b#0",
+   "baseScene": "Bone_East_14b",
+   "oneOff": null,
    "sceneMapZoneName": "WILDS",
    "effectiveGroup": "Lava Fields Right",
    "groupIsZoneFallback": false,
@@ -13098,6 +14636,7 @@
    "persistentItems": [
     {
      "go": "Lava Box (1)",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -13105,6 +14644,7 @@
     },
     {
      "go": "Lava Box (1)",
+     "kind": "bool",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 0,
@@ -13121,6 +14661,16 @@
     "poolWidth": 385.35813793197303
    },
    "sceneMapZone": 16,
+   "sceneName": "Bone_East_14b",
+   "index": 1,
+   "key": "Bone_East_14b#1",
+   "baseScene": "Bone_East_14b",
+   "oneOff": {
+    "group": "Item Beast Shard",
+    "chance": 20.0,
+    "boolId": "Lava Box (1)",
+    "boolScene": "Bone_East_14b"
+   },
    "sceneMapZoneName": "WILDS",
    "effectiveGroup": "Lava Fields Right",
    "groupIsZoneFallback": false,
@@ -13165,6 +14715,7 @@
    "persistentItems": [
     {
      "go": "Lava Box",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -13181,6 +14732,11 @@
     "poolWidth": 134.7422637939453
    },
    "sceneMapZone": 16,
+   "sceneName": "Bone_East_LavaChallenge",
+   "index": 0,
+   "key": "Bone_East_LavaChallenge#0",
+   "baseScene": "Bone_East_LavaChallenge",
+   "oneOff": null,
    "sceneMapZoneName": "WILDS",
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": false,
@@ -13225,6 +14781,7 @@
    "persistentItems": [
     {
      "go": "Lava Box",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -13241,6 +14798,11 @@
     "poolWidth": 134.7422637939453
    },
    "sceneMapZone": 16,
+   "sceneName": "Bone_East_LavaChallenge",
+   "index": 1,
+   "key": "Bone_East_LavaChallenge#1",
+   "baseScene": "Bone_East_LavaChallenge",
+   "oneOff": null,
    "sceneMapZoneName": "WILDS",
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": false,
@@ -13293,6 +14855,7 @@
    "persistentItems": [
     {
      "go": "Surface Water Region",
+     "kind": "bool",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 0,
@@ -13300,6 +14863,7 @@
     },
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -13320,6 +14884,16 @@
     "poolWidth": 33.84673884393305
    },
    "sceneMapZone": 12,
+   "sceneName": "Bonegrave",
+   "index": 0,
+   "key": "Bonegrave#0",
+   "baseScene": "Bonegrave",
+   "oneOff": {
+    "group": "Item Rosary String Frayed",
+    "chance": 20.0,
+    "boolId": "Surface Water Region",
+    "boolScene": "Bonegrave"
+   },
    "sceneMapZoneName": "BONETOWN",
    "effectiveGroup": "Bonegrave",
    "groupIsZoneFallback": false,
@@ -13385,6 +14959,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -13392,6 +14967,11 @@
     }
    ],
    "sceneMapZone": 21,
+   "sceneName": "Clover_01",
+   "index": 0,
+   "key": "Clover_01#0",
+   "baseScene": "Clover_01",
+   "oneOff": null,
    "sceneMapZoneName": "CLOVER",
    "effectiveGroup": "Verdania",
    "groupIsZoneFallback": true,
@@ -13457,6 +15037,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -13464,6 +15045,11 @@
     }
    ],
    "sceneMapZone": 21,
+   "sceneName": "Clover_01b",
+   "index": 0,
+   "key": "Clover_01b#0",
+   "baseScene": "Clover_01b",
+   "oneOff": null,
    "sceneMapZoneName": "CLOVER",
    "effectiveGroup": "Verdania",
    "groupIsZoneFallback": true,
@@ -13529,6 +15115,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -13536,6 +15123,11 @@
     }
    ],
    "sceneMapZone": 21,
+   "sceneName": "Clover_01b",
+   "index": 1,
+   "key": "Clover_01b#1",
+   "baseScene": "Clover_01b",
+   "oneOff": null,
    "sceneMapZoneName": "CLOVER",
    "effectiveGroup": "Verdania",
    "groupIsZoneFallback": true,
@@ -13601,6 +15193,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -13608,6 +15201,11 @@
     }
    ],
    "sceneMapZone": 21,
+   "sceneName": "Clover_02c",
+   "index": 0,
+   "key": "Clover_02c#0",
+   "baseScene": "Clover_02c",
+   "oneOff": null,
    "sceneMapZoneName": "CLOVER",
    "effectiveGroup": "Verdania",
    "groupIsZoneFallback": true,
@@ -13673,6 +15271,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -13680,6 +15279,11 @@
     }
    ],
    "sceneMapZone": 21,
+   "sceneName": "Clover_02c",
+   "index": 1,
+   "key": "Clover_02c#1",
+   "baseScene": "Clover_02c",
+   "oneOff": null,
    "sceneMapZoneName": "CLOVER",
    "effectiveGroup": "Verdania",
    "groupIsZoneFallback": true,
@@ -13745,6 +15349,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -13752,6 +15357,11 @@
     }
    ],
    "sceneMapZone": 21,
+   "sceneName": "Clover_02c",
+   "index": 2,
+   "key": "Clover_02c#2",
+   "baseScene": "Clover_02c",
+   "oneOff": null,
    "sceneMapZoneName": "CLOVER",
    "effectiveGroup": "Verdania",
    "groupIsZoneFallback": true,
@@ -13817,6 +15427,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -13824,6 +15435,11 @@
     }
    ],
    "sceneMapZone": 21,
+   "sceneName": "Clover_02c",
+   "index": 3,
+   "key": "Clover_02c#3",
+   "baseScene": "Clover_02c",
+   "oneOff": null,
    "sceneMapZoneName": "CLOVER",
    "effectiveGroup": "Verdania",
    "groupIsZoneFallback": true,
@@ -13889,6 +15505,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -13896,6 +15513,11 @@
     }
    ],
    "sceneMapZone": 21,
+   "sceneName": "Clover_03",
+   "index": 0,
+   "key": "Clover_03#0",
+   "baseScene": "Clover_03",
+   "oneOff": null,
    "sceneMapZoneName": "CLOVER",
    "effectiveGroup": "Verdania",
    "groupIsZoneFallback": true,
@@ -13961,6 +15583,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -13968,6 +15591,11 @@
     }
    ],
    "sceneMapZone": 21,
+   "sceneName": "Clover_04b",
+   "index": 0,
+   "key": "Clover_04b#0",
+   "baseScene": "Clover_04b",
+   "oneOff": null,
    "sceneMapZoneName": "CLOVER",
    "effectiveGroup": "Verdania",
    "groupIsZoneFallback": true,
@@ -14033,6 +15661,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -14040,6 +15669,11 @@
     }
    ],
    "sceneMapZone": 21,
+   "sceneName": "Clover_04b",
+   "index": 1,
+   "key": "Clover_04b#1",
+   "baseScene": "Clover_04b",
+   "oneOff": null,
    "sceneMapZoneName": "CLOVER",
    "effectiveGroup": "Verdania",
    "groupIsZoneFallback": true,
@@ -14105,6 +15739,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -14112,6 +15747,11 @@
     }
    ],
    "sceneMapZone": 21,
+   "sceneName": "Clover_06",
+   "index": 0,
+   "key": "Clover_06#0",
+   "baseScene": "Clover_06",
+   "oneOff": null,
    "sceneMapZoneName": "CLOVER",
    "effectiveGroup": "Verdania",
    "groupIsZoneFallback": true,
@@ -14177,6 +15817,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -14184,6 +15825,11 @@
     }
    ],
    "sceneMapZone": 21,
+   "sceneName": "Clover_10",
+   "index": 0,
+   "key": "Clover_10#0",
+   "baseScene": "Clover_10",
+   "oneOff": null,
    "sceneMapZoneName": "CLOVER",
    "effectiveGroup": "Verdania",
    "groupIsZoneFallback": true,
@@ -14249,6 +15895,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -14256,6 +15903,11 @@
     }
    ],
    "sceneMapZone": 21,
+   "sceneName": "Clover_10",
+   "index": 1,
+   "key": "Clover_10#1",
+   "baseScene": "Clover_10",
+   "oneOff": null,
    "sceneMapZoneName": "CLOVER",
    "effectiveGroup": "Verdania",
    "groupIsZoneFallback": true,
@@ -14321,6 +15973,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -14328,6 +15981,11 @@
     }
    ],
    "sceneMapZone": 21,
+   "sceneName": "Clover_16",
+   "index": 0,
+   "key": "Clover_16#0",
+   "baseScene": "Clover_16",
+   "oneOff": null,
    "sceneMapZoneName": "CLOVER",
    "effectiveGroup": "Verdania",
    "groupIsZoneFallback": true,
@@ -14393,6 +16051,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -14400,6 +16059,11 @@
     }
    ],
    "sceneMapZone": 21,
+   "sceneName": "Clover_16",
+   "index": 1,
+   "key": "Clover_16#1",
+   "baseScene": "Clover_16",
+   "oneOff": null,
    "sceneMapZoneName": "CLOVER",
    "effectiveGroup": "Verdania",
    "groupIsZoneFallback": true,
@@ -14465,6 +16129,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -14472,6 +16137,11 @@
     }
    ],
    "sceneMapZone": 21,
+   "sceneName": "Clover_16",
+   "index": 2,
+   "key": "Clover_16#2",
+   "baseScene": "Clover_16",
+   "oneOff": null,
    "sceneMapZoneName": "CLOVER",
    "effectiveGroup": "Verdania",
    "groupIsZoneFallback": true,
@@ -14537,6 +16207,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -14544,6 +16215,11 @@
     }
    ],
    "sceneMapZone": 21,
+   "sceneName": "Clover_16",
+   "index": 3,
+   "key": "Clover_16#3",
+   "baseScene": "Clover_16",
+   "oneOff": null,
    "sceneMapZoneName": "CLOVER",
    "effectiveGroup": "Verdania",
    "groupIsZoneFallback": true,
@@ -14609,6 +16285,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -14616,6 +16293,11 @@
     }
    ],
    "sceneMapZone": 21,
+   "sceneName": "Clover_18",
+   "index": 0,
+   "key": "Clover_18#0",
+   "baseScene": "Clover_18",
+   "oneOff": null,
    "sceneMapZoneName": "CLOVER",
    "effectiveGroup": "Verdania",
    "groupIsZoneFallback": true,
@@ -14681,6 +16363,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -14688,6 +16371,11 @@
     }
    ],
    "sceneMapZone": 21,
+   "sceneName": "Clover_19",
+   "index": 0,
+   "key": "Clover_19#0",
+   "baseScene": "Clover_19",
+   "oneOff": null,
    "sceneMapZoneName": "CLOVER",
    "effectiveGroup": "Verdania",
    "groupIsZoneFallback": true,
@@ -14753,6 +16441,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -14760,6 +16449,11 @@
     }
    ],
    "sceneMapZone": 21,
+   "sceneName": "Clover_21",
+   "index": 0,
+   "key": "Clover_21#0",
+   "baseScene": "Clover_21",
+   "oneOff": null,
    "sceneMapZoneName": "CLOVER",
    "effectiveGroup": "Verdania",
    "groupIsZoneFallback": true,
@@ -14825,6 +16519,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -14832,6 +16527,11 @@
     }
    ],
    "sceneMapZone": 34,
+   "sceneName": "Crawl_02",
+   "index": 0,
+   "key": "Crawl_02#0",
+   "baseScene": "Crawl_02",
+   "oneOff": null,
    "sceneMapZoneName": "CRAWLSPACE",
    "effectiveGroup": "Moss Crawl",
    "groupIsZoneFallback": false,
@@ -14876,6 +16576,7 @@
    "persistentItems": [
     {
      "go": "Lava Box",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -14892,6 +16593,11 @@
     "poolWidth": 168.42710692860237
    },
    "sceneMapZone": 15,
+   "sceneName": "Dock_02",
+   "index": 0,
+   "key": "Dock_02#0",
+   "baseScene": "Dock_02",
+   "oneOff": null,
    "sceneMapZoneName": "DOCKS",
    "effectiveGroup": "Lava Dock Mid",
    "groupIsZoneFallback": false,
@@ -14936,6 +16642,7 @@
    "persistentItems": [
     {
      "go": "Lava Box",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -14952,6 +16659,11 @@
     "poolWidth": 168.42710692860237
    },
    "sceneMapZone": 15,
+   "sceneName": "Dock_02b",
+   "index": 0,
+   "key": "Dock_02b#0",
+   "baseScene": "Dock_02b",
+   "oneOff": null,
    "sceneMapZoneName": "DOCKS",
    "effectiveGroup": "Lava Dock Mid",
    "groupIsZoneFallback": false,
@@ -14996,6 +16708,7 @@
    "persistentItems": [
     {
      "go": "Lava Box",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -15012,6 +16725,11 @@
     "poolWidth": 134.7422637939453
    },
    "sceneMapZone": 15,
+   "sceneName": "Dock_03c",
+   "index": 0,
+   "key": "Dock_03c#0",
+   "baseScene": "Dock_03c",
+   "oneOff": null,
    "sceneMapZoneName": "DOCKS",
    "effectiveGroup": "Lava Dock Mid",
    "groupIsZoneFallback": false,
@@ -15056,6 +16774,7 @@
    "persistentItems": [
     {
      "go": "Lava Box",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -15072,6 +16791,11 @@
     "poolWidth": 134.7422637939453
    },
    "sceneMapZone": 15,
+   "sceneName": "Dock_03d",
+   "index": 0,
+   "key": "Dock_03d#0",
+   "baseScene": "Dock_03d",
+   "oneOff": null,
    "sceneMapZoneName": "DOCKS",
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": false,
@@ -15116,6 +16840,7 @@
    "persistentItems": [
     {
      "go": "Lava Box",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -15132,6 +16857,11 @@
     "poolWidth": 30.31700855051122
    },
    "sceneMapZone": 15,
+   "sceneName": "Dock_04",
+   "index": 0,
+   "key": "Dock_04#0",
+   "baseScene": "Dock_04",
+   "oneOff": null,
    "sceneMapZoneName": "DOCKS",
    "effectiveGroup": "Lava Dock Mid",
    "groupIsZoneFallback": false,
@@ -15176,6 +16906,7 @@
    "persistentItems": [
     {
      "go": "Lava Box",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -15192,6 +16923,11 @@
     "poolWidth": 67.37113189697266
    },
    "sceneMapZone": 15,
+   "sceneName": "Dock_05",
+   "index": 0,
+   "key": "Dock_05#0",
+   "baseScene": "Dock_05",
+   "oneOff": null,
    "sceneMapZoneName": "DOCKS",
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": false,
@@ -15236,6 +16972,7 @@
    "persistentItems": [
     {
      "go": "Lava Box",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -15252,6 +16989,11 @@
     "poolWidth": 48.678741455078125
    },
    "sceneMapZone": 15,
+   "sceneName": "Dock_08",
+   "index": 0,
+   "key": "Dock_08#0",
+   "baseScene": "Dock_08",
+   "oneOff": null,
    "sceneMapZoneName": "DOCKS",
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": false,
@@ -15296,6 +17038,7 @@
    "persistentItems": [
     {
      "go": "Lava Box",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -15312,6 +17055,11 @@
     "poolWidth": 134.7422637939453
    },
    "sceneMapZone": 15,
+   "sceneName": "Dock_09",
+   "index": 0,
+   "key": "Dock_09#0",
+   "baseScene": "Dock_09",
+   "oneOff": null,
    "sceneMapZoneName": "DOCKS",
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": false,
@@ -15340,6 +17088,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 15,
+   "sceneName": "Dock_09",
+   "index": 1,
+   "key": "Dock_09#1",
+   "baseScene": "Dock_09",
+   "oneOff": null,
    "sceneMapZoneName": "DOCKS",
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": true,
@@ -15368,6 +17121,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 15,
+   "sceneName": "Dock_09",
+   "index": 2,
+   "key": "Dock_09#2",
+   "baseScene": "Dock_09",
+   "oneOff": null,
    "sceneMapZoneName": "DOCKS",
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": true,
@@ -15396,6 +17154,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 15,
+   "sceneName": "Dock_09",
+   "index": 3,
+   "key": "Dock_09#3",
+   "baseScene": "Dock_09",
+   "oneOff": null,
    "sceneMapZoneName": "DOCKS",
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": true,
@@ -15424,6 +17187,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 15,
+   "sceneName": "Dock_09",
+   "index": 4,
+   "key": "Dock_09#4",
+   "baseScene": "Dock_09",
+   "oneOff": null,
    "sceneMapZoneName": "DOCKS",
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": true,
@@ -15452,6 +17220,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 15,
+   "sceneName": "Dock_09",
+   "index": 5,
+   "key": "Dock_09#5",
+   "baseScene": "Dock_09",
+   "oneOff": null,
    "sceneMapZoneName": "DOCKS",
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": true,
@@ -15480,6 +17253,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 15,
+   "sceneName": "Dock_09",
+   "index": 6,
+   "key": "Dock_09#6",
+   "baseScene": "Dock_09",
+   "oneOff": null,
    "sceneMapZoneName": "DOCKS",
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": true,
@@ -15508,6 +17286,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 15,
+   "sceneName": "Dock_09",
+   "index": 7,
+   "key": "Dock_09#7",
+   "baseScene": "Dock_09",
+   "oneOff": null,
    "sceneMapZoneName": "DOCKS",
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": true,
@@ -15536,6 +17319,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 15,
+   "sceneName": "Dock_09",
+   "index": 8,
+   "key": "Dock_09#8",
+   "baseScene": "Dock_09",
+   "oneOff": null,
    "sceneMapZoneName": "DOCKS",
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": true,
@@ -15564,6 +17352,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 15,
+   "sceneName": "Dock_09",
+   "index": 9,
+   "key": "Dock_09#9",
+   "baseScene": "Dock_09",
+   "oneOff": null,
    "sceneMapZoneName": "DOCKS",
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": true,
@@ -15592,6 +17385,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 15,
+   "sceneName": "Dock_09",
+   "index": 10,
+   "key": "Dock_09#10",
+   "baseScene": "Dock_09",
+   "oneOff": null,
    "sceneMapZoneName": "DOCKS",
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": true,
@@ -15620,6 +17418,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 15,
+   "sceneName": "Dock_09",
+   "index": 11,
+   "key": "Dock_09#11",
+   "baseScene": "Dock_09",
+   "oneOff": null,
    "sceneMapZoneName": "DOCKS",
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": true,
@@ -15648,6 +17451,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 15,
+   "sceneName": "Dock_09",
+   "index": 12,
+   "key": "Dock_09#12",
+   "baseScene": "Dock_09",
+   "oneOff": null,
    "sceneMapZoneName": "DOCKS",
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": true,
@@ -15676,6 +17484,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 15,
+   "sceneName": "Dock_09",
+   "index": 13,
+   "key": "Dock_09#13",
+   "baseScene": "Dock_09",
+   "oneOff": null,
    "sceneMapZoneName": "DOCKS",
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": true,
@@ -15704,6 +17517,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 15,
+   "sceneName": "Dock_09",
+   "index": 14,
+   "key": "Dock_09#14",
+   "baseScene": "Dock_09",
+   "oneOff": null,
    "sceneMapZoneName": "DOCKS",
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": true,
@@ -15732,6 +17550,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 15,
+   "sceneName": "Dock_09",
+   "index": 15,
+   "key": "Dock_09#15",
+   "baseScene": "Dock_09",
+   "oneOff": null,
    "sceneMapZoneName": "DOCKS",
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": true,
@@ -15760,6 +17583,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 15,
+   "sceneName": "Dock_09",
+   "index": 16,
+   "key": "Dock_09#16",
+   "baseScene": "Dock_09",
+   "oneOff": null,
    "sceneMapZoneName": "DOCKS",
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": true,
@@ -15788,6 +17616,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 15,
+   "sceneName": "Dock_09",
+   "index": 17,
+   "key": "Dock_09#17",
+   "baseScene": "Dock_09",
+   "oneOff": null,
    "sceneMapZoneName": "DOCKS",
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": true,
@@ -15816,6 +17649,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 15,
+   "sceneName": "Dock_09",
+   "index": 18,
+   "key": "Dock_09#18",
+   "baseScene": "Dock_09",
+   "oneOff": null,
    "sceneMapZoneName": "DOCKS",
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": true,
@@ -15844,6 +17682,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 15,
+   "sceneName": "Dock_09",
+   "index": 19,
+   "key": "Dock_09#19",
+   "baseScene": "Dock_09",
+   "oneOff": null,
    "sceneMapZoneName": "DOCKS",
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": true,
@@ -15888,6 +17731,7 @@
    "persistentItems": [
     {
      "go": "Lava Box",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -15904,6 +17748,11 @@
     "poolWidth": 14.267371198942556
    },
    "sceneMapZone": 15,
+   "sceneName": "Dock_11",
+   "index": 0,
+   "key": "Dock_11#0",
+   "baseScene": "Dock_11",
+   "oneOff": null,
    "sceneMapZoneName": "DOCKS",
    "effectiveGroup": "Lava Dock Low",
    "groupIsZoneFallback": false,
@@ -15948,6 +17797,7 @@
    "persistentItems": [
     {
      "go": "Lava Box",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -15964,6 +17814,11 @@
     "poolWidth": 134.7422637939453
    },
    "sceneMapZone": 15,
+   "sceneName": "Dock_12",
+   "index": 0,
+   "key": "Dock_12#0",
+   "baseScene": "Dock_12",
+   "oneOff": null,
    "sceneMapZoneName": "DOCKS",
    "effectiveGroup": "Lava Dock Low",
    "groupIsZoneFallback": false,
@@ -16008,6 +17863,7 @@
    "persistentItems": [
     {
      "go": "Lava Box",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -16024,6 +17880,11 @@
     "poolWidth": 134.7422637939453
    },
    "sceneMapZone": 15,
+   "sceneName": "Dock_13",
+   "index": 0,
+   "key": "Dock_13#0",
+   "baseScene": "Dock_13",
+   "oneOff": null,
    "sceneMapZoneName": "DOCKS",
    "effectiveGroup": "Lava Dock Low",
    "groupIsZoneFallback": false,
@@ -16068,6 +17929,7 @@
    "persistentItems": [
     {
      "go": "Lava Box",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -16084,6 +17946,11 @@
     "poolWidth": 134.7422637939453
    },
    "sceneMapZone": 15,
+   "sceneName": "Dock_15",
+   "index": 0,
+   "key": "Dock_15#0",
+   "baseScene": "Dock_15",
+   "oneOff": null,
    "sceneMapZoneName": "DOCKS",
    "effectiveGroup": "Lava Dock Low",
    "groupIsZoneFallback": false,
@@ -16128,6 +17995,7 @@
    "persistentItems": [
     {
      "go": "Lava Box",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -16144,6 +18012,11 @@
     "poolWidth": 134.7422637939453
    },
    "sceneMapZone": 15,
+   "sceneName": "Dock_16",
+   "index": 0,
+   "key": "Dock_16#0",
+   "baseScene": "Dock_16",
+   "oneOff": null,
    "sceneMapZoneName": "DOCKS",
    "effectiveGroup": "Lava Marrow Right",
    "groupIsZoneFallback": false,
@@ -16172,6 +18045,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 15,
+   "sceneName": "Dock_16",
+   "index": 1,
+   "key": "Dock_16#1",
+   "baseScene": "Dock_16",
+   "oneOff": null,
    "sceneMapZoneName": "DOCKS",
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": true,
@@ -16200,6 +18078,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 15,
+   "sceneName": "Dock_16",
+   "index": 2,
+   "key": "Dock_16#2",
+   "baseScene": "Dock_16",
+   "oneOff": null,
    "sceneMapZoneName": "DOCKS",
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": true,
@@ -16228,6 +18111,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 15,
+   "sceneName": "Dock_16",
+   "index": 3,
+   "key": "Dock_16#3",
+   "baseScene": "Dock_16",
+   "oneOff": null,
    "sceneMapZoneName": "DOCKS",
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": true,
@@ -16256,6 +18144,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 15,
+   "sceneName": "Dock_16",
+   "index": 4,
+   "key": "Dock_16#4",
+   "baseScene": "Dock_16",
+   "oneOff": null,
    "sceneMapZoneName": "DOCKS",
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": true,
@@ -16284,6 +18177,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 15,
+   "sceneName": "Dock_16",
+   "index": 5,
+   "key": "Dock_16#5",
+   "baseScene": "Dock_16",
+   "oneOff": null,
    "sceneMapZoneName": "DOCKS",
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": true,
@@ -16312,6 +18210,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 15,
+   "sceneName": "Dock_16",
+   "index": 6,
+   "key": "Dock_16#6",
+   "baseScene": "Dock_16",
+   "oneOff": null,
    "sceneMapZoneName": "DOCKS",
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": true,
@@ -16340,6 +18243,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 15,
+   "sceneName": "Dock_16",
+   "index": 7,
+   "key": "Dock_16#7",
+   "baseScene": "Dock_16",
+   "oneOff": null,
    "sceneMapZoneName": "DOCKS",
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": true,
@@ -16368,6 +18276,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 15,
+   "sceneName": "Dock_16",
+   "index": 8,
+   "key": "Dock_16#8",
+   "baseScene": "Dock_16",
+   "oneOff": null,
    "sceneMapZoneName": "DOCKS",
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": true,
@@ -16396,6 +18309,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 15,
+   "sceneName": "Dock_16",
+   "index": 9,
+   "key": "Dock_16#9",
+   "baseScene": "Dock_16",
+   "oneOff": null,
    "sceneMapZoneName": "DOCKS",
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": true,
@@ -16424,6 +18342,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 15,
+   "sceneName": "Dock_16",
+   "index": 10,
+   "key": "Dock_16#10",
+   "baseScene": "Dock_16",
+   "oneOff": null,
    "sceneMapZoneName": "DOCKS",
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": true,
@@ -16452,6 +18375,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 15,
+   "sceneName": "Dock_16",
+   "index": 11,
+   "key": "Dock_16#11",
+   "baseScene": "Dock_16",
+   "oneOff": null,
    "sceneMapZoneName": "DOCKS",
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": true,
@@ -16480,6 +18408,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 15,
+   "sceneName": "Dock_16",
+   "index": 12,
+   "key": "Dock_16#12",
+   "baseScene": "Dock_16",
+   "oneOff": null,
    "sceneMapZoneName": "DOCKS",
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": true,
@@ -16508,6 +18441,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 15,
+   "sceneName": "Dock_16",
+   "index": 13,
+   "key": "Dock_16#13",
+   "baseScene": "Dock_16",
+   "oneOff": null,
    "sceneMapZoneName": "DOCKS",
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": true,
@@ -16536,6 +18474,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 15,
+   "sceneName": "Dock_16",
+   "index": 14,
+   "key": "Dock_16#14",
+   "baseScene": "Dock_16",
+   "oneOff": null,
    "sceneMapZoneName": "DOCKS",
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": true,
@@ -16564,6 +18507,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 15,
+   "sceneName": "Dock_16",
+   "index": 15,
+   "key": "Dock_16#15",
+   "baseScene": "Dock_16",
+   "oneOff": null,
    "sceneMapZoneName": "DOCKS",
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": true,
@@ -16592,6 +18540,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 15,
+   "sceneName": "Dock_16",
+   "index": 16,
+   "key": "Dock_16#16",
+   "baseScene": "Dock_16",
+   "oneOff": null,
    "sceneMapZoneName": "DOCKS",
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": true,
@@ -16657,6 +18610,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -16664,6 +18618,11 @@
     }
    ],
    "sceneMapZone": 9,
+   "sceneName": "Dust_02",
+   "index": 0,
+   "key": "Dust_02#0",
+   "baseScene": "Dust_02",
+   "oneOff": null,
    "sceneMapZoneName": "DUSTPENS",
    "effectiveGroup": "Swamp Sinners Low",
    "groupIsZoneFallback": false,
@@ -16729,6 +18688,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -16736,6 +18696,11 @@
     }
    ],
    "sceneMapZone": 9,
+   "sceneName": "Dust_04",
+   "index": 0,
+   "key": "Dust_04#0",
+   "baseScene": "Dust_04",
+   "oneOff": null,
    "sceneMapZoneName": "DUSTPENS",
    "effectiveGroup": "Swamp Sinners Mid",
    "groupIsZoneFallback": false,
@@ -16801,6 +18766,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -16808,6 +18774,11 @@
     }
    ],
    "sceneMapZone": 9,
+   "sceneName": "Dust_04",
+   "index": 1,
+   "key": "Dust_04#1",
+   "baseScene": "Dust_04",
+   "oneOff": null,
    "sceneMapZoneName": "DUSTPENS",
    "effectiveGroup": "Swamp Sinners Mid",
    "groupIsZoneFallback": false,
@@ -16873,6 +18844,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -16880,6 +18852,11 @@
     }
    ],
    "sceneMapZone": 9,
+   "sceneName": "Dust_05",
+   "index": 0,
+   "key": "Dust_05#0",
+   "baseScene": "Dust_05",
+   "oneOff": null,
    "sceneMapZoneName": "DUSTPENS",
    "effectiveGroup": "Swamp Sinners High",
    "groupIsZoneFallback": false,
@@ -16945,6 +18922,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -16952,6 +18930,11 @@
     }
    ],
    "sceneMapZone": 9,
+   "sceneName": "Dust_05",
+   "index": 1,
+   "key": "Dust_05#1",
+   "baseScene": "Dust_05",
+   "oneOff": null,
    "sceneMapZoneName": "DUSTPENS",
    "effectiveGroup": "Swamp Sinners High",
    "groupIsZoneFallback": false,
@@ -17017,6 +19000,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -17024,6 +19008,11 @@
     }
    ],
    "sceneMapZone": 9,
+   "sceneName": "Dust_06",
+   "index": 0,
+   "key": "Dust_06#0",
+   "baseScene": "Dust_06",
+   "oneOff": null,
    "sceneMapZoneName": "DUSTPENS",
    "effectiveGroup": "Swamp Sinners High",
    "groupIsZoneFallback": false,
@@ -17089,6 +19078,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -17096,6 +19086,11 @@
     }
    ],
    "sceneMapZone": 9,
+   "sceneName": "Dust_09",
+   "index": 0,
+   "key": "Dust_09#0",
+   "baseScene": "Dust_09",
+   "oneOff": null,
    "sceneMapZoneName": "DUSTPENS",
    "effectiveGroup": "Swamp Bilewater Low",
    "groupIsZoneFallback": false,
@@ -17161,6 +19156,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -17168,6 +19164,11 @@
     }
    ],
    "sceneMapZone": 9,
+   "sceneName": "Dust_09",
+   "index": 1,
+   "key": "Dust_09#1",
+   "baseScene": "Dust_09",
+   "oneOff": null,
    "sceneMapZoneName": "DUSTPENS",
    "effectiveGroup": "Swamp Bilewater Low",
    "groupIsZoneFallback": false,
@@ -17233,6 +19234,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -17240,6 +19242,11 @@
     }
    ],
    "sceneMapZone": 9,
+   "sceneName": "Dust_10",
+   "index": 0,
+   "key": "Dust_10#0",
+   "baseScene": "Dust_10",
+   "oneOff": null,
    "sceneMapZoneName": "DUSTPENS",
    "effectiveGroup": "Swamp Sinners Mid",
    "groupIsZoneFallback": false,
@@ -17305,6 +19312,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -17312,6 +19320,11 @@
     }
    ],
    "sceneMapZone": 9,
+   "sceneName": "Dust_10",
+   "index": 1,
+   "key": "Dust_10#1",
+   "baseScene": "Dust_10",
+   "oneOff": null,
    "sceneMapZoneName": "DUSTPENS",
    "effectiveGroup": "Swamp Sinners Mid",
    "groupIsZoneFallback": false,
@@ -17377,6 +19390,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -17384,6 +19398,11 @@
     }
    ],
    "sceneMapZone": 9,
+   "sceneName": "Dust_10",
+   "index": 2,
+   "key": "Dust_10#2",
+   "baseScene": "Dust_10",
+   "oneOff": null,
    "sceneMapZoneName": "DUSTPENS",
    "effectiveGroup": "Swamp Sinners Mid",
    "groupIsZoneFallback": false,
@@ -17449,6 +19468,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -17456,6 +19476,11 @@
     }
    ],
    "sceneMapZone": 9,
+   "sceneName": "Dust_11",
+   "index": 0,
+   "key": "Dust_11#0",
+   "baseScene": "Dust_11",
+   "oneOff": null,
    "sceneMapZoneName": "DUSTPENS",
    "effectiveGroup": "Swamp Sinners Low",
    "groupIsZoneFallback": false,
@@ -17521,6 +19546,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -17528,6 +19554,11 @@
     }
    ],
    "sceneMapZone": 9,
+   "sceneName": "Dust_Barb",
+   "index": 0,
+   "key": "Dust_Barb#0",
+   "baseScene": "Dust_Barb",
+   "oneOff": null,
    "sceneMapZoneName": "DUSTPENS",
    "effectiveGroup": "Swamp Sinners Low",
    "groupIsZoneFallback": false,
@@ -17593,6 +19624,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -17600,6 +19632,11 @@
     }
    ],
    "sceneMapZone": 3,
+   "sceneName": "Greymoor_03",
+   "index": 0,
+   "key": "Greymoor_03#0",
+   "baseScene": "Greymoor_03",
+   "oneOff": null,
    "sceneMapZoneName": "GREYMOOR",
    "effectiveGroup": "Greymoor High",
    "groupIsZoneFallback": false,
@@ -17665,6 +19702,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -17672,6 +19710,11 @@
     }
    ],
    "sceneMapZone": 3,
+   "sceneName": "Greymoor_08",
+   "index": 0,
+   "key": "Greymoor_08#0",
+   "baseScene": "Greymoor_08",
+   "oneOff": null,
    "sceneMapZoneName": "GREYMOOR",
    "effectiveGroup": "Greymoor Low",
    "groupIsZoneFallback": false,
@@ -17737,6 +19780,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -17744,6 +19788,11 @@
     }
    ],
    "sceneMapZone": 3,
+   "sceneName": "Greymoor_12",
+   "index": 0,
+   "key": "Greymoor_12#0",
+   "baseScene": "Greymoor_12",
+   "oneOff": null,
    "sceneMapZoneName": "GREYMOOR",
    "effectiveGroup": "Greymoor High",
    "groupIsZoneFallback": false,
@@ -17809,6 +19858,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -17816,6 +19866,11 @@
     }
    ],
    "sceneMapZone": 3,
+   "sceneName": "Greymoor_13",
+   "index": 0,
+   "key": "Greymoor_13#0",
+   "baseScene": "Greymoor_13",
+   "oneOff": null,
    "sceneMapZoneName": "GREYMOOR",
    "effectiveGroup": "Greymoor High",
    "groupIsZoneFallback": false,
@@ -17881,6 +19936,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -17888,6 +19944,11 @@
     }
    ],
    "sceneMapZone": 3,
+   "sceneName": "Greymoor_13",
+   "index": 1,
+   "key": "Greymoor_13#1",
+   "baseScene": "Greymoor_13",
+   "oneOff": null,
    "sceneMapZoneName": "GREYMOOR",
    "effectiveGroup": "Greymoor High",
    "groupIsZoneFallback": false,
@@ -17940,6 +20001,7 @@
    "persistentItems": [
     {
      "go": "Surface Water Region",
+     "kind": "bool",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 0,
@@ -17947,6 +20009,7 @@
     },
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -17967,6 +20030,16 @@
     "poolWidth": 85.50755331377695
    },
    "sceneMapZone": 3,
+   "sceneName": "Greymoor_15",
+   "index": 0,
+   "key": "Greymoor_15#0",
+   "baseScene": "Greymoor_15",
+   "oneOff": {
+    "group": "Item Rosary String Frayed",
+    "chance": 10.0,
+    "boolId": "Surface Water Region",
+    "boolScene": "Greymoor_15"
+   },
    "sceneMapZoneName": "GREYMOOR",
    "effectiveGroup": "Greymoor Craw",
    "groupIsZoneFallback": false,
@@ -18032,6 +20105,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -18039,6 +20113,11 @@
     }
    ],
    "sceneMapZone": 3,
+   "sceneName": "Greymoor_15b",
+   "index": 0,
+   "key": "Greymoor_15b#0",
+   "baseScene": "Greymoor_15b",
+   "oneOff": null,
    "sceneMapZoneName": "GREYMOOR",
    "effectiveGroup": "Greymoor Craw",
    "groupIsZoneFallback": false,
@@ -18091,6 +20170,7 @@
    "persistentItems": [
     {
      "go": "Surface Water Region",
+     "kind": "bool",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 0,
@@ -18098,6 +20178,7 @@
     },
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -18118,6 +20199,16 @@
     "poolWidth": 58.223876602472956
    },
    "sceneMapZone": 3,
+   "sceneName": "Greymoor_16",
+   "index": 0,
+   "key": "Greymoor_16#0",
+   "baseScene": "Greymoor_16",
+   "oneOff": {
+    "group": "Item Shard Pouch",
+    "chance": 15.0,
+    "boolId": "Surface Water Region",
+    "boolScene": "Greymoor_16"
+   },
    "sceneMapZoneName": "GREYMOOR",
    "effectiveGroup": "Greymoor Low",
    "groupIsZoneFallback": false,
@@ -18183,6 +20274,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -18190,6 +20282,11 @@
     }
    ],
    "sceneMapZone": 3,
+   "sceneName": "Greymoor_21",
+   "index": 0,
+   "key": "Greymoor_21#0",
+   "baseScene": "Greymoor_21",
+   "oneOff": null,
    "sceneMapZoneName": "GREYMOOR",
    "effectiveGroup": "Greymoor Low",
    "groupIsZoneFallback": false,
@@ -18255,6 +20352,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -18262,6 +20360,11 @@
     }
    ],
    "sceneMapZone": 3,
+   "sceneName": "Greymoor_24",
+   "index": 0,
+   "key": "Greymoor_24#0",
+   "baseScene": "Greymoor_24",
+   "oneOff": null,
    "sceneMapZoneName": "GREYMOOR",
    "effectiveGroup": "Greymoor High",
    "groupIsZoneFallback": false,
@@ -18314,6 +20417,7 @@
    "persistentItems": [
     {
      "go": "Surface Water Region",
+     "kind": "bool",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 0,
@@ -18321,6 +20425,7 @@
     },
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -18341,6 +20446,16 @@
     "poolWidth": 5.029859176846344
    },
    "sceneMapZone": 27,
+   "sceneName": "Hang_01",
+   "index": 0,
+   "key": "Hang_01#0",
+   "baseScene": "Hang_01",
+   "oneOff": {
+    "group": "Item Rosary String Large",
+    "chance": 20.0,
+    "boolId": "Surface Water Region",
+    "boolScene": "Hang_01"
+   },
    "sceneMapZoneName": "HANG",
    "effectiveGroup": "Citadel Junk Only",
    "groupIsZoneFallback": false,
@@ -18406,6 +20521,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -18413,6 +20529,11 @@
     }
    ],
    "sceneMapZone": 27,
+   "sceneName": "Hang_01",
+   "index": 1,
+   "key": "Hang_01#1",
+   "baseScene": "Hang_01",
+   "oneOff": null,
    "sceneMapZoneName": "HANG",
    "effectiveGroup": "Citadel Junk Only",
    "groupIsZoneFallback": false,
@@ -18478,6 +20599,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -18485,6 +20607,11 @@
     }
    ],
    "sceneMapZone": 27,
+   "sceneName": "Hang_02",
+   "index": 0,
+   "key": "Hang_02#0",
+   "baseScene": "Hang_02",
+   "oneOff": null,
    "sceneMapZoneName": "HANG",
    "effectiveGroup": "Citadel Towers Low",
    "groupIsZoneFallback": false,
@@ -18550,6 +20677,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -18557,6 +20685,11 @@
     }
    ],
    "sceneMapZone": 27,
+   "sceneName": "Hang_02",
+   "index": 1,
+   "key": "Hang_02#1",
+   "baseScene": "Hang_02",
+   "oneOff": null,
    "sceneMapZoneName": "HANG",
    "effectiveGroup": "Citadel Towers Low",
    "groupIsZoneFallback": false,
@@ -18622,6 +20755,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -18629,6 +20763,11 @@
     }
    ],
    "sceneMapZone": 27,
+   "sceneName": "Hang_03",
+   "index": 0,
+   "key": "Hang_03#0",
+   "baseScene": "Hang_03",
+   "oneOff": null,
    "sceneMapZoneName": "HANG",
    "effectiveGroup": "Citadel Towers Low",
    "groupIsZoneFallback": false,
@@ -18681,6 +20820,7 @@
    "persistentItems": [
     {
      "go": "Surface Water Region",
+     "kind": "bool",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 0,
@@ -18688,6 +20828,7 @@
     },
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -18708,6 +20849,16 @@
     "poolWidth": 67.06474703203912
    },
    "sceneMapZone": 27,
+   "sceneName": "Hang_09",
+   "index": 0,
+   "key": "Hang_09#0",
+   "baseScene": "Hang_09",
+   "oneOff": {
+    "group": "Item Shard Pouch",
+    "chance": 25.0,
+    "boolId": "Surface Water Region",
+    "boolScene": "Hang_09"
+   },
    "sceneMapZoneName": "HANG",
    "effectiveGroup": "Citadel Towers High",
    "groupIsZoneFallback": false,
@@ -18773,6 +20924,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -18780,6 +20932,11 @@
     }
    ],
    "sceneMapZone": 27,
+   "sceneName": "Hang_09",
+   "index": 1,
+   "key": "Hang_09#1",
+   "baseScene": "Hang_09",
+   "oneOff": null,
    "sceneMapZoneName": "HANG",
    "effectiveGroup": "Citadel Towers High",
    "groupIsZoneFallback": false,
@@ -18845,6 +21002,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -18852,6 +21010,11 @@
     }
    ],
    "sceneMapZone": 27,
+   "sceneName": "Hang_10",
+   "index": 0,
+   "key": "Hang_10#0",
+   "baseScene": "Hang_10",
+   "oneOff": null,
    "sceneMapZoneName": "HANG",
    "effectiveGroup": "Citadel Towers Low",
    "groupIsZoneFallback": false,
@@ -18917,6 +21080,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -18924,6 +21088,11 @@
     }
    ],
    "sceneMapZone": 27,
+   "sceneName": "Hang_13",
+   "index": 0,
+   "key": "Hang_13#0",
+   "baseScene": "Hang_13",
+   "oneOff": null,
    "sceneMapZoneName": "HANG",
    "effectiveGroup": "Citadel Towers High",
    "groupIsZoneFallback": false,
@@ -18989,6 +21158,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -18996,6 +21166,11 @@
     }
    ],
    "sceneMapZone": 27,
+   "sceneName": "Hang_13",
+   "index": 1,
+   "key": "Hang_13#1",
+   "baseScene": "Hang_13",
+   "oneOff": null,
    "sceneMapZoneName": "HANG",
    "effectiveGroup": "Citadel Towers High",
    "groupIsZoneFallback": false,
@@ -19061,6 +21236,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -19068,6 +21244,11 @@
     }
    ],
    "sceneMapZone": 27,
+   "sceneName": "Hang_13",
+   "index": 2,
+   "key": "Hang_13#2",
+   "baseScene": "Hang_13",
+   "oneOff": null,
    "sceneMapZoneName": "HANG",
    "effectiveGroup": "Citadel Towers High",
    "groupIsZoneFallback": false,
@@ -19129,6 +21310,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -19136,6 +21318,11 @@
     }
    ],
    "sceneMapZone": 19,
+   "sceneName": "Mosstown_02c",
+   "index": 0,
+   "key": "Mosstown_02c#0",
+   "baseScene": "Mosstown_02c",
+   "oneOff": null,
    "sceneMapZoneName": "MOSSTOWN",
    "effectiveGroup": "No Reelbugs",
    "groupIsZoneFallback": false,
@@ -19201,6 +21388,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -19208,6 +21396,11 @@
     }
    ],
    "sceneMapZone": 24,
+   "sceneName": "Peak_02",
+   "index": 0,
+   "key": "Peak_02#0",
+   "baseScene": "Peak_02",
+   "oneOff": null,
    "sceneMapZoneName": "PEAK",
    "effectiveGroup": "Peak Low",
    "groupIsZoneFallback": false,
@@ -19273,6 +21466,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -19280,6 +21474,11 @@
     }
    ],
    "sceneMapZone": 24,
+   "sceneName": "Peak_04",
+   "index": 0,
+   "key": "Peak_04#0",
+   "baseScene": "Peak_04",
+   "oneOff": null,
    "sceneMapZoneName": "PEAK",
    "effectiveGroup": "Peak Mid",
    "groupIsZoneFallback": false,
@@ -19345,6 +21544,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -19352,6 +21552,11 @@
     }
    ],
    "sceneMapZone": 24,
+   "sceneName": "Peak_05c",
+   "index": 0,
+   "key": "Peak_05c#0",
+   "baseScene": "Peak_05c",
+   "oneOff": null,
    "sceneMapZoneName": "PEAK",
    "effectiveGroup": "Peak Mid",
    "groupIsZoneFallback": false,
@@ -19417,6 +21622,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -19424,6 +21630,11 @@
     }
    ],
    "sceneMapZone": 24,
+   "sceneName": "Peak_05e",
+   "index": 0,
+   "key": "Peak_05e#0",
+   "baseScene": "Peak_05e",
+   "oneOff": null,
    "sceneMapZoneName": "PEAK",
    "effectiveGroup": "Peak Mid",
    "groupIsZoneFallback": false,
@@ -19489,6 +21700,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -19496,6 +21708,11 @@
     }
    ],
    "sceneMapZone": 24,
+   "sceneName": "Peak_05e",
+   "index": 1,
+   "key": "Peak_05e#1",
+   "baseScene": "Peak_05e",
+   "oneOff": null,
    "sceneMapZoneName": "PEAK",
    "effectiveGroup": "Peak High",
    "groupIsZoneFallback": false,
@@ -19561,6 +21778,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -19568,6 +21786,11 @@
     }
    ],
    "sceneMapZone": 24,
+   "sceneName": "Peak_06",
+   "index": 0,
+   "key": "Peak_06#0",
+   "baseScene": "Peak_06",
+   "oneOff": null,
    "sceneMapZoneName": "PEAK",
    "effectiveGroup": "Peak Core",
    "groupIsZoneFallback": false,
@@ -19633,6 +21856,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -19640,6 +21864,11 @@
     }
    ],
    "sceneMapZone": 0,
+   "sceneName": "Room_Caravan_Spa",
+   "index": 0,
+   "key": "Room_Caravan_Spa#0",
+   "baseScene": "Room_Caravan_Spa",
+   "oneOff": null,
    "sceneMapZoneName": "NONE",
    "effectiveGroup": "Flea Spa",
    "groupIsZoneFallback": false,
@@ -19705,6 +21934,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -19712,6 +21942,11 @@
     }
    ],
    "sceneMapZone": 3,
+   "sceneName": "Room_CrowCourt_02",
+   "index": 0,
+   "key": "Room_CrowCourt_02#0",
+   "baseScene": "Room_CrowCourt_02",
+   "oneOff": null,
    "sceneMapZoneName": "GREYMOOR",
    "effectiveGroup": "Greymoor Craw Room",
    "groupIsZoneFallback": false,
@@ -19777,6 +22012,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -19784,6 +22020,11 @@
     }
    ],
    "sceneMapZone": 3,
+   "sceneName": "Room_CrowCourt_02",
+   "index": 1,
+   "key": "Room_CrowCourt_02#1",
+   "baseScene": "Room_CrowCourt_02",
+   "oneOff": null,
    "sceneMapZoneName": "GREYMOOR",
    "effectiveGroup": "Greymoor Craw Room",
    "groupIsZoneFallback": false,
@@ -19828,6 +22069,7 @@
    "persistentItems": [
     {
      "go": "Lava Box",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -19835,6 +22077,7 @@
     },
     {
      "go": "Lava Box",
+     "kind": "bool",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 0,
@@ -19851,6 +22094,16 @@
     "poolWidth": 67.37113189697266
    },
    "sceneMapZone": 15,
+   "sceneName": "Room_Forge",
+   "index": 0,
+   "key": "Room_Forge#0",
+   "baseScene": "Room_Forge",
+   "oneOff": {
+    "group": "Item Beast Shard",
+    "chance": 10.0,
+    "boolId": "Lava Box",
+    "boolScene": "Room_Forge"
+   },
    "sceneMapZoneName": "DOCKS",
    "effectiveGroup": "Lava Dock Mid",
    "groupIsZoneFallback": false,
@@ -19916,6 +22169,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -19923,6 +22177,11 @@
     }
    ],
    "sceneMapZone": 9,
+   "sceneName": "Shadow_01",
+   "index": 0,
+   "key": "Shadow_01#0",
+   "baseScene": "Shadow_01",
+   "oneOff": null,
    "sceneMapZoneName": "DUSTPENS",
    "effectiveGroup": "Swamp Bilewater High",
    "groupIsZoneFallback": false,
@@ -19988,6 +22247,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -19995,6 +22255,11 @@
     }
    ],
    "sceneMapZone": 36,
+   "sceneName": "Shadow_02",
+   "index": 0,
+   "key": "Shadow_02#0",
+   "baseScene": "Shadow_02",
+   "oneOff": null,
    "sceneMapZoneName": "SWAMP",
    "effectiveGroup": "Swamp Bilewater Low",
    "groupIsZoneFallback": false,
@@ -20060,6 +22325,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -20067,6 +22333,11 @@
     }
    ],
    "sceneMapZone": 9,
+   "sceneName": "Shadow_03",
+   "index": 0,
+   "key": "Shadow_03#0",
+   "baseScene": "Shadow_03",
+   "oneOff": null,
    "sceneMapZoneName": "DUSTPENS",
    "effectiveGroup": "Swamp Bilewater Low",
    "groupIsZoneFallback": false,
@@ -20132,6 +22403,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -20139,6 +22411,11 @@
     }
    ],
    "sceneMapZone": 9,
+   "sceneName": "Shadow_03",
+   "index": 1,
+   "key": "Shadow_03#1",
+   "baseScene": "Shadow_03",
+   "oneOff": null,
    "sceneMapZoneName": "DUSTPENS",
    "effectiveGroup": "Swamp Bilewater Low",
    "groupIsZoneFallback": false,
@@ -20204,6 +22481,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -20211,6 +22489,11 @@
     }
    ],
    "sceneMapZone": 9,
+   "sceneName": "Shadow_03",
+   "index": 2,
+   "key": "Shadow_03#2",
+   "baseScene": "Shadow_03",
+   "oneOff": null,
    "sceneMapZoneName": "DUSTPENS",
    "effectiveGroup": "Swamp Bilewater Low",
    "groupIsZoneFallback": false,
@@ -20276,6 +22559,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -20283,6 +22567,11 @@
     }
    ],
    "sceneMapZone": 9,
+   "sceneName": "Shadow_03",
+   "index": 3,
+   "key": "Shadow_03#3",
+   "baseScene": "Shadow_03",
+   "oneOff": null,
    "sceneMapZoneName": "DUSTPENS",
    "effectiveGroup": "Swamp Bilewater Low",
    "groupIsZoneFallback": false,
@@ -20348,6 +22637,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -20355,6 +22645,11 @@
     }
    ],
    "sceneMapZone": 36,
+   "sceneName": "Shadow_04",
+   "index": 0,
+   "key": "Shadow_04#0",
+   "baseScene": "Shadow_04",
+   "oneOff": null,
    "sceneMapZoneName": "SWAMP",
    "effectiveGroup": "Swamp Bilewater Low",
    "groupIsZoneFallback": false,
@@ -20420,6 +22715,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -20427,6 +22723,11 @@
     }
    ],
    "sceneMapZone": 36,
+   "sceneName": "Shadow_04b",
+   "index": 0,
+   "key": "Shadow_04b#0",
+   "baseScene": "Shadow_04b",
+   "oneOff": null,
    "sceneMapZoneName": "SWAMP",
    "effectiveGroup": "Swamp Bilewater Low",
    "groupIsZoneFallback": false,
@@ -20492,6 +22793,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -20499,6 +22801,11 @@
     }
    ],
    "sceneMapZone": 36,
+   "sceneName": "Shadow_04b",
+   "index": 1,
+   "key": "Shadow_04b#1",
+   "baseScene": "Shadow_04b",
+   "oneOff": null,
    "sceneMapZoneName": "SWAMP",
    "effectiveGroup": "Swamp Bilewater Low",
    "groupIsZoneFallback": false,
@@ -20564,6 +22871,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -20571,6 +22879,11 @@
     }
    ],
    "sceneMapZone": 36,
+   "sceneName": "Shadow_04b",
+   "index": 2,
+   "key": "Shadow_04b#2",
+   "baseScene": "Shadow_04b",
+   "oneOff": null,
    "sceneMapZoneName": "SWAMP",
    "effectiveGroup": "Swamp Bilewater Low",
    "groupIsZoneFallback": false,
@@ -20636,6 +22949,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -20643,6 +22957,11 @@
     }
    ],
    "sceneMapZone": 9,
+   "sceneName": "Shadow_05",
+   "index": 0,
+   "key": "Shadow_05#0",
+   "baseScene": "Shadow_05",
+   "oneOff": null,
    "sceneMapZoneName": "DUSTPENS",
    "effectiveGroup": "Swamp Bilewater Low",
    "groupIsZoneFallback": false,
@@ -20708,6 +23027,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -20715,6 +23035,11 @@
     }
    ],
    "sceneMapZone": 9,
+   "sceneName": "Shadow_05",
+   "index": 1,
+   "key": "Shadow_05#1",
+   "baseScene": "Shadow_05",
+   "oneOff": null,
    "sceneMapZoneName": "DUSTPENS",
    "effectiveGroup": "Swamp Bilewater Low",
    "groupIsZoneFallback": false,
@@ -20780,6 +23105,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -20787,6 +23113,11 @@
     }
    ],
    "sceneMapZone": 9,
+   "sceneName": "Shadow_05",
+   "index": 2,
+   "key": "Shadow_05#2",
+   "baseScene": "Shadow_05",
+   "oneOff": null,
    "sceneMapZoneName": "DUSTPENS",
    "effectiveGroup": "Swamp Bilewater Low",
    "groupIsZoneFallback": false,
@@ -20852,6 +23183,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -20859,6 +23191,11 @@
     }
    ],
    "sceneMapZone": 9,
+   "sceneName": "Shadow_05",
+   "index": 3,
+   "key": "Shadow_05#3",
+   "baseScene": "Shadow_05",
+   "oneOff": null,
    "sceneMapZoneName": "DUSTPENS",
    "effectiveGroup": "Swamp Bilewater Low",
    "groupIsZoneFallback": false,
@@ -20924,6 +23261,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -20931,6 +23269,11 @@
     }
    ],
    "sceneMapZone": 36,
+   "sceneName": "Shadow_08",
+   "index": 0,
+   "key": "Shadow_08#0",
+   "baseScene": "Shadow_08",
+   "oneOff": null,
    "sceneMapZoneName": "SWAMP",
    "effectiveGroup": "Swamp Bilewater Pens Outer",
    "groupIsZoneFallback": false,
@@ -20996,6 +23339,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -21003,6 +23347,11 @@
     }
    ],
    "sceneMapZone": 9,
+   "sceneName": "Shadow_09",
+   "index": 0,
+   "key": "Shadow_09#0",
+   "baseScene": "Shadow_09",
+   "oneOff": null,
    "sceneMapZoneName": "DUSTPENS",
    "effectiveGroup": "Swamp Bilewater Low",
    "groupIsZoneFallback": false,
@@ -21068,6 +23417,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -21075,6 +23425,11 @@
     }
    ],
    "sceneMapZone": 9,
+   "sceneName": "Shadow_10",
+   "index": 0,
+   "key": "Shadow_10#0",
+   "baseScene": "Shadow_10",
+   "oneOff": null,
    "sceneMapZoneName": "DUSTPENS",
    "effectiveGroup": "Swamp Bilewater High",
    "groupIsZoneFallback": false,
@@ -21140,6 +23495,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -21147,6 +23503,11 @@
     }
    ],
    "sceneMapZone": 9,
+   "sceneName": "Shadow_10",
+   "index": 1,
+   "key": "Shadow_10#1",
+   "baseScene": "Shadow_10",
+   "oneOff": null,
    "sceneMapZoneName": "DUSTPENS",
    "effectiveGroup": "Swamp Bilewater High",
    "groupIsZoneFallback": false,
@@ -21212,6 +23573,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -21219,6 +23581,11 @@
     }
    ],
    "sceneMapZone": 9,
+   "sceneName": "Shadow_10",
+   "index": 2,
+   "key": "Shadow_10#2",
+   "baseScene": "Shadow_10",
+   "oneOff": null,
    "sceneMapZoneName": "DUSTPENS",
    "effectiveGroup": "Swamp Bilewater High",
    "groupIsZoneFallback": false,
@@ -21284,6 +23651,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -21291,6 +23659,11 @@
     }
    ],
    "sceneMapZone": 9,
+   "sceneName": "Shadow_10",
+   "index": 3,
+   "key": "Shadow_10#3",
+   "baseScene": "Shadow_10",
+   "oneOff": null,
    "sceneMapZoneName": "DUSTPENS",
    "effectiveGroup": "Swamp Bilewater High",
    "groupIsZoneFallback": false,
@@ -21356,6 +23729,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -21363,6 +23737,11 @@
     }
    ],
    "sceneMapZone": 9,
+   "sceneName": "Shadow_10",
+   "index": 4,
+   "key": "Shadow_10#4",
+   "baseScene": "Shadow_10",
+   "oneOff": null,
    "sceneMapZoneName": "DUSTPENS",
    "effectiveGroup": "Swamp Bilewater High",
    "groupIsZoneFallback": false,
@@ -21428,6 +23807,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -21435,6 +23815,11 @@
     }
    ],
    "sceneMapZone": 9,
+   "sceneName": "Shadow_10",
+   "index": 5,
+   "key": "Shadow_10#5",
+   "baseScene": "Shadow_10",
+   "oneOff": null,
    "sceneMapZoneName": "DUSTPENS",
    "effectiveGroup": "Swamp Bilewater High",
    "groupIsZoneFallback": false,
@@ -21500,6 +23885,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -21507,6 +23893,11 @@
     }
    ],
    "sceneMapZone": 9,
+   "sceneName": "Shadow_10",
+   "index": 6,
+   "key": "Shadow_10#6",
+   "baseScene": "Shadow_10",
+   "oneOff": null,
    "sceneMapZoneName": "DUSTPENS",
    "effectiveGroup": "Swamp Bilewater High",
    "groupIsZoneFallback": false,
@@ -21572,6 +23963,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -21579,6 +23971,11 @@
     }
    ],
    "sceneMapZone": 9,
+   "sceneName": "Shadow_10",
+   "index": 7,
+   "key": "Shadow_10#7",
+   "baseScene": "Shadow_10",
+   "oneOff": null,
    "sceneMapZoneName": "DUSTPENS",
    "effectiveGroup": "Swamp Bilewater High",
    "groupIsZoneFallback": false,
@@ -21644,6 +24041,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -21651,6 +24049,11 @@
     }
    ],
    "sceneMapZone": 9,
+   "sceneName": "Shadow_11",
+   "index": 0,
+   "key": "Shadow_11#0",
+   "baseScene": "Shadow_11",
+   "oneOff": null,
    "sceneMapZoneName": "DUSTPENS",
    "effectiveGroup": "Swamp Bilewater Pens Outer",
    "groupIsZoneFallback": false,
@@ -21716,6 +24119,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -21723,6 +24127,11 @@
     }
    ],
    "sceneMapZone": 9,
+   "sceneName": "Shadow_12",
+   "index": 0,
+   "key": "Shadow_12#0",
+   "baseScene": "Shadow_12",
+   "oneOff": null,
    "sceneMapZoneName": "DUSTPENS",
    "effectiveGroup": "Swamp Bilewater High",
    "groupIsZoneFallback": false,
@@ -21788,6 +24197,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -21795,6 +24205,11 @@
     }
    ],
    "sceneMapZone": 9,
+   "sceneName": "Shadow_12",
+   "index": 1,
+   "key": "Shadow_12#1",
+   "baseScene": "Shadow_12",
+   "oneOff": null,
    "sceneMapZoneName": "DUSTPENS",
    "effectiveGroup": "Swamp Bilewater High",
    "groupIsZoneFallback": false,
@@ -21860,6 +24275,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -21867,6 +24283,11 @@
     }
    ],
    "sceneMapZone": 9,
+   "sceneName": "Shadow_13",
+   "index": 0,
+   "key": "Shadow_13#0",
+   "baseScene": "Shadow_13",
+   "oneOff": null,
    "sceneMapZoneName": "DUSTPENS",
    "effectiveGroup": "Swamp Bilewater Pens",
    "groupIsZoneFallback": false,
@@ -21932,6 +24353,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -21939,6 +24361,11 @@
     }
    ],
    "sceneMapZone": 9,
+   "sceneName": "Shadow_13",
+   "index": 1,
+   "key": "Shadow_13#1",
+   "baseScene": "Shadow_13",
+   "oneOff": null,
    "sceneMapZoneName": "DUSTPENS",
    "effectiveGroup": "Swamp Bilewater Pens",
    "groupIsZoneFallback": false,
@@ -22004,6 +24431,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -22011,6 +24439,11 @@
     }
    ],
    "sceneMapZone": 36,
+   "sceneName": "Shadow_15",
+   "index": 0,
+   "key": "Shadow_15#0",
+   "baseScene": "Shadow_15",
+   "oneOff": null,
    "sceneMapZoneName": "SWAMP",
    "effectiveGroup": "Swamp Bilewater High",
    "groupIsZoneFallback": false,
@@ -22076,6 +24509,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -22083,6 +24517,11 @@
     }
    ],
    "sceneMapZone": 9,
+   "sceneName": "Shadow_16",
+   "index": 0,
+   "key": "Shadow_16#0",
+   "baseScene": "Shadow_16",
+   "oneOff": null,
    "sceneMapZoneName": "DUSTPENS",
    "effectiveGroup": "Swamp Bilewater High",
    "groupIsZoneFallback": false,
@@ -22148,6 +24587,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -22155,6 +24595,11 @@
     }
    ],
    "sceneMapZone": 9,
+   "sceneName": "Shadow_16",
+   "index": 1,
+   "key": "Shadow_16#1",
+   "baseScene": "Shadow_16",
+   "oneOff": null,
    "sceneMapZoneName": "DUSTPENS",
    "effectiveGroup": "Swamp Bilewater High",
    "groupIsZoneFallback": false,
@@ -22220,6 +24665,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -22227,6 +24673,11 @@
     }
    ],
    "sceneMapZone": 36,
+   "sceneName": "Shadow_18",
+   "index": 0,
+   "key": "Shadow_18#0",
+   "baseScene": "Shadow_18",
+   "oneOff": null,
    "sceneMapZoneName": "SWAMP",
    "effectiveGroup": "Swamp Bilewater High",
    "groupIsZoneFallback": false,
@@ -22292,6 +24743,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -22299,6 +24751,11 @@
     }
    ],
    "sceneMapZone": 9,
+   "sceneName": "Shadow_19",
+   "index": 0,
+   "key": "Shadow_19#0",
+   "baseScene": "Shadow_19",
+   "oneOff": null,
    "sceneMapZoneName": "DUSTPENS",
    "effectiveGroup": "Swamp Bilewater High",
    "groupIsZoneFallback": false,
@@ -22364,6 +24821,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -22371,6 +24829,11 @@
     }
    ],
    "sceneMapZone": 9,
+   "sceneName": "Shadow_20",
+   "index": 0,
+   "key": "Shadow_20#0",
+   "baseScene": "Shadow_20",
+   "oneOff": null,
    "sceneMapZoneName": "DUSTPENS",
    "effectiveGroup": "Swamp Bilewater Low",
    "groupIsZoneFallback": false,
@@ -22436,6 +24899,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -22443,6 +24907,11 @@
     }
    ],
    "sceneMapZone": 9,
+   "sceneName": "Shadow_20",
+   "index": 1,
+   "key": "Shadow_20#1",
+   "baseScene": "Shadow_20",
+   "oneOff": null,
    "sceneMapZoneName": "DUSTPENS",
    "effectiveGroup": "Swamp Bilewater Low",
    "groupIsZoneFallback": false,
@@ -22508,6 +24977,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -22515,6 +24985,11 @@
     }
    ],
    "sceneMapZone": 9,
+   "sceneName": "Shadow_20",
+   "index": 2,
+   "key": "Shadow_20#2",
+   "baseScene": "Shadow_20",
+   "oneOff": null,
    "sceneMapZoneName": "DUSTPENS",
    "effectiveGroup": "Swamp Bilewater Low",
    "groupIsZoneFallback": false,
@@ -22580,6 +25055,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -22587,6 +25063,11 @@
     }
    ],
    "sceneMapZone": 9,
+   "sceneName": "Shadow_20",
+   "index": 3,
+   "key": "Shadow_20#3",
+   "baseScene": "Shadow_20",
+   "oneOff": null,
    "sceneMapZoneName": "DUSTPENS",
    "effectiveGroup": "Swamp Bilewater Low",
    "groupIsZoneFallback": false,
@@ -22652,6 +25133,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -22659,6 +25141,11 @@
     }
    ],
    "sceneMapZone": 9,
+   "sceneName": "Shadow_20",
+   "index": 4,
+   "key": "Shadow_20#4",
+   "baseScene": "Shadow_20",
+   "oneOff": null,
    "sceneMapZoneName": "DUSTPENS",
    "effectiveGroup": "Swamp Bilewater Low",
    "groupIsZoneFallback": false,
@@ -22724,6 +25211,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -22731,6 +25219,11 @@
     }
    ],
    "sceneMapZone": 9,
+   "sceneName": "Shadow_20",
+   "index": 5,
+   "key": "Shadow_20#5",
+   "baseScene": "Shadow_20",
+   "oneOff": null,
    "sceneMapZoneName": "DUSTPENS",
    "effectiveGroup": "Swamp Bilewater Low",
    "groupIsZoneFallback": false,
@@ -22796,6 +25289,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -22803,6 +25297,11 @@
     }
    ],
    "sceneMapZone": 9,
+   "sceneName": "Shadow_20",
+   "index": 6,
+   "key": "Shadow_20#6",
+   "baseScene": "Shadow_20",
+   "oneOff": null,
    "sceneMapZoneName": "DUSTPENS",
    "effectiveGroup": "Swamp Bilewater Junk Only",
    "groupIsZoneFallback": false,
@@ -22868,6 +25367,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -22875,6 +25375,11 @@
     }
    ],
    "sceneMapZone": 36,
+   "sceneName": "Shadow_21",
+   "index": 0,
+   "key": "Shadow_21#0",
+   "baseScene": "Shadow_21",
+   "oneOff": null,
    "sceneMapZoneName": "SWAMP",
    "effectiveGroup": "Swamp Bilewater Low",
    "groupIsZoneFallback": false,
@@ -22940,6 +25445,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -22947,6 +25453,11 @@
     }
    ],
    "sceneMapZone": 36,
+   "sceneName": "Shadow_21",
+   "index": 1,
+   "key": "Shadow_21#1",
+   "baseScene": "Shadow_21",
+   "oneOff": null,
    "sceneMapZoneName": "SWAMP",
    "effectiveGroup": "Swamp Bilewater Low",
    "groupIsZoneFallback": false,
@@ -22999,6 +25510,7 @@
    "persistentItems": [
     {
      "go": "Surface Water Region",
+     "kind": "bool",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 0,
@@ -23006,6 +25518,7 @@
     },
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -23026,6 +25539,16 @@
     "poolWidth": 67.06474703203912
    },
    "sceneMapZone": 9,
+   "sceneName": "Shadow_22",
+   "index": 0,
+   "key": "Shadow_22#0",
+   "baseScene": "Shadow_22",
+   "oneOff": {
+    "group": "Item Shard Pouch",
+    "chance": 10.0,
+    "boolId": "Surface Water Region",
+    "boolScene": "Shadow_22"
+   },
    "sceneMapZoneName": "DUSTPENS",
    "effectiveGroup": "Swamp Bilewater High",
    "groupIsZoneFallback": false,
@@ -23091,6 +25614,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -23098,6 +25622,11 @@
     }
    ],
    "sceneMapZone": 36,
+   "sceneName": "Shadow_24",
+   "index": 0,
+   "key": "Shadow_24#0",
+   "baseScene": "Shadow_24",
+   "oneOff": null,
    "sceneMapZoneName": "SWAMP",
    "effectiveGroup": "Shakra Master Cave",
    "groupIsZoneFallback": false,
@@ -23163,6 +25692,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -23170,6 +25700,11 @@
     }
    ],
    "sceneMapZone": 36,
+   "sceneName": "Shadow_24",
+   "index": 1,
+   "key": "Shadow_24#1",
+   "baseScene": "Shadow_24",
+   "oneOff": null,
    "sceneMapZoneName": "SWAMP",
    "effectiveGroup": "Shakra Master Cave Outer",
    "groupIsZoneFallback": false,
@@ -23235,6 +25770,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -23242,6 +25778,11 @@
     }
    ],
    "sceneMapZone": 36,
+   "sceneName": "Shadow_24",
+   "index": 2,
+   "key": "Shadow_24#2",
+   "baseScene": "Shadow_24",
+   "oneOff": null,
    "sceneMapZoneName": "SWAMP",
    "effectiveGroup": "Shakra Master Cave Outer",
    "groupIsZoneFallback": false,
@@ -23307,6 +25848,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -23314,6 +25856,11 @@
     }
    ],
    "sceneMapZone": 36,
+   "sceneName": "Shadow_27",
+   "index": 0,
+   "key": "Shadow_27#0",
+   "baseScene": "Shadow_27",
+   "oneOff": null,
    "sceneMapZoneName": "SWAMP",
    "effectiveGroup": "Swamp Bilewater Pens Outer",
    "groupIsZoneFallback": false,
@@ -23366,6 +25913,7 @@
    "persistentItems": [
     {
      "go": "Surface Water Region (2)",
+     "kind": "bool",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 0,
@@ -23373,6 +25921,7 @@
     },
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -23393,6 +25942,16 @@
     "poolWidth": 37.4560252179499
    },
    "sceneMapZone": 36,
+   "sceneName": "Shadow_27",
+   "index": 1,
+   "key": "Shadow_27#1",
+   "baseScene": "Shadow_27",
+   "oneOff": {
+    "group": "Item Rosary String Frayed",
+    "chance": 15.0,
+    "boolId": "Surface Water Region (2)",
+    "boolScene": "Shadow_27"
+   },
    "sceneMapZoneName": "SWAMP",
    "effectiveGroup": "Swamp Bilewater Pens Outer",
    "groupIsZoneFallback": false,
@@ -23458,6 +26017,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -23465,6 +26025,11 @@
     }
    ],
    "sceneMapZone": 9,
+   "sceneName": "Shadow_28",
+   "index": 0,
+   "key": "Shadow_28#0",
+   "baseScene": "Shadow_28",
+   "oneOff": null,
    "sceneMapZoneName": "DUSTPENS",
    "effectiveGroup": "Swamp Bilewater Low",
    "groupIsZoneFallback": false,
@@ -23530,6 +26095,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -23537,6 +26103,11 @@
     }
    ],
    "sceneMapZone": 9,
+   "sceneName": "Shadow_Weavehome",
+   "index": 0,
+   "key": "Shadow_Weavehome#0",
+   "baseScene": "Shadow_Weavehome",
+   "oneOff": null,
    "sceneMapZoneName": "DUSTPENS",
    "effectiveGroup": "Swamp Bilewater Weavehome",
    "groupIsZoneFallback": false,
@@ -23602,6 +26173,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -23609,6 +26181,11 @@
     }
    ],
    "sceneMapZone": 9,
+   "sceneName": "Shadow_Weavehome",
+   "index": 1,
+   "key": "Shadow_Weavehome#1",
+   "baseScene": "Shadow_Weavehome",
+   "oneOff": null,
    "sceneMapZoneName": "DUSTPENS",
    "effectiveGroup": "Swamp Bilewater Weavehome Salt",
    "groupIsZoneFallback": false,
@@ -23674,6 +26251,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -23681,6 +26259,11 @@
     }
    ],
    "sceneMapZone": 4,
+   "sceneName": "Shellwood_01",
+   "index": 0,
+   "key": "Shellwood_01#0",
+   "baseScene": "Shellwood_01",
+   "oneOff": null,
    "sceneMapZoneName": "SHELLWOOD_THICKET",
    "effectiveGroup": "Shellwood Low",
    "groupIsZoneFallback": false,
@@ -23746,6 +26329,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -23753,6 +26337,11 @@
     }
    ],
    "sceneMapZone": 4,
+   "sceneName": "Shellwood_02",
+   "index": 0,
+   "key": "Shellwood_02#0",
+   "baseScene": "Shellwood_02",
+   "oneOff": null,
    "sceneMapZoneName": "SHELLWOOD_THICKET",
    "effectiveGroup": "Shellwood Low",
    "groupIsZoneFallback": false,
@@ -23818,6 +26407,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -23825,6 +26415,11 @@
     }
    ],
    "sceneMapZone": 4,
+   "sceneName": "Shellwood_04b",
+   "index": 0,
+   "key": "Shellwood_04b#0",
+   "baseScene": "Shellwood_04b",
+   "oneOff": null,
    "sceneMapZoneName": "SHELLWOOD_THICKET",
    "effectiveGroup": "Shellwood Low",
    "groupIsZoneFallback": false,
@@ -23890,6 +26485,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -23897,6 +26493,11 @@
     }
    ],
    "sceneMapZone": 4,
+   "sceneName": "Shellwood_11",
+   "index": 0,
+   "key": "Shellwood_11#0",
+   "baseScene": "Shellwood_11",
+   "oneOff": null,
    "sceneMapZoneName": "SHELLWOOD_THICKET",
    "effectiveGroup": "Shellwood High",
    "groupIsZoneFallback": false,
@@ -23962,6 +26563,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -23969,6 +26571,11 @@
     }
    ],
    "sceneMapZone": 4,
+   "sceneName": "Shellwood_13",
+   "index": 0,
+   "key": "Shellwood_13#0",
+   "baseScene": "Shellwood_13",
+   "oneOff": null,
    "sceneMapZoneName": "SHELLWOOD_THICKET",
    "effectiveGroup": "Shellwood High",
    "groupIsZoneFallback": false,
@@ -24034,6 +26641,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -24041,6 +26649,11 @@
     }
    ],
    "sceneMapZone": 4,
+   "sceneName": "Shellwood_14",
+   "index": 0,
+   "key": "Shellwood_14#0",
+   "baseScene": "Shellwood_14",
+   "oneOff": null,
    "sceneMapZoneName": "SHELLWOOD_THICKET",
    "effectiveGroup": "Shellwood High",
    "groupIsZoneFallback": false,
@@ -24106,6 +26719,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -24113,6 +26727,11 @@
     }
    ],
    "sceneMapZone": 4,
+   "sceneName": "Shellwood_16",
+   "index": 0,
+   "key": "Shellwood_16#0",
+   "baseScene": "Shellwood_16",
+   "oneOff": null,
    "sceneMapZoneName": "SHELLWOOD_THICKET",
    "effectiveGroup": "Shellwood Low",
    "groupIsZoneFallback": false,
@@ -24178,6 +26797,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -24185,6 +26805,11 @@
     }
    ],
    "sceneMapZone": 4,
+   "sceneName": "Shellwood_18",
+   "index": 0,
+   "key": "Shellwood_18#0",
+   "baseScene": "Shellwood_18",
+   "oneOff": null,
    "sceneMapZoneName": "SHELLWOOD_THICKET",
    "effectiveGroup": "Shellwood High",
    "groupIsZoneFallback": false,
@@ -24250,6 +26875,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -24257,6 +26883,11 @@
     }
    ],
    "sceneMapZone": 4,
+   "sceneName": "Shellwood_19",
+   "index": 0,
+   "key": "Shellwood_19#0",
+   "baseScene": "Shellwood_19",
+   "oneOff": null,
    "sceneMapZoneName": "SHELLWOOD_THICKET",
    "effectiveGroup": "Shellwood High",
    "groupIsZoneFallback": false,
@@ -24322,6 +26953,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -24329,6 +26961,11 @@
     }
    ],
    "sceneMapZone": 4,
+   "sceneName": "Shellwood_20",
+   "index": 0,
+   "key": "Shellwood_20#0",
+   "baseScene": "Shellwood_20",
+   "oneOff": null,
    "sceneMapZoneName": "SHELLWOOD_THICKET",
    "effectiveGroup": "Shellwood High",
    "groupIsZoneFallback": false,
@@ -24394,6 +27031,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -24401,6 +27039,11 @@
     }
    ],
    "sceneMapZone": 4,
+   "sceneName": "Shellwood_25",
+   "index": 0,
+   "key": "Shellwood_25#0",
+   "baseScene": "Shellwood_25",
+   "oneOff": null,
    "sceneMapZoneName": "SHELLWOOD_THICKET",
    "effectiveGroup": "Shellwood Under",
    "groupIsZoneFallback": false,
@@ -24466,6 +27109,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -24473,6 +27117,11 @@
     }
    ],
    "sceneMapZone": 4,
+   "sceneName": "Shellwood_25",
+   "index": 1,
+   "key": "Shellwood_25#1",
+   "baseScene": "Shellwood_25",
+   "oneOff": null,
    "sceneMapZoneName": "SHELLWOOD_THICKET",
    "effectiveGroup": "Shellwood Under",
    "groupIsZoneFallback": false,
@@ -24538,6 +27187,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -24545,6 +27195,11 @@
     }
    ],
    "sceneMapZone": 4,
+   "sceneName": "Shellwood_25",
+   "index": 2,
+   "key": "Shellwood_25#2",
+   "baseScene": "Shellwood_25",
+   "oneOff": null,
    "sceneMapZoneName": "SHELLWOOD_THICKET",
    "effectiveGroup": "Shellwood Under",
    "groupIsZoneFallback": false,
@@ -24610,6 +27265,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -24617,6 +27273,11 @@
     }
    ],
    "sceneMapZone": 4,
+   "sceneName": "Shellwood_26",
+   "index": 0,
+   "key": "Shellwood_26#0",
+   "baseScene": "Shellwood_26",
+   "oneOff": null,
    "sceneMapZoneName": "SHELLWOOD_THICKET",
    "effectiveGroup": "Shellwood High",
    "groupIsZoneFallback": false,
@@ -24682,6 +27343,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -24689,6 +27351,11 @@
     }
    ],
    "sceneMapZone": 4,
+   "sceneName": "Shellwood_26",
+   "index": 1,
+   "key": "Shellwood_26#1",
+   "baseScene": "Shellwood_26",
+   "oneOff": null,
    "sceneMapZoneName": "SHELLWOOD_THICKET",
    "effectiveGroup": "Shellwood High",
    "groupIsZoneFallback": false,
@@ -24754,6 +27421,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -24761,6 +27429,11 @@
     }
    ],
    "sceneMapZone": 7,
+   "sceneName": "Slab_03",
+   "index": 0,
+   "key": "Slab_03#0",
+   "baseScene": "Slab_03",
+   "oneOff": null,
    "sceneMapZoneName": "THE_SLAB",
    "effectiveGroup": "Slab",
    "groupIsZoneFallback": false,
@@ -24826,6 +27499,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -24833,6 +27507,11 @@
     }
    ],
    "sceneMapZone": 7,
+   "sceneName": "Slab_07",
+   "index": 0,
+   "key": "Slab_07#0",
+   "baseScene": "Slab_07",
+   "oneOff": null,
    "sceneMapZoneName": "THE_SLAB",
    "effectiveGroup": "Slab",
    "groupIsZoneFallback": false,
@@ -24898,6 +27577,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -24905,6 +27585,11 @@
     }
    ],
    "sceneMapZone": 7,
+   "sceneName": "Slab_12",
+   "index": 0,
+   "key": "Slab_12#0",
+   "baseScene": "Slab_12",
+   "oneOff": null,
    "sceneMapZoneName": "THE_SLAB",
    "effectiveGroup": "Slab",
    "groupIsZoneFallback": false,
@@ -24970,6 +27655,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -24977,6 +27663,11 @@
     }
    ],
    "sceneMapZone": 6,
+   "sceneName": "Song_07",
+   "index": 0,
+   "key": "Song_07#0",
+   "baseScene": "Song_07",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel Junk Only",
    "groupIsZoneFallback": false,
@@ -25042,6 +27733,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -25049,6 +27741,11 @@
     }
    ],
    "sceneMapZone": 6,
+   "sceneName": "Song_10",
+   "index": 0,
+   "key": "Song_10#0",
+   "baseScene": "Song_10",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel Spa",
    "groupIsZoneFallback": false,
@@ -25114,6 +27811,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -25121,6 +27819,11 @@
     }
    ],
    "sceneMapZone": 6,
+   "sceneName": "Song_10",
+   "index": 1,
+   "key": "Song_10#1",
+   "baseScene": "Song_10",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel Spa",
    "groupIsZoneFallback": false,
@@ -25182,6 +27885,7 @@
    "persistentItems": [
     {
      "go": "Ankle Drip Region",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -25189,6 +27893,11 @@
     }
    ],
    "sceneMapZone": 16,
+   "sceneName": "Sprintmaster_Cave",
+   "index": 0,
+   "key": "Sprintmaster_Cave#0",
+   "baseScene": "Sprintmaster_Cave",
+   "oneOff": null,
    "sceneMapZoneName": "WILDS",
    "effectiveGroup": "Sprintmaster Cave",
    "groupIsZoneFallback": false,
@@ -25254,6 +27963,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -25261,6 +27971,11 @@
     }
    ],
    "sceneMapZone": 13,
+   "sceneName": "Tut_02",
+   "index": 0,
+   "key": "Tut_02#0",
+   "baseScene": "Tut_02",
+   "oneOff": null,
    "sceneMapZoneName": "MOSS_CAVE",
    "effectiveGroup": "Moss",
    "groupIsZoneFallback": false,
@@ -25313,6 +28028,7 @@
    "persistentItems": [
     {
      "go": "Surface Water Region",
+     "kind": "bool",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 0,
@@ -25320,6 +28036,7 @@
     },
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -25340,6 +28057,16 @@
     "poolWidth": 9.71539503326369
    },
    "sceneMapZone": 6,
+   "sceneName": "Under_07b",
+   "index": 0,
+   "key": "Under_07b#0",
+   "baseScene": "Under_07b",
+   "oneOff": {
+    "group": "Item Rosary String Medium",
+    "chance": 35.0,
+    "boolId": "Surface Water Region",
+    "boolScene": "Under_07b"
+   },
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel Fountain",
    "groupIsZoneFallback": false,
@@ -25405,6 +28132,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -25412,6 +28140,11 @@
     }
    ],
    "sceneMapZone": 6,
+   "sceneName": "Under_07b",
+   "index": 1,
+   "key": "Under_07b#1",
+   "baseScene": "Under_07b",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel Fountain",
    "groupIsZoneFallback": false,
@@ -25477,6 +28210,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -25484,6 +28218,11 @@
     }
    ],
    "sceneMapZone": 6,
+   "sceneName": "Under_07b",
+   "index": 2,
+   "key": "Under_07b#2",
+   "baseScene": "Under_07b",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel Fountain",
    "groupIsZoneFallback": false,
@@ -25528,6 +28267,7 @@
    "persistentItems": [
     {
      "go": "Lava Box",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -25544,6 +28284,11 @@
     "poolWidth": 134.7422637939453
    },
    "sceneMapZone": 22,
+   "sceneName": "Under_13",
+   "index": 0,
+   "key": "Under_13#0",
+   "baseScene": "Under_13",
+   "oneOff": null,
    "sceneMapZoneName": "UNDERSTORE",
    "effectiveGroup": "Lava Cauldron",
    "groupIsZoneFallback": false,
@@ -25588,6 +28333,7 @@
    "persistentItems": [
     {
      "go": "Lava Box",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -25595,6 +28341,7 @@
     },
     {
      "go": "Lava Box",
+     "kind": "bool",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 0,
@@ -25611,6 +28358,16 @@
     "poolWidth": 134.7422637939453
    },
    "sceneMapZone": 22,
+   "sceneName": "Under_18",
+   "index": 0,
+   "key": "Under_18#0",
+   "baseScene": "Under_18",
+   "oneOff": {
+    "group": "Item Pristine Core",
+    "chance": 10.0,
+    "boolId": "Lava Box",
+    "boolScene": "Under_18"
+   },
    "sceneMapZoneName": "UNDERSTORE",
    "effectiveGroup": "Lava Cauldron Core",
    "groupIsZoneFallback": false,
@@ -25655,6 +28412,7 @@
    "persistentItems": [
     {
      "go": "Lava Box (1)",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -25671,6 +28429,11 @@
     "poolWidth": 170.3439931412977
    },
    "sceneMapZone": 6,
+   "sceneName": "Under_19",
+   "index": 0,
+   "key": "Under_19#0",
+   "baseScene": "Under_19",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Lava Cauldron",
    "groupIsZoneFallback": false,
@@ -25699,6 +28462,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 6,
+   "sceneName": "Under_19",
+   "index": 1,
+   "key": "Under_19#1",
+   "baseScene": "Under_19",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
@@ -25727,6 +28495,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 6,
+   "sceneName": "Under_19",
+   "index": 2,
+   "key": "Under_19#2",
+   "baseScene": "Under_19",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
@@ -25755,6 +28528,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 6,
+   "sceneName": "Under_19",
+   "index": 3,
+   "key": "Under_19#3",
+   "baseScene": "Under_19",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
@@ -25783,6 +28561,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 6,
+   "sceneName": "Under_19",
+   "index": 4,
+   "key": "Under_19#4",
+   "baseScene": "Under_19",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
@@ -25811,6 +28594,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 6,
+   "sceneName": "Under_19",
+   "index": 5,
+   "key": "Under_19#5",
+   "baseScene": "Under_19",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
@@ -25839,6 +28627,11 @@
     0.9746294143497544
    ],
    "sceneMapZone": 6,
+   "sceneName": "Under_19",
+   "index": 6,
+   "key": "Under_19#6",
+   "baseScene": "Under_19",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
@@ -25867,6 +28660,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 6,
+   "sceneName": "Under_19",
+   "index": 7,
+   "key": "Under_19#7",
+   "baseScene": "Under_19",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
@@ -25895,6 +28693,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 6,
+   "sceneName": "Under_19",
+   "index": 8,
+   "key": "Under_19#8",
+   "baseScene": "Under_19",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
@@ -25923,6 +28726,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 6,
+   "sceneName": "Under_19",
+   "index": 9,
+   "key": "Under_19#9",
+   "baseScene": "Under_19",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
@@ -25951,6 +28759,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 6,
+   "sceneName": "Under_19",
+   "index": 10,
+   "key": "Under_19#10",
+   "baseScene": "Under_19",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
@@ -25979,6 +28792,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 6,
+   "sceneName": "Under_19",
+   "index": 11,
+   "key": "Under_19#11",
+   "baseScene": "Under_19",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
@@ -26007,6 +28825,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 6,
+   "sceneName": "Under_19",
+   "index": 12,
+   "key": "Under_19#12",
+   "baseScene": "Under_19",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
@@ -26035,6 +28858,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 6,
+   "sceneName": "Under_19",
+   "index": 13,
+   "key": "Under_19#13",
+   "baseScene": "Under_19",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
@@ -26063,6 +28891,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 6,
+   "sceneName": "Under_19",
+   "index": 14,
+   "key": "Under_19#14",
+   "baseScene": "Under_19",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
@@ -26091,6 +28924,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 6,
+   "sceneName": "Under_19",
+   "index": 15,
+   "key": "Under_19#15",
+   "baseScene": "Under_19",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
@@ -26119,6 +28957,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 6,
+   "sceneName": "Under_19",
+   "index": 16,
+   "key": "Under_19#16",
+   "baseScene": "Under_19",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
@@ -26147,6 +28990,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 6,
+   "sceneName": "Under_19",
+   "index": 17,
+   "key": "Under_19#17",
+   "baseScene": "Under_19",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
@@ -26175,6 +29023,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 6,
+   "sceneName": "Under_19",
+   "index": 18,
+   "key": "Under_19#18",
+   "baseScene": "Under_19",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
@@ -26203,6 +29056,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 6,
+   "sceneName": "Under_19",
+   "index": 19,
+   "key": "Under_19#19",
+   "baseScene": "Under_19",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
@@ -26231,6 +29089,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 6,
+   "sceneName": "Under_19",
+   "index": 20,
+   "key": "Under_19#20",
+   "baseScene": "Under_19",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
@@ -26259,6 +29122,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 6,
+   "sceneName": "Under_19",
+   "index": 21,
+   "key": "Under_19#21",
+   "baseScene": "Under_19",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
@@ -26287,6 +29155,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 6,
+   "sceneName": "Under_19",
+   "index": 22,
+   "key": "Under_19#22",
+   "baseScene": "Under_19",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
@@ -26315,6 +29188,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 6,
+   "sceneName": "Under_19",
+   "index": 23,
+   "key": "Under_19#23",
+   "baseScene": "Under_19",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
@@ -26343,6 +29221,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 6,
+   "sceneName": "Under_19",
+   "index": 24,
+   "key": "Under_19#24",
+   "baseScene": "Under_19",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
@@ -26371,6 +29254,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 6,
+   "sceneName": "Under_19",
+   "index": 25,
+   "key": "Under_19#25",
+   "baseScene": "Under_19",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
@@ -26399,6 +29287,11 @@
     0.9746294143497544
    ],
    "sceneMapZone": 6,
+   "sceneName": "Under_19",
+   "index": 26,
+   "key": "Under_19#26",
+   "baseScene": "Under_19",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
@@ -26427,6 +29320,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 6,
+   "sceneName": "Under_19",
+   "index": 27,
+   "key": "Under_19#27",
+   "baseScene": "Under_19",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
@@ -26455,6 +29353,11 @@
     0.9746294143497544
    ],
    "sceneMapZone": 6,
+   "sceneName": "Under_19",
+   "index": 28,
+   "key": "Under_19#28",
+   "baseScene": "Under_19",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
@@ -26483,6 +29386,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 6,
+   "sceneName": "Under_19",
+   "index": 29,
+   "key": "Under_19#29",
+   "baseScene": "Under_19",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
@@ -26511,6 +29419,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 6,
+   "sceneName": "Under_19",
+   "index": 30,
+   "key": "Under_19#30",
+   "baseScene": "Under_19",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
@@ -26539,6 +29452,11 @@
     0.9746294143497544
    ],
    "sceneMapZone": 6,
+   "sceneName": "Under_19",
+   "index": 31,
+   "key": "Under_19#31",
+   "baseScene": "Under_19",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
@@ -26567,6 +29485,11 @@
     0.9746294143497544
    ],
    "sceneMapZone": 6,
+   "sceneName": "Under_19",
+   "index": 32,
+   "key": "Under_19#32",
+   "baseScene": "Under_19",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
@@ -26595,6 +29518,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 6,
+   "sceneName": "Under_19",
+   "index": 33,
+   "key": "Under_19#33",
+   "baseScene": "Under_19",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
@@ -26623,6 +29551,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 6,
+   "sceneName": "Under_19",
+   "index": 34,
+   "key": "Under_19#34",
+   "baseScene": "Under_19",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
@@ -26651,6 +29584,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 6,
+   "sceneName": "Under_19",
+   "index": 35,
+   "key": "Under_19#35",
+   "baseScene": "Under_19",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
@@ -26679,6 +29617,11 @@
     0.9746294143497544
    ],
    "sceneMapZone": 6,
+   "sceneName": "Under_19",
+   "index": 36,
+   "key": "Under_19#36",
+   "baseScene": "Under_19",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
@@ -26723,6 +29666,7 @@
    "persistentItems": [
     {
      "go": "Lava Box (1)",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -26739,6 +29683,11 @@
     "poolWidth": 35.24358312621371
    },
    "sceneMapZone": 6,
+   "sceneName": "Under_19b",
+   "index": 0,
+   "key": "Under_19b#0",
+   "baseScene": "Under_19b",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Lava Cauldron",
    "groupIsZoneFallback": false,
@@ -26767,6 +29716,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 6,
+   "sceneName": "Under_19b",
+   "index": 1,
+   "key": "Under_19b#1",
+   "baseScene": "Under_19b",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
@@ -26795,6 +29749,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 6,
+   "sceneName": "Under_19b",
+   "index": 2,
+   "key": "Under_19b#2",
+   "baseScene": "Under_19b",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
@@ -26823,6 +29782,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 6,
+   "sceneName": "Under_19b",
+   "index": 3,
+   "key": "Under_19b#3",
+   "baseScene": "Under_19b",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
@@ -26851,6 +29815,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 6,
+   "sceneName": "Under_19b",
+   "index": 4,
+   "key": "Under_19b#4",
+   "baseScene": "Under_19b",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
@@ -26879,6 +29848,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 6,
+   "sceneName": "Under_19b",
+   "index": 5,
+   "key": "Under_19b#5",
+   "baseScene": "Under_19b",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
@@ -26907,6 +29881,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 6,
+   "sceneName": "Under_19b",
+   "index": 6,
+   "key": "Under_19b#6",
+   "baseScene": "Under_19b",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
@@ -26935,6 +29914,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 6,
+   "sceneName": "Under_19b",
+   "index": 7,
+   "key": "Under_19b#7",
+   "baseScene": "Under_19b",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
@@ -26963,6 +29947,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 6,
+   "sceneName": "Under_19b",
+   "index": 8,
+   "key": "Under_19b#8",
+   "baseScene": "Under_19b",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
@@ -26991,6 +29980,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 6,
+   "sceneName": "Under_19b",
+   "index": 9,
+   "key": "Under_19b#9",
+   "baseScene": "Under_19b",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
@@ -27019,6 +30013,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 6,
+   "sceneName": "Under_19b",
+   "index": 10,
+   "key": "Under_19b#10",
+   "baseScene": "Under_19b",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
@@ -27047,6 +30046,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 6,
+   "sceneName": "Under_19b",
+   "index": 11,
+   "key": "Under_19b#11",
+   "baseScene": "Under_19b",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
@@ -27075,6 +30079,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 6,
+   "sceneName": "Under_19b",
+   "index": 12,
+   "key": "Under_19b#12",
+   "baseScene": "Under_19b",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
@@ -27103,6 +30112,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 6,
+   "sceneName": "Under_19b",
+   "index": 13,
+   "key": "Under_19b#13",
+   "baseScene": "Under_19b",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
@@ -27131,6 +30145,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 6,
+   "sceneName": "Under_19b",
+   "index": 14,
+   "key": "Under_19b#14",
+   "baseScene": "Under_19b",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
@@ -27159,6 +30178,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 6,
+   "sceneName": "Under_19b",
+   "index": 15,
+   "key": "Under_19b#15",
+   "baseScene": "Under_19b",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
@@ -27187,6 +30211,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 6,
+   "sceneName": "Under_19b",
+   "index": 16,
+   "key": "Under_19b#16",
+   "baseScene": "Under_19b",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
@@ -27215,6 +30244,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 6,
+   "sceneName": "Under_19b",
+   "index": 17,
+   "key": "Under_19b#17",
+   "baseScene": "Under_19b",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
@@ -27243,6 +30277,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 6,
+   "sceneName": "Under_19b",
+   "index": 18,
+   "key": "Under_19b#18",
+   "baseScene": "Under_19b",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
@@ -27271,6 +30310,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 6,
+   "sceneName": "Under_19b",
+   "index": 19,
+   "key": "Under_19b#19",
+   "baseScene": "Under_19b",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
@@ -27299,6 +30343,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 6,
+   "sceneName": "Under_19b",
+   "index": 20,
+   "key": "Under_19b#20",
+   "baseScene": "Under_19b",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
@@ -27327,6 +30376,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 6,
+   "sceneName": "Under_19b",
+   "index": 21,
+   "key": "Under_19b#21",
+   "baseScene": "Under_19b",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
@@ -27355,6 +30409,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 6,
+   "sceneName": "Under_19b",
+   "index": 22,
+   "key": "Under_19b#22",
+   "baseScene": "Under_19b",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
@@ -27383,6 +30442,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 6,
+   "sceneName": "Under_19b",
+   "index": 23,
+   "key": "Under_19b#23",
+   "baseScene": "Under_19b",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
@@ -27411,6 +30475,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 6,
+   "sceneName": "Under_19b",
+   "index": 24,
+   "key": "Under_19b#24",
+   "baseScene": "Under_19b",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
@@ -27439,6 +30508,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 6,
+   "sceneName": "Under_19b",
+   "index": 25,
+   "key": "Under_19b#25",
+   "baseScene": "Under_19b",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
@@ -27467,6 +30541,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 6,
+   "sceneName": "Under_19b",
+   "index": 26,
+   "key": "Under_19b#26",
+   "baseScene": "Under_19b",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
@@ -27495,6 +30574,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 6,
+   "sceneName": "Under_19b",
+   "index": 27,
+   "key": "Under_19b#27",
+   "baseScene": "Under_19b",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
@@ -27523,6 +30607,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 6,
+   "sceneName": "Under_19b",
+   "index": 28,
+   "key": "Under_19b#28",
+   "baseScene": "Under_19b",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
@@ -27551,6 +30640,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 6,
+   "sceneName": "Under_19b",
+   "index": 29,
+   "key": "Under_19b#29",
+   "baseScene": "Under_19b",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
@@ -27579,6 +30673,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 6,
+   "sceneName": "Under_19b",
+   "index": 30,
+   "key": "Under_19b#30",
+   "baseScene": "Under_19b",
+   "oneOff": null,
    "sceneMapZoneName": "CITY_OF_SONG",
    "effectiveGroup": "Citadel",
    "groupIsZoneFallback": true,
@@ -27644,6 +30743,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -27651,6 +30751,11 @@
     }
    ],
    "sceneMapZone": 17,
+   "sceneName": "Weave_03",
+   "index": 0,
+   "key": "Weave_03#0",
+   "baseScene": "Weave_03",
+   "oneOff": null,
    "sceneMapZoneName": "WEAVER_SHRINE",
    "effectiveGroup": "Moss Weave Low",
    "groupIsZoneFallback": false,
@@ -27716,6 +30821,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -27723,6 +30829,11 @@
     }
    ],
    "sceneMapZone": 17,
+   "sceneName": "Weave_03",
+   "index": 1,
+   "key": "Weave_03#1",
+   "baseScene": "Weave_03",
+   "oneOff": null,
    "sceneMapZoneName": "WEAVER_SHRINE",
    "effectiveGroup": "Moss Weave Low",
    "groupIsZoneFallback": false,
@@ -27788,6 +30899,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -27795,6 +30907,11 @@
     }
    ],
    "sceneMapZone": 17,
+   "sceneName": "Weave_03",
+   "index": 2,
+   "key": "Weave_03#2",
+   "baseScene": "Weave_03",
+   "oneOff": null,
    "sceneMapZoneName": "WEAVER_SHRINE",
    "effectiveGroup": "Moss Weave Low",
    "groupIsZoneFallback": false,
@@ -27839,6 +30956,7 @@
    "persistentItems": [
     {
      "go": "Lava Box",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -27855,6 +30973,11 @@
     "poolWidth": 134.7422637939453
    },
    "sceneMapZone": 17,
+   "sceneName": "Weave_05b",
+   "index": 0,
+   "key": "Weave_05b#0",
+   "baseScene": "Weave_05b",
+   "oneOff": null,
    "sceneMapZoneName": "WEAVER_SHRINE",
    "effectiveGroup": "Lava Marrow Weave",
    "groupIsZoneFallback": false,
@@ -27883,6 +31006,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 17,
+   "sceneName": "Weave_05b",
+   "index": 1,
+   "key": "Weave_05b#1",
+   "baseScene": "Weave_05b",
+   "oneOff": null,
    "sceneMapZoneName": "WEAVER_SHRINE",
    "effectiveGroup": "Pharloom Generic",
    "groupIsZoneFallback": true,
@@ -27911,6 +31039,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 17,
+   "sceneName": "Weave_05b",
+   "index": 2,
+   "key": "Weave_05b#2",
+   "baseScene": "Weave_05b",
+   "oneOff": null,
    "sceneMapZoneName": "WEAVER_SHRINE",
    "effectiveGroup": "Pharloom Generic",
    "groupIsZoneFallback": true,
@@ -27939,6 +31072,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 17,
+   "sceneName": "Weave_05b",
+   "index": 3,
+   "key": "Weave_05b#3",
+   "baseScene": "Weave_05b",
+   "oneOff": null,
    "sceneMapZoneName": "WEAVER_SHRINE",
    "effectiveGroup": "Pharloom Generic",
    "groupIsZoneFallback": true,
@@ -27967,6 +31105,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 17,
+   "sceneName": "Weave_05b",
+   "index": 4,
+   "key": "Weave_05b#4",
+   "baseScene": "Weave_05b",
+   "oneOff": null,
    "sceneMapZoneName": "WEAVER_SHRINE",
    "effectiveGroup": "Pharloom Generic",
    "groupIsZoneFallback": true,
@@ -27995,6 +31138,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 17,
+   "sceneName": "Weave_05b",
+   "index": 5,
+   "key": "Weave_05b#5",
+   "baseScene": "Weave_05b",
+   "oneOff": null,
    "sceneMapZoneName": "WEAVER_SHRINE",
    "effectiveGroup": "Pharloom Generic",
    "groupIsZoneFallback": true,
@@ -28023,6 +31171,11 @@
     0.6091433748916528
    ],
    "sceneMapZone": 17,
+   "sceneName": "Weave_05b",
+   "index": 6,
+   "key": "Weave_05b#6",
+   "baseScene": "Weave_05b",
+   "oneOff": null,
    "sceneMapZoneName": "WEAVER_SHRINE",
    "effectiveGroup": "Pharloom Generic",
    "groupIsZoneFallback": true,
@@ -28088,6 +31241,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -28095,6 +31249,11 @@
     }
    ],
    "sceneMapZone": 17,
+   "sceneName": "Weave_07",
+   "index": 0,
+   "key": "Weave_07#0",
+   "baseScene": "Weave_07",
+   "oneOff": null,
    "sceneMapZoneName": "WEAVER_SHRINE",
    "effectiveGroup": "Moss Weave Low",
    "groupIsZoneFallback": false,
@@ -28139,6 +31298,7 @@
    "persistentItems": [
     {
      "go": "Lava Box",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -28155,6 +31315,11 @@
     "poolWidth": 134.7422637939453
    },
    "sceneMapZone": 17,
+   "sceneName": "Weave_08",
+   "index": 0,
+   "key": "Weave_08#0",
+   "baseScene": "Weave_08",
+   "oneOff": null,
    "sceneMapZoneName": "WEAVER_SHRINE",
    "effectiveGroup": "Lava",
    "groupIsZoneFallback": false,
@@ -28220,6 +31385,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -28227,6 +31393,11 @@
     }
    ],
    "sceneMapZone": 17,
+   "sceneName": "Weave_11",
+   "index": 0,
+   "key": "Weave_11#0",
+   "baseScene": "Weave_11",
+   "oneOff": null,
    "sceneMapZoneName": "WEAVER_SHRINE",
    "effectiveGroup": "Moss Weave",
    "groupIsZoneFallback": false,
@@ -28292,6 +31463,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -28299,6 +31471,11 @@
     }
    ],
    "sceneMapZone": 17,
+   "sceneName": "Weave_11",
+   "index": 1,
+   "key": "Weave_11#1",
+   "baseScene": "Weave_11",
+   "oneOff": null,
    "sceneMapZoneName": "WEAVER_SHRINE",
    "effectiveGroup": "Moss Weave",
    "groupIsZoneFallback": false,
@@ -28364,6 +31541,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -28371,6 +31549,11 @@
     }
    ],
    "sceneMapZone": 35,
+   "sceneName": "Wisp_02",
+   "index": 0,
+   "key": "Wisp_02#0",
+   "baseScene": "Wisp_02",
+   "oneOff": null,
    "sceneMapZoneName": "WISP",
    "effectiveGroup": "Greymoor Wisp",
    "groupIsZoneFallback": false,
@@ -28436,6 +31619,7 @@
    "persistentItems": [
     {
      "go": "Splash Surface",
+     "kind": "int",
      "ID": "",
      "SceneName": "",
      "IsSemiPersistent": 1,
@@ -28443,6 +31627,11 @@
     }
    ],
    "sceneMapZone": 35,
+   "sceneName": "Wisp_07",
+   "index": 0,
+   "key": "Wisp_07#0",
+   "baseScene": "Wisp_07",
+   "oneOff": null,
    "sceneMapZoneName": "WISP",
    "effectiveGroup": "Swamp Sinners High",
    "groupIsZoneFallback": false,
