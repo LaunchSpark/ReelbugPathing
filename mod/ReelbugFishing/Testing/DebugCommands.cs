@@ -27,6 +27,11 @@ namespace ReelbugFishing.Testing
     ///   shot &lt;name&gt;            screenshot to reelbug_debug/&lt;name&gt;.png
     ///   state                  one line of map, pin and fishing state
     ///   echo &lt;text&gt;            write text to out.txt
+    ///   sprites &lt;regex&gt; [max]  list loaded sprites whose name matches (case-insensitive); tex=&lt;regex&gt; matches the atlas name
+    ///   sheet &lt;regex&gt; &lt;name&gt; [max]  contact sheet PNG of matching sprites; cell numbers listed in out.txt
+    ///   tree &lt;name&gt; [depth]    hierarchy (layer, active, components) of loaded objects with that name; default depth 2
+    ///   cams                   cameras with culling mask and target texture
+    ///   used &lt;Component&gt;      distinct sprites of SpriteRenderers on objects that have that component type
     /// Each batch ends with "END &lt;n&gt;" in out.txt.</summary>
     internal class DebugCommands : MonoBehaviour
     {
@@ -104,6 +109,31 @@ namespace ReelbugFishing.Testing
                             break;
                         case "state":
                             Write("STATE " + State());
+                            break;
+                        case "sprites":
+                            ListSprites(parts[1], parts.Length > 2 ? int.Parse(parts[2]) : 200);
+                            break;
+                        case "sheet":
+                            step = Sheet(parts[1], parts[2], parts.Length > 3 ? int.Parse(parts[3]) : 64);
+                            break;
+                        case "tree":
+                            Tree(line.Substring(4).Trim());
+                            break;
+                        case "used":
+                            Used(parts[1]);
+                            break;
+                        case "cams":
+                            Cams();
+                            break;
+                        case "pd":
+                            foreach (var f in parts.Skip(1))
+                            {
+                                var fi = typeof(PlayerData).GetField(f, System.Reflection.BindingFlags.Public | System.Reflection.BindingFlags.Instance);
+                                Write($"PD {f}={(fi == null ? "(no field)" : fi.GetValue(PlayerData.instance)?.ToString() ?? "null")}");
+                            }
+                            break;
+                        case "markers":
+                            Markers(parts.Length > 1 ? parts[1] : ".");
                             break;
                         case "echo":
                             Write(line.Substring(4).Trim());
@@ -206,6 +236,163 @@ namespace ReelbugFishing.Testing
             string uiState = ui != null ? $"ui={ui.uiState}/{ui.menuState}" : "ui=none";
             return $"game={(gm != null ? gm.GameState.ToString() : "none")} {uiState} scene={(gm != null ? gm.sceneName : "-")} {mapState} "
                    + $"pinState={(int)MapPin.CurrentState} pinsShown={shown}/{ActivePins.Count} fishing={FishingMode.IsActive}";
+        }
+
+        private static IEnumerable<Sprite> MatchingSprites(string pattern, int max)
+        {
+            // "tex=<regex>" matches the sprite's texture (atlas) name instead of the sprite name.
+            bool byTex = pattern.StartsWith("tex=", StringComparison.OrdinalIgnoreCase);
+            var re = new System.Text.RegularExpressions.Regex(byTex ? pattern.Substring(4) : pattern, System.Text.RegularExpressions.RegexOptions.IgnoreCase);
+            return Resources.FindObjectsOfTypeAll<Sprite>().Where(sp => sp != null
+                    && re.IsMatch(byTex ? (sp.texture != null ? sp.texture.name : "") : sp.name))
+                .GroupBy(sp => sp.name + "|" + sp.textureRect).Select(g => g.First())
+                .OrderBy(sp => sp.name, StringComparer.Ordinal).Take(max);
+        }
+
+        private static void ListSprites(string pattern, int max)
+        {
+            int n = 0;
+            foreach (var sp in MatchingSprites(pattern, max))
+            {
+                Write($"SPRITE {sp.name} rect={sp.rect.width}x{sp.rect.height} ppu={sp.pixelsPerUnit} tex={(sp.texture != null ? sp.texture.name : "-")}");
+                n++;
+            }
+            Write($"SPRITES {n} matching '{pattern}'");
+        }
+
+        /// <summary>Copies a (usually unreadable) texture into a readable one via a render texture.</summary>
+        private static Texture2D Readable(Texture2D src, Dictionary<Texture2D, Texture2D> cache)
+        {
+            if (cache.TryGetValue(src, out var r)) return r;
+            var rt = RenderTexture.GetTemporary(src.width, src.height, 0, RenderTextureFormat.ARGB32);
+            var prev = RenderTexture.active;
+            Graphics.Blit(src, rt);
+            RenderTexture.active = rt;
+            r = new Texture2D(src.width, src.height, TextureFormat.RGBA32, false);
+            r.ReadPixels(new Rect(0, 0, src.width, src.height), 0, 0);
+            r.Apply();
+            RenderTexture.active = prev;
+            RenderTexture.ReleaseTemporary(rt);
+            cache[src] = r;
+            return r;
+        }
+
+        private IEnumerator Sheet(string pattern, string name, int max)
+        {
+            yield return new WaitForEndOfFrame();
+            const int cell = 128, cols = 8;
+            var sprites = MatchingSprites(pattern, max).Where(sp => sp.texture != null).ToList();
+            int rows = Math.Max(1, (sprites.Count + cols - 1) / cols);
+            var sheet = new Texture2D(cols * cell, rows * cell, TextureFormat.RGBA32, false);
+            var bg = Enumerable.Repeat(new Color(0.15f, 0.15f, 0.2f, 1f), sheet.width * sheet.height).ToArray();
+            sheet.SetPixels(bg);
+            var cache = new Dictionary<Texture2D, Texture2D>();
+            try
+            {
+                for (int i = 0; i < sprites.Count; i++)
+                {
+                    var sp = sprites[i];
+                    var tex = Readable(sp.texture, cache);
+                    var tr = sp.textureRect;
+                    float scale = Math.Min((cell - 8) / tr.width, (cell - 8) / tr.height);
+                    int w = Math.Max(1, (int)(tr.width * scale)), h = Math.Max(1, (int)(tr.height * scale));
+                    int cx = (i % cols) * cell + (cell - w) / 2, cy = (rows - 1 - i / cols) * cell + (cell - h) / 2;
+                    for (int y = 0; y < h; y++)
+                        for (int x = 0; x < w; x++)
+                        {
+                            var c = tex.GetPixel((int)(tr.x + x / scale), (int)(tr.y + y / scale));
+                            if (c.a <= 0.02f) continue;
+                            var under = sheet.GetPixel(cx + x, cy + y);
+                            sheet.SetPixel(cx + x, cy + y, Color.Lerp(under, new Color(c.r, c.g, c.b, 1f), c.a));
+                        }
+                    Write($"CELL {i} (row {i / cols}, col {i % cols}) {sp.name} {tr.width}x{tr.height}");
+                }
+                sheet.Apply();
+                string path = Path.Combine(Dir, name + ".png");
+                File.WriteAllBytes(path, sheet.EncodeToPNG());
+                Write($"SHEET {path} ({sprites.Count} sprites, {cols} per row)");
+            }
+            finally
+            {
+                Destroy(sheet);
+                foreach (var t in cache.Values) Destroy(t);
+            }
+        }
+
+        private static void Tree(string args)
+        {
+            var parts = args.Split(new[] { ' ' }, StringSplitOptions.RemoveEmptyEntries);
+            int depth = 2;
+            string name = args;
+            if (parts.Length > 1 && int.TryParse(parts[parts.Length - 1], out var d))
+            {
+                depth = d;
+                name = string.Join(" ", parts.Take(parts.Length - 1));
+            }
+            var roots = Resources.FindObjectsOfTypeAll<Transform>().Where(t => t != null && t.name == name && t.gameObject.scene.IsValid()).Take(5).ToList();
+            if (roots.Count == 0) Write($"TREE no loaded object named '{name}'");
+            foreach (var r in roots) Dump(r, 0, depth, PathOf(r));
+        }
+
+        private static string PathOf(Transform t) => t.parent == null ? t.name : PathOf(t.parent) + "/" + t.name;
+
+        private static void Dump(Transform t, int level, int depth, string label)
+        {
+            var comps = t.GetComponents<Component>().Where(c => c != null && !(c is Transform)).Select(c => c.GetType().Name);
+            var sr = t.GetComponent<SpriteRenderer>();
+            string extra = sr != null ? $" sprite={(sr.sprite != null ? sr.sprite.name : "-")} sort={sr.sortingLayerName}/{sr.sortingOrder} color={sr.color}" : "";
+            Write($"TREE {new string(' ', level * 2)}{label} [layer {t.gameObject.layer} {LayerMask.LayerToName(t.gameObject.layer)}] "
+                  + $"{(t.gameObject.activeInHierarchy ? "on" : "off")} lpos={t.localPosition} lscale={t.localScale} {{{string.Join(",", comps)}}}{extra}");
+            if (level >= depth) return;
+            for (int i = 0; i < t.childCount && i < 40; i++) Dump(t.GetChild(i), level + 1, depth, t.GetChild(i).name);
+            if (t.childCount > 40) Write($"TREE {new string(' ', (level + 1) * 2)}... {t.childCount - 40} more children");
+        }
+
+        private static void Used(string typeName)
+        {
+            var counts = new Dictionary<string, int>();
+            foreach (var c in Resources.FindObjectsOfTypeAll<Component>())
+            {
+                if (c == null || c.GetType().Name != typeName || !c.gameObject.scene.IsValid()) continue;
+                foreach (var sr in c.GetComponentsInChildren<SpriteRenderer>(true))
+                {
+                    if (sr.sprite == null) continue;
+                    counts.TryGetValue(sr.sprite.name, out var n);
+                    counts[sr.sprite.name] = n + 1;
+                }
+            }
+            foreach (var kv in counts.OrderBy(kv => kv.Key, StringComparer.Ordinal))
+                Write($"USED {kv.Key} x{kv.Value}");
+            Write($"USED {counts.Count} distinct sprites under {typeName}");
+        }
+
+        private static void Cams()
+        {
+            foreach (var c in Resources.FindObjectsOfTypeAll<Camera>().Where(c => c != null && c.gameObject.scene.IsValid()))
+            {
+                var layers = Enumerable.Range(0, 32).Where(i => (c.cullingMask & (1 << i)) != 0).Select(i => $"{i}:{LayerMask.LayerToName(i)}");
+                Write($"CAM {PathOf(c.transform)} {(c.isActiveAndEnabled ? "on" : "off")} depth={c.depth} ortho={c.orthographic} size={c.orthographicSize} "
+                      + $"target={(c.targetTexture != null ? c.targetTexture.name : "screen")} mask=[{string.Join(" ", layers)}]");
+            }
+        }
+
+        /// <summary>The fishing markers whose spot keys or scene match a regex: keys, status, GameMap local position.</summary>
+        private static void Markers(string pattern)
+        {
+            var layer = Fishing.MarkerLayer.Current;
+            if (layer == null) { Write("MARKERS none (fishing mode off)"); return; }
+            var rx = new System.Text.RegularExpressions.Regex(pattern, System.Text.RegularExpressions.RegexOptions.IgnoreCase);
+            int n = 0;
+            foreach (var m in layer.Markers)
+            {
+                if (!m.Keys.Any(k => rx.IsMatch(k)) && !rx.IsMatch(m.Spots[0].Scene)) continue;
+                n++;
+                var st = m.Status;
+                Write($"MARKER {string.Join(",", m.Keys)} scene={m.Spots[0].Scene} group={m.Spots[0].Group} pnew={st.PNew:0.000} "
+                      + $"dull={st.Dull} badge={st.BadgeLure?.ToString() ?? "-"} pending={st.Pending} unreachable={m.Unreachable} "
+                      + $"pos=({m.LocalPos.x:0.00},{m.LocalPos.y:0.00})");
+            }
+            Write($"MARKERS {n} of {layer.Markers.Count}");
         }
 
         private static void Write(string line)
