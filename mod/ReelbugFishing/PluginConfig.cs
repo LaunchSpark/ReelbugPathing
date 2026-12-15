@@ -9,6 +9,7 @@ namespace ReelbugFishing
         public readonly ConfigEntry<Key> ToggleKey;
         public readonly ConfigEntry<bool> AddToSuperCycle;
         public readonly ConfigEntry<bool> TestIgnoreCaught;
+        public readonly ConfigEntry<bool> DebugCommands;
 
         public PluginConfig(ConfigFile cfg)
         {
@@ -19,6 +20,9 @@ namespace ReelbugFishing
             TestIgnoreCaught = cfg.Bind("Testing", "TestIgnoreCaught", false,
                 "Testing only: the fishing map treats every species as uncaught, so markers light up as for a new save. "
                 + "Your save is never changed.");
+            DebugCommands = cfg.Bind("Testing", "DebugCommands", false,
+                "Developer only: run test commands from BepInEx/reelbug_debug/cmd.txt (key presses, waits, screenshots, "
+                + "state dumps). While on, the game keeps running and reading input in the background.");
         }
     }
 }
