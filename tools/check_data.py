@@ -40,6 +40,35 @@ def main():
         check(o["group"] == s["persistentGroup"] and o["chance"] == s["persistentChance"], f"{s['key']}: oneOff mismatch")
     ids = [(s["oneOff"]["boolScene"], s["oneOff"]["boolId"]) for s in oneoffs]
     check(len(set(ids)) == len(ids), f"one-off bool ids collide: {ids}")
+    # Alternate-state water (data/alt_states.json, Task 3 of the fishing-mode plan)
+    by_key = {s["key"]: s for s in sources}
+    variants = {s["key"]: s["variant"] for s in sources if s.get("variant")}
+    check(sorted(variants) == ["Aqueduct_05#1", "Aqueduct_05_festival#0", "Bay_Cave_10#0", "Bone_East_LavaChallenge#1"],
+          f"variant sources: {sorted(variants)}")
+
+    def fields_named(c):
+        k = c["kind"]
+        if k in ("unknown", "never"):
+            return True
+        if k == "all":
+            return all(fields_named(x) for x in c["conditions"])
+        if k == "not":
+            return fields_named(c["condition"])
+        if k in ("playerDataBool", "playerDataInt"):
+            return bool(c.get("field"))
+        if k == "sceneBool":
+            return bool(c.get("scene") and c.get("id"))
+        return False
+
+    for key, v in variants.items():
+        check(v.get("set") and v.get("label"), f"{key}: variant needs set and label")
+        check(fields_named(v["condition"]), f"{key}: condition without field: {v['condition']}")
+        if v.get("attachTo"):
+            check(v["attachTo"] in by_key and by_key[v["attachTo"]]["baseScene"] == by_key[key]["baseScene"],
+                  f"{key}: attachTo {v['attachTo']} missing or in another scene")
+            check(v.get("lure") in ("Basic", "Lava", "Lifeblood"), f"{key}: attached variant needs a lure")
+    nf, fest = variants["Aqueduct_05#1"]["condition"], variants["Aqueduct_05_festival#0"]["condition"]
+    check(nf == {"kind": "not", "condition": fest}, "aqueduct_05 variants must be exact opposites")
     print(f"OK {n} checks")
 
 
