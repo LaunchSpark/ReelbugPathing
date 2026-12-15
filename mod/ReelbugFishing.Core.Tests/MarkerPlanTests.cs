@@ -23,8 +23,9 @@ public class MarkerPlanTests
         return s.Scene != "Unmapped";
     }
 
-    private static IReadOnlyList<MarkerGroup> Plan(IEnumerable<Spot> spots, Func<Spot, bool?>? live = null, bool showUnreachable = false) =>
-        MarkerPlan.Build(spots.ToList(), live ?? (_ => true), Pos, showUnreachable, mergeRadius: 0.5f);
+    private static IReadOnlyList<MarkerGroup> Plan(IEnumerable<Spot> spots, Func<Spot, bool?>? live = null, bool showUnreachable = false,
+        Func<Spot, bool>? hasFish = null) =>
+        MarkerPlan.Build(spots.ToList(), live ?? (_ => true), Pos, showUnreachable, mergeRadius: 0.5f, hasFish ?? (_ => true));
 
     private static string[] Keys(MarkerGroup g) => g.Keys.OrderBy(k => k, StringComparer.Ordinal).ToArray();
 
@@ -139,5 +140,29 @@ public class MarkerPlanTests
         Assert.Equal(Lure.Lava, d.BadgeLure);
         Assert.True(MarkerPlan.Combine(new[] { dull, pending }).Pending);
         Assert.False(MarkerPlan.Combine(new[] { dull, pending }).Dull);
+    }
+
+    [Fact]
+    public void SpotWithNoFishHasNoMarker()
+    {
+        var m = Plan(new[] { S("Spare#0", group: "No Reelbugs"), S("Lake#0", x: 5) }, hasFish: s => s.Group != "No Reelbugs");
+        Assert.Equal(new[] { "Lake#0" }, Keys(m.Single()));
+    }
+
+    [Fact]
+    public void VariantPairShowsOnlyTheMemberWithFishWhenStateUnknown()
+    {
+        var dry = S("Aq#1", group: "No Reelbugs", set: "aq");
+        var wet = S("Aq_festival#0", set: "aq", x: 1);
+        var m = Plan(new[] { dry, wet }, _ => null, hasFish: s => s.Group != "No Reelbugs");
+        Assert.Same(wet, m.Single().Spots.Single());
+    }
+
+    [Fact]
+    public void LiveMemberWithNoFishGivesNoMarker()
+    {
+        var dry = S("Aq#1", group: "No Reelbugs", set: "aq");
+        var wet = S("Aq_festival#0", set: "aq", x: 1);
+        Assert.Empty(Plan(new[] { dry, wet }, s => s == dry, hasFish: s => s.Group != "No Reelbugs"));
     }
 }

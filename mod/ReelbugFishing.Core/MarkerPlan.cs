@@ -24,10 +24,12 @@ namespace ReelbugFishing.Core
 
         /// <param name="live">Alternate-state rule (true, false or unknown); plain spots should give true.</param>
         /// <param name="position">Map position; false when the spot's room isn't mapped or can't be placed.</param>
+        /// <param name="hasFish">False for water where nothing bites: such a spot gets no marker, so a marker always
+        /// means fish (the player's rule). A variant member without fish drops out before the set is resolved.</param>
         public static IReadOnlyList<MarkerGroup> Build(IReadOnlyList<Spot> spots, Func<Spot, bool?> live, PositionFn position,
-            bool showUnreachable, float mergeRadius)
+            bool showUnreachable, float mergeRadius, Func<Spot, bool> hasFish)
         {
-            var visible = spots.Where(s => s.IsReachable || showUnreachable).ToList();
+            var visible = spots.Where(s => (s.IsReachable || showUnreachable) && hasFish(s)).ToList();
             var attached = visible.Where(s => s.Variant?.AttachTo != null).ToList();
             var candidates = new List<(List<Spot> Spots, float X, float Y)>();
 

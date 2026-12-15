@@ -675,7 +675,7 @@ The game code says 263 spots can be cast into, but some cannot actually be fishe
 Evidence so far (not yet confirmed in game):
 - **The 7 lava spots that roll the generic `Lava` group**: `Bone_East_LavaChallenge#0`, `#1`, `Dock_03d#0`, `Dock_05#0`, `Dock_08#0`, `Dock_09#0`, `Weave_08#0`. These are exactly the 6 lava rooms that SilkFishing (another reelbug mod) dropped in its 1.2.3 patch as "obstructed or encounter-specific". Prime candidates.
 - **Water rooms SilkFishing does not list**: `Aqueduct_05_Festival`, `Bay_Pirate_Intro`, `Hang_01`, `Room_Caravan_Spa`, `Song_07`, `Song_10`, `Under_07b`. These are leads only; they may just be gaps in that mod. `Under_07b`'s three fountain surfaces are also under 0.6 units tall.
-- `Belltown_Room_Spare` and `Mosstown_02c` are "No Reelbugs" spots and already get a dull marker; they are not unreachable entries unless the water also can't be reached.
+- `Belltown_Room_Spare` and `Mosstown_02c` are "No Reelbugs" spots and get no marker (a marker means fish); they are not unreachable entries unless the water also can't be reached.
 
 **Files:**
 - Create: `data/unreachable_spots.json`, `tools/unreachable_candidates.py`
@@ -765,7 +765,7 @@ git commit -m "Add the unreachable spot list"
   - No markers over unmapped areas.
   - A pool the save has fully caught with owned lures is dull (pick one from `pool_odds.py` output with P(new) 0); Blue Island / Bay Kelp Lifeblood spots are bright.
   - `bay_cave_10` shows one marker; `aqueduct_05` and the lava challenge marker appear only when their water exists in this save.
-  - Belltown spare room and Mosstown 02c show dull markers.
+  - Belltown spare room and Mosstown 02c show no marker (nothing bites there).
   - No marker at a `confirmed` unreachable spot. For each `suspected` entry, and for any marker on water you can't stand beside and cast into, update `data/unreachable_spots.json` (Task 10b format), re-run extract, `check_data.py` and `export_mod_snapshot.py`, and rebuild.
   - **Rooms with no outline sprite** (`Bay_Raft`, `Bone_East_LavaChallenge`, `Clover_10`, `Peak_06`, `Room_CrowCourt_02`, `Sprintmaster_Cave`): `GameMap.GetMapPosition` returns the room's centre, so every spot in the room lands on one point. Check the markers merge into one and sit on the room.
   - **Rooms drawn as several map pieces** (for example `Bay_Island` with `Bay_Island_Left` and `Bay_Island_Right`; also `Bay_Cave_08`, `Bay_Fort_01`, `Bay_Mansion`, `Bone_East_08`, `Bone_16`): before the whole room is mapped, a spot in a part that isn't revealed must stay hidden. If it doesn't, extend `IsSceneMapped` to test the `GameMapScene` piece that covers the spot. A clean test: a save where only part of the room is mapped.

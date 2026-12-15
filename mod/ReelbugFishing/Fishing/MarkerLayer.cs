@@ -74,7 +74,7 @@ namespace ReelbugFishing.Fishing
                 return true;
             }
             var plan = MarkerPlan.Build(spots, GameStateReader.IsVariantLive, Position,
-                Plugin.Cfg.ShowUnreachableSpots.Value, MergeRadius);
+                Plugin.Cfg.ShowUnreachableSpots.Value, MergeRadius, s => !Plugin.Odds.NothingBites(s.Group));
 
             var water = GameUi.FindSprite(GameUi.WaterMarker);
             var lava = GameUi.FindSprite(GameUi.LavaMarker);
