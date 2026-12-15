@@ -20,7 +20,10 @@
     <ItemGroup>
       <PluginFiles Include="$(OutDir)ReelbugFishing*.dll" />
     </ItemGroup>
-    <Copy SourceFiles="@(PluginFiles)" DestinationFolder="$(ProfileDir)\BepInEx\plugins\ReelbugFishing" />
-    <Message Importance="high" Text="Deployed @(PluginFiles->'%(Filename)%(Extension)') to $(ProfileDir)\BepInEx\plugins\ReelbugFishing" />
+    <!-- SkipUnchangedFiles: no copy when nothing changed. WarnAndContinue: the running game locks the DLL; quit it to deploy. -->
+    <Copy SourceFiles="@(PluginFiles)" DestinationFolder="$(ProfileDir)\BepInEx\plugins\ReelbugFishing" SkipUnchangedFiles="true" ContinueOnError="WarnAndContinue">
+      <Output TaskParameter="CopiedFiles" ItemName="DeployedFiles" />
+    </Copy>
+    <Message Importance="high" Condition="'@(DeployedFiles)' != ''" Text="Deployed @(DeployedFiles->'%(Filename)%(Extension)') to $(ProfileDir)\BepInEx\plugins\ReelbugFishing" />
   </Target>
 </Project>
