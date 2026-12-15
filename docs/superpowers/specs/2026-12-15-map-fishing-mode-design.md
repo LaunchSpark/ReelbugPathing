@@ -1,6 +1,6 @@
 # Map fishing mode: design
 
-Date: 2026-12-15. Status: reviewed, awaiting approval.
+Date: 2026-12-15. Status: approved.
 Background: [docs/reelbug-mechanics.md](../../reelbug-mechanics.md) documents the catch rules
 verified from the game code. `tools/` holds the extraction and odds scripts.
 
@@ -30,7 +30,7 @@ needed while playing.
 - The **top-of-screen HUD** that updates while fishing. Planned; see Future.
 - Physical routing or distance between spots.
 - Reading catch tables from game assets at runtime (approach 2 below). Only a staleness check is in scope.
-- One-off snag items (rosary strings and similar on 11 spots), junk breakdowns and Plasmidia hints.
+- A per-item junk breakdown. Junk is one combined line; one-off items are shown, see Odds.
 - A controller binding for the direct toggle. The S/Super cycle covers controllers.
 
 ## Anti-goals (a failure even if it "works")
@@ -134,11 +134,28 @@ build a data-source seam now, plus a **stale-data check** that covers most of ap
     lavafall, not in the ABYSS map zone.
   - Spots in the same scene and pool may overlap on the map. Showing them as one marker is acceptable,
     and the builder decides.
-  - Each castable source row is a distinct GameObject; there are no exact duplicate rows. The 3 rows
-    with `active: false` (an alternative water state in `aqueduct_05`, `bay_cave_10` and the
-    `bone_east_lavachallenge` Lava Box) are **excluded in v1** *(my call)*. Five scenes contain two
-    different objects with the same name; these are separate spots, so key spots by scene + index,
-    not by name.
+  - Each castable source row is a distinct GameObject; there are no exact duplicate rows. Five scenes
+    contain two different objects with the same name; these are separate spots, so key spots by
+    scene + index, not by name.
+  - **Alternate-state water is included** (decided by the player). Three castable sources are inactive
+    in the saved scene and are switched on by game logic:
+
+    | Scene | Off by default | On by default | Switched by |
+    | --- | --- | --- | --- |
+    | `bay_cave_10` | "Normal" (Bay Kelp Deep: Lady's Veil, Grand Sea Gel, Plasmamor) | "Boss" (Bay Kelp Deep Boss: always Plasmidia) | Almost certainly Plasmidia's defeat; to confirm |
+    | `aqueduct_05` | "NoFleaGames" (White Lake: Fleur, Whitewing, Floonid) | none | The `Caravan_States` FSM (Flea Caravan state) |
+    | `bone_east_lavachallenge` | A second Lava Box (generic Lava) | the first Lava Box | The lava challenge |
+
+    - **Two states of the same water** (`bay_cave_10`): **one marker** shows the variant live in the
+      current save.
+    - **Water that only exists sometimes** (`aqueduct_05`, the lava challenge box): a marker, hidden when
+      that water does not exist in the current save.
+    - The builder decodes the switching logic with `tools/fsm_dump.py` and `tools/find_fsms.py` and reads
+      the deciding `PlayerData` or `SceneData` value at runtime.
+    - Where the condition can't be determined, show **both** variants' tables, each under a condition
+      line (for example "Before Plasmidia is defeated: Plasmidia 100%" and "After: …").
+  - **Spots that never bite** (`belltown_room_spare`, `mosstown_02c` use the "No Reelbugs" group) get a
+    dull marker. Their panel says "Nothing bites here".
 - **Marker anchor** *(my call)*: the world-space centre of the source's `BoxCollider2D`, meaning
   `pos + colliderOffset × scale`, at the water surface. This is the part you cast into. The snapshot
   stores this anchor rather than the raw transform.
@@ -181,18 +198,29 @@ to the cursor without covering it:
 │ ◆ Scutter           7.4%   NEW       │
 │ ◆ Splinterswim      7.4%   NEW       │
 │ ✓ Squarb ...       ...               │  caught species dimmed with a tick
-│   Junk             29.6%             │  junk and items rolled into one line
+│   Junk             29.6%             │  junk, rosaries and items rolled into one line
+│ ★ One-time: Rosary Necklace 35%      │  only at the 11 one-off spots, until it is rolled
 ├──────────────────────────────────────┤
-│ Lifeblood Lure: no plasmified fish   │  per-lure note when it matters
+│ Lifeblood Lure: no plasmified fish   │  per-lure note; for Lifeblood tables:
+│                                      │  "≈4 rolls per catch (0.5 s each + wait)"
 └──────────────────────────────────────┘
 ```
+
+**Every percentage is a share of all outcomes at that spot** (species, junk, currency and items), so
+the column always sums to 100%. A fish that is 40% of catches next to 60% junk shows as 40%, never 100%.
 
 - **Water spots:**
   - The main table is the Linecaster (Basic) lure's odds.
   - If the pool has Lifeblood fish, a second section lists them with their Lifeblood-lure odds, greyed
     if the Lifeblood Lure is not owned.
   - A pool with no Lifeblood fish says so in the footer.
+  - A Lifeblood table shows **per-catch** odds; junk never lands, because it is re-rolled. It adds an
+    "≈N rolls per catch" line: the mean rolls per catch from the engine. Each extra roll costs a 0.5 s
+    retry plus a new wait.
 - **Lava spots:** the Lava lure table, greyed if the lure is not owned.
+- **Alternate-state spots:** show the live variant's table. If it can't be determined, show each
+  variant's table under its condition line (see Markers).
+- **"No Reelbugs" spots:** the panel says "Nothing bites here".
 - **Species rows:**
   - Uncaught species come first, highest odds first, then caught species, dimmed.
   - Junk, currency and items are one combined line.
@@ -223,10 +251,25 @@ to the cursor without covering it:
   The Python tool stays the reference implementation.
 - **Which group a spot rolls from:** the `effectiveGroup`. That is the scene-assigned group, or the
   map-zone default when the source has none (`groupIsZoneFallback`), exactly as `pool_odds.py` does.
-- **One-off persistent groups are ignored** (`persistentGroup`, `persistentChance`; 11 spots, items
-  only, never species). This matches `pool_odds.py`, so the golden tests and the panel agree. The real
-  first cast at those 11 spots has a `persistentChance/99` chance of being the one-off item instead.
-  That chance is not shown in v1.
+- **One-off persistent groups are modelled** (11 spots, items only, never species), following
+  `ReelbugSource.GetReelbug`:
+  - While the spot's one-off has not been rolled, each roll first draws `Random.Range(1, 100)`, an
+    integer from 1 to 99, and takes the one-off when the result is at most `reelbugGroupPersistentChance`.
+    So `p1 = floor(chance) / 99`.
+  - That roll returns the persistent group's entry, **skips the main group** (whose ×1.4 state does not
+    update), and sets `caughtReelbugPersistent = true` **at roll time**. This means "until rolled once",
+    not "until landed".
+  - Every other outcome is scaled by `(1 - p1)`.
+  - The flag is saved through the source's `PersistentBoolItem` (`SceneData` persistent bools, keyed by
+    scene + ID). The mod reads it to know whether the one-off is still pending. The snapshot needs the
+    `PersistentBoolItem` ID for these 11 sources; extend `tools/scan_scenes.py` to record it.
+  - With the Lifeblood lure the one-off is rolled, is not Lifeblood-attracted, and so is re-rolled away.
+    It is consumed without ever being landed. The Lifeblood table therefore ignores it, and the footer
+    says so.
+- **`tools/pool_odds.py` is updated to match** (a `--oneoffs pending|done` option, read from the save
+  when one is given), so the reference implementation and the golden tests cover one-offs too.
+- **Alternate-state spots** use the group of whichever variant is live (see Markers). The golden tests
+  cover each variant's group.
 
 ### Game-state readers (shared)
 
