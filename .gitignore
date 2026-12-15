@@ -1,0 +1,6 @@
+# Copied/decompiled game code - never commit
+gamecode/
+
+# Python
+__pycache__/
+*.pyc
