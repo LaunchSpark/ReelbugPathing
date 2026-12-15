@@ -20,7 +20,7 @@
 - Every percentage in the panel is a share of all outcomes at that spot; each lure section sums to 100%.
 - Panel numbers equal `tools/pool_odds.py`: exact for the Linecaster (Basic) and Lava lures (to 1e-9), within 0.5 percentage points for the Lifeblood lure.
 - Python is run as `./gamecode/.venv/Scripts/python -I ...` from the repo root (Git Bash). Print only ASCII (the console is cp1252).
-- Config keys: `ToggleKey` (default `F`), `AddToSuperCycle` (default `true`), `Enabled` (default `true`).
+- Config keys: `ToggleKey` (default `F`), `AddToSuperCycle` (default `true`), `Enabled` (default `true`), `ShowUnreachableSpots` (default `false`, added in Task 10b).
 - Stale-data footer text, verbatim: `Fishing data may be out of date: re-run the extractor`.
 - "No Reelbugs" panel text, verbatim: `Nothing bites here`.
 - Commit messages end with `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`.
@@ -32,6 +32,7 @@
 3. **Zero-weight entries under a lure filter** (Chask in Lava Fields Right/Mid, Bay groups with Linecaster): a weight-0 species must show as 0% and must not count as "catchable" for the dull rule, while its slack lands on the last sorted entry. Test: `OddsEngineTests.LavaFieldsRightChaskIsZero` and `CatchStatusTests.ZeroWeightSpeciesDoesNotKeepMarkerLit` (Tasks 6, 7).
 4. **Player state not available** (`PlayerData.instance` or `SceneData.instance` null, e.g. map opened during a scene transition): fishing mode must not enter, and must log once instead of throwing every frame. Test: `GameStateReader.ReadProgress` returns `null` (Task 9) and `FishingMode.TryEnter` returns false with one log line; checked in Task 10's in-game checklist.
 5. **Lifeblood odds when the Lifeblood precompute is still running** (background thread at load): the panel must show the Basic table and a "calculating" note, never a half-filled table or an exception. Test: `OddsEngineTests.LifebloodNotReadyReturnsNull` (Task 6).
+6. **Unreachable-list drift after a re-scan**: spot keys are `scene#index` in scan order, so a game patch can shift an index and make an entry hide a different, fishable spot. An entry whose `scene` + `go` no longer match its key must fail `check_data.py`, never silently hide a spot. Test: `check_data.py` (Task 10b).
 
 ---
 
@@ -72,9 +73,11 @@ tools/
   export_mod_snapshot.py           (new)
   export_golden.py                 (new)
   check_data.py                    (new) invariants over data/reelbug_data.json
+  unreachable_candidates.py        (new) prints spots that may not be fishable, for checking in game
   tests/test_pool_odds.py          (new) pytest
 data/
   alt_states.json                  (new) decoded alternate-state conditions
+  unreachable_spots.json           (new) hand-kept list of castable spots that can't actually be fished
   reelbug_data.json                (regenerated)
 ```
 
@@ -547,7 +550,7 @@ git commit -m "Add panel model, S-cycle decision and stale-data comparison"
   - `PluginConfig`: `ConfigEntry<UnityEngine.InputSystem.Key> ToggleKey` (default `Key.F`), `ConfigEntry<bool> AddToSuperCycle` (true), `ConfigEntry<bool> Enabled` (true), section `General`.
   - `Plugin.Instance`, `Plugin.Data` (`IReelbugDataSource`), `Plugin.Odds` (`OddsEngine`), `Plugin.Log`. In `Awake`: read the embedded snapshot, construct the engine, start `Task.Run(Odds.PrecomputeLifeblood)`, apply Harmony patches. If `Enabled` is false, do nothing after logging.
   - `static class GameStateReader`:
-    - `static PlayerProgress ReadProgress()` → `null` when `PlayerData.instance` or `SceneData.instance` is null. Caught = `PlayerData.instance.ReelbugsDeposited.GetData(collectible).IsDeposited` or `PlayerData.instance.Collectables.GetData(collectible).Amount > 0` (match `tools/save_reader.py`); owned = Basic, plus Lava if `PlayerData.instance.hasLavaLure`, plus Lifeblood if `PlayerData.instance.HasLocketLure`. `oneOffPending(spot)` = not (`SceneData.instance.PersistentBools.TryGetValue(boolScene, boolId, out d) && d.Value`).
+    - `static PlayerProgress ReadProgress()` → `null` when `PlayerData.instance` or `SceneData.instance` is null, when `GameManager.UnsafeInstance` is null or `IsInSceneTransition`, when its `GameState` is neither playing nor paused, or when `PlayerData.Collectables` or `ReelbugsDeposited` is null. Caught = `PlayerData.instance.ReelbugsDeposited.GetData(collectible).IsDeposited` or `PlayerData.instance.Collectables.GetData(collectible).Amount > 0` (match `tools/save_reader.py`); owned = Basic, plus Lava if `PlayerData.instance.hasLavaLure`, plus Lifeblood if `PlayerData.instance.HasLocketLure`. `oneOffPending(spot)` = not (`SceneData.instance.PersistentBools.TryGetValue(boolScene, boolId, out d) && d.Value`).
     - `static bool? IsVariantLive(Spot spot)`: evaluates `VariantCondition` (`playerDataBool`/`playerDataInt` through `PlayerData.instance.GetBool/GetInt(field)`, `sceneBool` through `SceneData.instance.PersistentBools`); `unknown` → `null`; no variant → `true`.
   - `static class MapGeometry`:
     - `static bool TryGetMapPosition(GameMap map, Spot spot, out Vector2 local)`: `GameMap.GetSceneInfo(string sceneName, MapZone mapZone, out GameMapScene, out GameObject, out Vector2)` then `GameMap.GetMapPosition(Vector2 positionInScene, GameMapScene, GameObject, Vector2 scenePos, Vector2 sceneSize)`, both private, via cached `AccessTools.Method` delegates; `positionInScene` = `spot.Anchor`, `sceneSize` = `spot.SceneSize`, `mapZone` parsed from `spot.MapZone`. Returns false when the result is `(-1000, -1000)` or the scene object is null.
@@ -612,6 +615,75 @@ git commit -m "Add fishing mode with the F toggle and the S-cycle step"
 
 ---
 
+### Task 10b: Unreachable spot list
+
+The game code says 263 spots can be cast into, but some cannot actually be fished: a lava volume with no visible surface, water you cannot stand beside, or water that only exists during a fight. A marker there wastes a trip, and later the species lookup and routing work must never send anyone to one. This task adds a hand-kept exclusion list. Everything stays in the data with a flag (counts stay 263), so nothing downstream has to re-derive the list.
+
+Evidence so far (not yet confirmed in game):
+- **The 7 lava spots that roll the generic `Lava` group**: `Bone_East_LavaChallenge#0`, `#1`, `Dock_03d#0`, `Dock_05#0`, `Dock_08#0`, `Dock_09#0`, `Weave_08#0`. These are exactly the 6 lava rooms that SilkFishing (another reelbug mod) dropped in its 1.2.3 patch as "obstructed or encounter-specific". Prime candidates.
+- **Water rooms SilkFishing does not list**: `Aqueduct_05_Festival`, `Bay_Pirate_Intro`, `Hang_01`, `Room_Caravan_Spa`, `Song_07`, `Song_10`, `Under_07b`. These are leads only; they may just be gaps in that mod. `Under_07b`'s three fountain surfaces are also under 0.6 units tall.
+- `Belltown_Room_Spare` and `Mosstown_02c` are "No Reelbugs" spots and already get a dull marker; they are not unreachable entries unless the water also can't be reached.
+
+**Files:**
+- Create: `data/unreachable_spots.json`, `tools/unreachable_candidates.py`
+- Modify: `tools/extract_reelbug_data.py`, `tools/check_data.py`, `tools/pool_odds.py`, `tools/tests/test_pool_odds.py`, `tools/export_mod_snapshot.py`, `mod/ReelbugFishing.Core/Snapshot.cs`, `mod/ReelbugFishing.Core/PanelModel.cs`, `mod/ReelbugFishing/PluginConfig.cs`, `mod/ReelbugFishing.Core.Tests/SnapshotTests.cs`, `mod/ReelbugFishing.Core.Tests/PanelModelTests.cs`
+- Regenerate: `data/reelbug_data.json`, `mod/ReelbugFishing/Resources/snapshot.json` (`golden.json` is per group and does not change)
+
+**Interfaces:**
+- `data/unreachable_spots.json` (hand-written, committed):
+
+```json
+[
+  {"key": "Dock_05#0", "scene": "Dock_05", "go": "Lava Box", "reason": "hidden",
+   "note": "Lava volume under the floor with no visible surface",
+   "status": "confirmed", "evidence": "in game, 2026-12-16"}
+]
+```
+
+  - `reason`: `obstructed` (a surface exists but there is nowhere to stand and cast into it), `hidden` (a volume with no visible surface), `encounter` (exists only during a fight or event and can't be fished then), `other`.
+  - `status`: `confirmed` excludes the spot. `suspected` keeps it and only lists it for checking. Only the player confirms an entry.
+- `extract_reelbug_data.py`: each source gains `unreachable`: `{"reason", "note"}` for a confirmed entry, else `null`.
+- `check_data.py` asserts, for every entry:
+  - its `key` exists, and that source's `sceneName` and `go` equal the entry's `scene` and `go` (Review Focus 6);
+  - the source is castable;
+  - `reason` and `status` are in their sets;
+  - no key appears twice;
+  - as before, 263 castable spots. It also prints the reachable count.
+- `pool_odds.py`: sources with `unreachable` are skipped when building pools, so a pool with no reachable source for a lure's body is not ranked. `--include-unreachable` restores the old behaviour.
+- Snapshot: each spot gains `"unreachable": {"reason", "note"}` or `null`, and the snapshot still holds 263 spots. Core: `class Unreachable { string Reason, Note; }`, `Spot.Unreachable`, `bool Spot.IsReachable => Unreachable == null`.
+- `PanelModel.Build`: when any spot passed in is unreachable, the first footer line is `Can't fish here: <note, or reason if no note>`. Sections are still built.
+- `PluginConfig.ShowUnreachableSpots` (`bool`, default `false`, section `General`). Task 11 reads it.
+
+- [ ] **Step 1: Write `tools/unreachable_candidates.py <reelbug_data.json>`.** It prints one row per castable spot that matches a rule, showing key, scene, go, kind, zone, group and the rules it matched:
+  - a lava spot whose effective group is `Lava`;
+  - inactive in the scene with no `variant`;
+  - a scene name matching `boss|arena|challenge|intro|festival|spa` (case-insensitive);
+  - collider height under 0.6 units.
+  The script finds candidates only and never writes the list. It does not embed SilkFishing's data; the water leads above are checked by hand.
+  Expected: the 7 generic-`Lava` spots, the `Under_07b` fountains and the intro, festival and spa scenes appear.
+
+- [ ] **Step 2: Write the failing checks and tests.**
+  - `check_data.py`: the checks above, plus a temporary fixture entry with a wrong `go`, to see the drift check fire. Remove the fixture after.
+  - `test_pool_odds.py`: `test_unreachable_source_is_not_pooled`, a synthetic data dict where a group's only source is unreachable, so it is absent from the rows. `--include-unreachable` brings it back.
+  - `SnapshotTests.UnreachableSpotsCarryReason`: every spot with `Unreachable` has a non-empty `Reason`, and the snapshot still has 263 spots.
+  - `PanelModelTests.UnreachableFooterComesFirst`.
+
+- [ ] **Step 3: Run them to see them fail.** pytest, `check_data.py`, `dotnet test --filter "UnreachableSpotsCarryReason|UnreachableFooterComesFirst"`.
+
+- [ ] **Step 4: Fill the list (player-run).** Go through the Step 1 candidates in game, or by inspecting the scene with UnityExplorer. Record each as `confirmed` with a reason, note and evidence; anything unclear stays `suspected`. If the player can't check yet, commit the 7 generic-`Lava` spots as `suspected` and let Task 11's in-game check settle them: the markers make that easy.
+
+- [ ] **Step 5: Implement** the extract, check, `pool_odds`, export, Core, panel and config changes. Re-run extract, `check_data.py`, `export_mod_snapshot.py`, pytest and `dotnet test`.
+  Expected: all PASS. `check_data.py` prints `263 castable, <n> reachable`.
+
+- [ ] **Step 6: Commit**
+
+```bash
+git add data/unreachable_spots.json data/reelbug_data.json tools mod
+git commit -m "Add the unreachable spot list"
+```
+
+---
+
 ### Task 11: Fishing markers
 
 **Files:**
@@ -626,8 +698,10 @@ git commit -m "Add fishing mode with the F toggle and the S-cycle step"
     - One marker per spot, except that the members of a variant set render as one marker: live member if `IsVariantLive` gives one `true`; both members (labelled sections) if all `null`; none if all `false`. Single-member sets: shown when live is `true` or `null`.
     - Overlapping spots: spots of the same scene and group whose map positions are within one marker radius merge into one marker (their odds are identical; the merged marker keeps all spot keys).
     - Hidden unless `MapGeometry.IsSceneMapped` and `TryGetMapPosition` succeed.
+    - Unreachable spots (`!spot.IsReachable`, Task 10b) get no marker unless `ShowUnreachableSpots` is on. When it is, they get a dull, untinted marker and never merge with reachable spots.
     - Look: a water icon and a lava icon (cloned from game map-marker sprites, distinct shape or colour); tint = `Color.Lerp(neutral, bright, Mathf.Sqrt(PNew))`; `Dull` → desaturated at 0.45 alpha; a small lure icon badge when `BadgeLure` is set; `Pending` (Lifeblood still calculating) → tint from the owned lures already ready.
     - Each marker has a `CircleCollider2D` trigger (radius matching the icon) on the same layer `MapMarkerMenu`'s cursor uses, for the lock-on in Task 12.
+    - The map is not drawn by the HUD camera. A `Map Camera` (a sibling of `GameMap` under its parent) renders it into a render texture, and the HUD camera shows that texture on `Game Map Quads/Game Map Quad`. Markers under `GameMap` must therefore be on a layer in the `Map Camera`'s culling mask, or they render nowhere.
 
 - [ ] **Step 1: Implement.**
 
@@ -639,6 +713,9 @@ git commit -m "Add fishing mode with the F toggle and the S-cycle step"
   - A pool the save has fully caught with owned lures is dull (pick one from `pool_odds.py` output with P(new) 0); Blue Island / Bay Kelp Lifeblood spots are bright.
   - `bay_cave_10` shows one marker; `aqueduct_05` and the lava challenge marker appear only when their water exists in this save.
   - Belltown spare room and Mosstown 02c show dull markers.
+  - No marker at a `confirmed` unreachable spot. For each `suspected` entry, and for any marker on water you can't stand beside and cast into, update `data/unreachable_spots.json` (Task 10b format), re-run extract, `check_data.py` and `export_mod_snapshot.py`, and rebuild.
+  - **Rooms with no outline sprite** (`Bay_Raft`, `Bone_East_LavaChallenge`, `Clover_10`, `Peak_06`, `Room_CrowCourt_02`, `Sprintmaster_Cave`): `GameMap.GetMapPosition` returns the room's centre, so every spot in the room lands on one point. Check the markers merge into one and sit on the room.
+  - **Rooms drawn as several map pieces** (for example `Bay_Island` with `Bay_Island_Left` and `Bay_Island_Right`; also `Bay_Cave_08`, `Bay_Fort_01`, `Bay_Mansion`, `Bone_East_08`, `Bone_16`): before the whole room is mapped, a spot in a part that isn't revealed must stay hidden. If it doesn't, extend `IsSceneMapped` to test the `GameMapScene` piece that covers the spot. A clean test: a save where only part of the room is mapped.
   - Fishing mode off: no markers remain.
 
 - [ ] **Step 4: Commit**
@@ -689,7 +766,7 @@ git commit -m "Add the fishing cursor with lock-on"
 - Produces: `class FishingPanel : MonoBehaviour` created on `Entered`, destroyed on `Exited`:
   - Shown while `LockedMarker` is non-null; content from `PanelModel.Build(marker.Spots, Plugin.Odds, FishingMode.Instance.Progress, StaleDataMonitor.Warning)`; rebuilt on lock change and once per second while a Lifeblood section is `Calculating`.
   - Layout as the spec's sketch: header (title, water/lava icon), subheader `New species: NN%` and the stock line, one row per `PanelRow` (icon, localised name, `NN.N%`, `NEW` for uncaught species, a tick and dimmed for caught), `Junk` row, `★ One-time: <item name> NN%`, a divider per section with the lure name and, for an unowned lure, the section greyed; condition labels above sections; footer lines.
-  - Art: frame, divider and fonts from the Hunter's Journal (`GameUi` constants found with UnityExplorer under the inventory's journal pane), TextMeshPro text. Placed beside the cursor on the side with more room, clamped inside the map view; never covers the cursor.
+  - Art: frame, divider and fonts from the Hunter's Journal (`GameUi` constants found with UnityExplorer under the inventory's journal pane), TextMeshPro text. Placed beside the cursor on the side with more room, clamped inside the map view; never covers the cursor. To place it on screen, convert the cursor's map position through the `Map Camera` viewport, then onto the `Game Map Quad` as seen by the HUD camera. The panel's alpha follows the `NestedFadeGroupBase.AlphaTotal` on `Game Map Quads`, so it fades with the map.
   - The `Title`'s zone part is replaced by the localised map-zone name if the game exposes one by `MapZone` (search `gamecode/decompiled` for the area-title lookup used by the map); otherwise keep the model's title.
 
 - [ ] **Step 1: Implement.**
@@ -712,7 +789,7 @@ git commit -m "Add the Journal-style fishing panel"
 **Files:**
 - Modify: `mod/README.md`, `docs/reelbug-mechanics.md` (tools table: `export_mod_snapshot.py`, `export_golden.py`, `check_data.py`, `--oneoffs`)
 
-- [ ] **Step 1: Write the README**: building (`dotnet build mod/ReelbugFishing.sln`, `SilksongDir`/`ProfileDir` overrides), the profile setup from Task 1, config keys, and the re-export procedure after a game patch: scan → extract → `check_data.py` → `export_mod_snapshot.py` → `export_golden.py` → `dotnet test` → rebuild.
+- [ ] **Step 1: Write the README**: building (`dotnet build mod/ReelbugFishing.sln`, `SilksongDir`/`ProfileDir` overrides), the profile setup from Task 1, config keys, and the re-export procedure after a game patch: scan → extract → `check_data.py` (fails if an unreachable entry drifted to another object; fix the key) → `export_mod_snapshot.py` → `export_golden.py` → `dotnet test` → rebuild.
 
 - [ ] **Step 2: Full test run.** `./gamecode/.venv/Scripts/python -m pytest tools/tests -q` and `dotnet test mod/ReelbugFishing.Core.Tests` → all PASS; `check_data.py` → OK.
 
@@ -724,3 +801,12 @@ git commit -m "Add the Journal-style fishing panel"
 git add mod/README.md docs/reelbug-mechanics.md
 git commit -m "Document building, deploying and re-exporting the fishing mod"
 ```
+
+---
+
+## Future work (not in this plan)
+
+Specified in the spec's [Future](../specs/2026-12-15-map-fishing-mode-design.md#future-keep-the-seams) section. Don't build these here, but don't close the seams they need:
+
+- **Species lookup** ("pick a fish, see where to go"): reuses `OddsEngine`, `PlayerProgress`, the variant rules and the unreachable list. Python first: `pool_odds.py --species <name>`.
+- **Speedrun routing with luck-aware decisions**: routes for categories that need reelbugs (for example all bosses and max%), where a lucky catch can mean leaving a pool early or switching route. It needs `GroupState` to keep exposing the ×1.4 state, spot keys and scene names to stay stable, the unreachable list to stay authoritative, and the planned per-catch hook (the HUD's `ReelbugGroup.GetReelbug` postfix).
