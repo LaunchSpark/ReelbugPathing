@@ -664,6 +664,12 @@ git commit -m "Add fishing mode with the F toggle and the S-cycle step"
 
 ### Task 10b: Unreachable spot list
 
+Status (2026-12-15): implementation and validation complete in the working tree. The seven
+generic-Lava entries remain `suspected`, pending player checks. Python: 28 tests passed;
+Core: 71 tests passed; data: 1249 checks, 263 castable / 263 reachable; solution build passed.
+Extraction and checking share `tools/unreachable_spots.py` so stale scene/object identities are
+rejected before flags are applied. Task 11 (markers) is next. This build has not been deployed.
+
 The game code says 263 spots can be cast into, but some cannot actually be fished: a lava volume with no visible surface, water you cannot stand beside, or water that only exists during a fight. A marker there wastes a trip, and later the species lookup and routing work must never send anyone to one. This task adds a hand-kept exclusion list. Everything stays in the data with a flag (counts stay 263), so nothing downstream has to re-derive the list.
 
 Evidence so far (not yet confirmed in game):

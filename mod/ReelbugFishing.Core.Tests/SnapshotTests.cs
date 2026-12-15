@@ -6,6 +6,21 @@ namespace ReelbugFishing.Core.Tests;
 public class SnapshotTests
 {
     [Fact]
+    public void UnreachableSpotsCarryReason()
+    {
+        Assert.Equal(263, TestData.Snapshot.Spots.Count);
+        Assert.All(TestData.Snapshot.Spots.Where(s => !s.IsReachable),
+            s => Assert.False(string.IsNullOrWhiteSpace(s.Unreachable.Reason)));
+        // Real entries are suspected for now; a fixture exercises deserialization too.
+        var fixture = Snapshot.Parse("{\"spots\":[{\"unreachable\":{\"reason\":\"hidden\",\"note\":\"No surface\"}},{\"unreachable\":null},{}]}");
+        Assert.False(fixture.Spots[0].IsReachable);
+        Assert.Equal("hidden", fixture.Spots[0].Unreachable.Reason);
+        Assert.Equal("No surface", fixture.Spots[0].Unreachable.Note);
+        Assert.True(fixture.Spots[1].IsReachable);
+        Assert.True(fixture.Spots[2].IsReachable);
+    }
+
+    [Fact]
     public void SnapshotLoads()
     {
         var s = TestData.Snapshot;

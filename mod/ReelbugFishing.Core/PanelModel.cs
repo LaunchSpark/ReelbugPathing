@@ -52,6 +52,8 @@ namespace ReelbugFishing.Core
         public bool NothingBites;
         public bool NoData;
         public bool Stale;
+        /// <summary>Developer-only explanation; shown only with ShowUnreachableSpots enabled.</summary>
+        public Unreachable Unreachable;
 
         /// <summary>spots: the marker's spot; or the members of a variant set whose live state is unknown
         /// (their sections are ConditionUnknown); plus any live attached variants (Variant.AttachTo set),
@@ -63,6 +65,7 @@ namespace ReelbugFishing.Core
             var first = main.Count > 0 ? main[0] : spots[0];
             var sections = new List<PanelSection>();
             var m = new PanelModel { MapZone = first.MapZone, Group = first.Group, Sections = sections, Stale = stale };
+            m.Unreachable = spots.FirstOrDefault(s => !s.IsReachable)?.Unreachable;
 
             if (main.Any(s => s.Group == null || !e.Data.Groups.ContainsKey(s.Group)))
             {

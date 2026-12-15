@@ -287,6 +287,8 @@ def main():
     ap.add_argument("--sims", type=int, default=20000)
     ap.add_argument("--seed", type=int, default=1)
     ap.add_argument("--json")
+    ap.add_argument("--include-unreachable", action="store_true",
+                    help="include player-confirmed unreachable spots (developer view)")
     ap.add_argument("--oneoffs", choices=("pending", "done"),
                     help="one-off items: default read per spot from --save, else pending")
     a = ap.parse_args()
@@ -316,6 +318,8 @@ def main():
 
     pools = defaultdict(lambda: {"sources": [], "kinds": set()})
     for s in d["sources"]:
+        if s.get("unreachable") is not None and not a.include_unreachable:
+            continue
         if s["castable"] and s["effectiveGroup"]:
             p = pools[s["effectiveGroup"]]
             p["sources"].append(s)

@@ -17,6 +17,9 @@ import re
 import sys
 import warnings
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from unreachable_spots import apply_entries, load_entries
+
 warnings.filterwarnings("ignore")
 import UnityPy  # noqa: E402
 from Crypto.Cipher import AES  # noqa: E402
@@ -175,6 +178,8 @@ def main():
     for s in sources:
         v = alt.get(s["key"])
         s["variant"] = {k: x for k, x in v.items() if k not in ("key", "source")} if v else None
+
+    apply_entries(sources, load_entries())
 
     out = {
         "meta": {

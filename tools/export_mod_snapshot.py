@@ -32,6 +32,7 @@ def main():
             "poolWidth": (s.get("corpseSplash") or {}).get("poolWidth"),
             "oneOff": one,
             "variant": s.get("variant"),
+            "unreachable": s.get("unreachable"),
         })
         used_groups.add(s["effectiveGroup"])
         if one:

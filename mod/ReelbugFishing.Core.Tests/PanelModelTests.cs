@@ -216,6 +216,29 @@ public class PanelModelTests
         var names = new[] { typeof(PanelModel), typeof(PanelSection), typeof(PanelRow) }.SelectMany(StringMembers).OrderBy(n => n).ToArray();
         Assert.Equal(new[] { "Group", "MapZone", "ReelbugId" }, names);
         Assert.Empty(typeof(PanelModel).GetFields(System.Reflection.BindingFlags.Public | System.Reflection.BindingFlags.Static).Where(f => f.IsLiteral));
+        Assert.Equal(typeof(Unreachable), typeof(PanelModel).GetField("Unreachable")!.FieldType);
+        Assert.Equal(new[] { "Note", "Reason" }, StringMembers(typeof(Unreachable)).OrderBy(n => n));
+    }
+
+    [Fact]
+    public void UnreachableSpotSetsUnreachable()
+    {
+        var src = Synthetic.Source(
+            new JObject { ["A"] = Synthetic.Reelbug("A") },
+            new JObject { ["G"] = Synthetic.Group(("A", 1)) },
+            Synthetic.Spot("S#0", "G"), Synthetic.Spot("S#1", "G"), Synthetic.Spot("S#2", "G"));
+        var e = new OddsEngine(src);
+        Assert.Null(PanelModel.Build(src.Spots, e, Progress(), false).Unreachable);
+        src.Spots[1].Unreachable = new Unreachable { Reason = "hidden", Note = "No surface" };
+        src.Spots[2].Unreachable = new Unreachable { Reason = "obstructed", Note = "No footing" };
+        var m = PanelModel.Build(src.Spots, e, Progress(), false);
+        Assert.Same(src.Spots[1].Unreachable, m.Unreachable);
+        Assert.Equal(3, m.Sections.Count);
+        Assert.All(m.Sections, s => Assert.Equal(1.0, s.Rows.Sum(r => r.Probability), 12));
+        src.Spots[1].Group = "Missing";
+        var noData = PanelModel.Build(new[] { src.Spots[1] }, e, Progress(), false);
+        Assert.True(noData.NoData);
+        Assert.Same(src.Spots[1].Unreachable, noData.Unreachable);
     }
 
     [Fact]

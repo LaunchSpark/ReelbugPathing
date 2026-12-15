@@ -72,3 +72,45 @@ def test_persistent_bools_reads_serialized_list():
     root = {"sceneData": {"persistentBools": {"serializedList": [
         {"SceneName": "Bone_East_14b", "ID": "Lava Box (1)", "Value": True, "Mutator": 0}]}}}
     assert save_reader.persistent_bools(root) == {("Bone_East_14b", "Lava Box (1)"): True}
+
+
+def _unreachable_data(unreachable):
+    rb = {k: dict(v, displayName=k, collectible=k) for k, v in RB.items()}
+    src = {"key": "S#0", "scene": "s", "sceneName": "S", "go": "Water", "kind": "water", "castable": True,
+           "effectiveGroup": "G", "groupIsZoneFallback": False, "oneOff": None,
+           "corpseSplash": {"poolWidth": 40.0}, "unreachable": unreachable}
+    return {"reelbugs": rb, "groups": {"G": MAIN}, "sources": [src]}
+
+
+def _run_pools(tmp_path, monkeypatch, data, *flags):
+    import json
+    path = tmp_path / "data.json"
+    out = tmp_path / "out.json"
+    path.write_text(json.dumps(data), encoding="utf-8")
+    monkeypatch.setattr(sys, "argv", ["pool_odds.py", str(path), "--sims", "200", "--json", str(out), *flags])
+    pool_odds.main()
+    return [r["pool"] for r in json.loads(out.read_text(encoding="utf-8"))["pools"]]
+
+
+def test_unreachable_source_is_not_pooled(tmp_path, monkeypatch):
+    data = _unreachable_data({"reason": "hidden", "note": "no surface"})
+    assert _run_pools(tmp_path, monkeypatch, data) == []
+    assert _run_pools(tmp_path, monkeypatch, data, "--include-unreachable") == ["G"]
+    assert _run_pools(tmp_path, monkeypatch, _unreachable_data(None)) == ["G"]
+
+
+def test_unreachable_lava_does_not_enable_lava_lure_for_shared_water_group(tmp_path, monkeypatch):
+    import json
+    data = _unreachable_data(None)
+    data["sources"].append(dict(data["sources"][0], key="L#0", kind="lava",
+                                unreachable={"reason": "hidden", "note": "No surface"}))
+    assert _run_pools(tmp_path, monkeypatch, data, "--lures", "Basic,Lava") == ["G"]
+    assert [r["lure"] for r in json.loads((tmp_path / "out.json").read_text(encoding="utf-8"))["pools"]] == ["Basic"]
+    assert _run_pools(tmp_path, monkeypatch, data, "--lures", "Lava") == []
+    assert _run_pools(tmp_path, monkeypatch, data, "--lures", "Lava", "--include-unreachable") == ["G"]
+
+
+def test_legacy_source_without_unreachable_field_stays_pooled(tmp_path, monkeypatch):
+    data = _unreachable_data(None)
+    del data["sources"][0]["unreachable"]
+    assert _run_pools(tmp_path, monkeypatch, data) == ["G"]

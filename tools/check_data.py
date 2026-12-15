@@ -1,10 +1,14 @@
 """Invariants over data/reelbug_data.json that the mod snapshot relies on.
 
 Usage: python -I check_data.py <reelbug_data.json>
-Prints "OK <n> checks" or fails with an AssertionError naming the broken rule.
+Prints the castable/reachable counts and "OK <n> checks", or raises an error naming the broken rule.
 """
 import json
+import os
 import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from unreachable_spots import load_entries, validate_entries
 
 
 def main():
@@ -69,6 +73,11 @@ def main():
             check(v.get("lure") in ("Basic", "Lava", "Lifeblood"), f"{key}: attached variant needs a lure")
     nf, fest = variants["Aqueduct_05#1"]["condition"], variants["Aqueduct_05_festival#0"]["condition"]
     check(nf == {"kind": "not", "condition": fest}, "aqueduct_05 variants must be exact opposites")
+    confirmed = validate_entries(sources, load_entries())
+    for s in sources:
+        check("unreachable" in s and s["unreachable"] == confirmed.get(s["key"]),
+              f"{s['key']}: unreachable flag differs from the hand-kept list; re-run the extractor")
+    print(f"{len(castable)} castable, {sum(s['unreachable'] is None for s in castable)} reachable")
     print(f"OK {n} checks")
 
 
