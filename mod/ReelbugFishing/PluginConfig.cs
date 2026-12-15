@@ -17,7 +17,7 @@ namespace ReelbugFishing
             Enabled = cfg.Bind("General", "Enabled", true, "Turn the fishing mode on or off.");
             ToggleKey = cfg.Bind("General", "ToggleKey", Key.F, "Keyboard key that toggles fishing mode in the zoomed-in map.");
             AddToSuperCycle = cfg.Bind("General", "AddToSuperCycle", true,
-                "Add Fishing as a fourth step of the map's S/Super pin cycle: None -> Fishing -> Pins and key.");
+                "Add Fishing as a fourth step of the map's pin cycle (the Needolin key, D by default): None -> Fishing -> Pins and key.");
             ShowUnreachableSpots = cfg.Bind("General", "ShowUnreachableSpots", false,
                 "Developer view: show player-confirmed unreachable fishing spots as dull markers with their notes.");
             TestIgnoreCaught = cfg.Bind("Testing", "TestIgnoreCaught", false,

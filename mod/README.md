@@ -1,6 +1,8 @@
 # Reelbug Fishing (Silksong mod)
 
-A BepInEx 5 plugin that adds a fishing mode to the zoomed-in inventory map. Design:
+A BepInEx 5 plugin that adds a fishing mode to the zoomed-in inventory map. Every fishable body of water
+gets a marker. Move the cursor onto a marker to see a Hunter's Journal-style panel with the fish at that
+spot and the chance of each. Design:
 [docs/superpowers/specs/2026-12-15-map-fishing-mode-design.md](../docs/superpowers/specs/2026-12-15-map-fishing-mode-design.md).
 
 ## Profile setup (once)
@@ -8,7 +10,7 @@ A BepInEx 5 plugin that adds a fishing mode to the zoomed-in inventory map. Desi
 1. In Thunderstore Mod Manager, select Hollow Knight: Silksong and create a profile named `ReelbugFishing`.
 2. Install `silksong_modding-BepInExPack_Silksong` 1.0.3 (BepInEx 5.4.23.4). The older
    `BepInEx-BepInExPack_Silksong` listing is deprecated.
-3. Start modded once so BepInEx creates its folders.
+3. Start the game modded once, so BepInEx creates its folders.
 
 The profile lives at:
 
@@ -22,37 +24,104 @@ The profile lives at:
 dotnet build mod/ReelbugFishing.sln
 ```
 
-The build references `BepInEx.dll` and `0Harmony.dll` from the profile's `BepInEx\core` and the game's
-assemblies from the install (never copied or committed). After building it copies `ReelbugFishing*.dll`
-to the profile's `BepInEx\plugins\ReelbugFishing\`. Override the paths if yours differ:
+The build references `BepInEx.dll` and `0Harmony.dll` from the profile's `BepInEx\core`, and the game's
+assemblies from the install. It never copies or commits them. After building, it copies `ReelbugFishing*.dll`
+to the profile's `BepInEx\plugins\ReelbugFishing\`. The defaults are in `mod/Directory.Build.props`.
+Override the paths if yours differ:
 
 ```
 dotnet build mod/ReelbugFishing.sln -p:SilksongDir="D:\...\Hollow Knight Silksong" -p:ProfileDir="C:\...\profiles\ReelbugFishing"
 ```
 
-Then use "Start modded" in the mod manager. The plugin logs to `<profile>\BepInEx\LogOutput.log`.
+Then use "Start modded" in the mod manager. While the game runs it locks the DLL: the copy step
+warns and the game keeps the old version until it restarts.
+
+The plugin logs to `<profile>\BepInEx\LogOutput.log`. Look for `Fishing mode on/off: <cause>` and
+`Fishing panel: ...` lines.
+
+## Using it
+
+- Open the map and zoom in. Press **F** (`ToggleKey`) to turn fishing mode on or off. With
+  `AddToSuperCycle` on, the map's pin-cycle button also steps through it: None, then Fishing, then Pins
+  and key. On keyboard that button is the Needolin key (D by default), not S.
+- Fishing mode hides the map pins and puts a marker on each spot where something bites: water, lava,
+  and a small Lifeblood badge where the Lifeblood lure changes the catch. A dull marker means
+  nothing new is left to catch there.
+- Move the cursor onto a marker to open its panel. It shows the area name, the chance that the next
+  catch is a new species, whether the spot runs out, and one section per lure with each fish's chance.
+- Back, the map key or zooming out leaves fishing mode. Your previous pin state comes back, and the game
+  never saves "Fishing" as your pin state.
+- The mod never writes your save. It reads caught species, owned lures and world state from the
+  running game.
+
+## Configuration
+
+`<profile>\BepInEx\config\launchspark.reelbugfishing.cfg`:
+
+| Section | Key | Default | Effect |
+| --- | --- | --- | --- |
+| General | `Enabled` | true | Turn the fishing mode on or off. |
+| General | `ToggleKey` | F | Keyboard key that toggles fishing mode in the zoomed-in map. |
+| General | `AddToSuperCycle` | true | Add Fishing to the map's pin cycle. |
+| General | `ShowUnreachableSpots` | false | Developer view: show confirmed unreachable spots as dull markers with an English note. |
+| Testing | `TestIgnoreCaught` | false | Treat every species as uncaught (testing only; the save is not changed). |
+| Testing | `DebugCommands` | false | Developer test channel (see `CLAUDE.md`). While on, the game runs and reads input in the background. |
+
+## After a game patch: re-export the data
+
+The plugin embeds `mod/ReelbugFishing/Resources/snapshot.json`. Rebuild it from the patched install.
+Run these from the repo root in Git Bash. `$GAME` is the install folder and `$AA` is its addressables folder:
+
+```bash
+GAME="D:/SteamLibrary/steamapps/common/Hollow Knight Silksong"
+AA="$GAME/Hollow Knight Silksong_Data/StreamingAssets/aa/StandaloneWindows64"
+PY=./gamecode/.venv/Scripts/python
+
+# 1. Scan every scene for reelbug sources
+$PY -I tools/scan_scenes.py "$AA/scenes_scenes_scenes" "$AA/dataassets_assets_assets/dataassets/reelbuggroups.bundle" gamecode/scan
+# 2. Extract groups, reelbugs, species and sources
+$PY -I tools/extract_reelbug_data.py "$GAME/Hollow Knight Silksong_Data" gamecode/scan/sources.json data/reelbug_data.json
+# 3. Check the invariants
+$PY -I tools/check_data.py data/reelbug_data.json
+# 4. Export the mod snapshot
+$PY -I tools/export_mod_snapshot.py data/reelbug_data.json mod/ReelbugFishing/Resources/snapshot.json
+# 5. Export the golden odds for the C# tests (slow: 1,000,000 Lifeblood simulations per group)
+$PY -I tools/export_golden.py data/reelbug_data.json mod/ReelbugFishing.Core.Tests/golden.json
+# 6. Test and rebuild
+dotnet test mod/ReelbugFishing.Core.Tests
+dotnet build mod/ReelbugFishing.sln
+```
+
+If `check_data.py` fails because an unreachable entry now points at another object, the patch moved
+or renamed that spot. Find its new key in `data/reelbug_data.json`, fix the entry in
+`data/unreachable_spots.json`, and run steps 2 to 6 again.
+
+If the running game's catch tables no longer match the snapshot, the panel shows a "!". The log then
+has a warning naming the Unity version or the group that changed. That means it is time to re-export.
+
+## Unreachable fishing spots
+
+`data/unreachable_spots.json` is the hand-kept list. Only the player confirms entries, after checking
+them in game. `suspected` entries stay in the pools and on the map. The first seven generic-Lava entries
+are all still suspected. To list more candidates:
+
+```bash
+./gamecode/.venv/Scripts/python -I tools/unreachable_candidates.py data/reelbug_data.json
+```
+
+After editing the list, run steps 2 to 6 above. Extraction and checking reject unknown keys, changed
+scene or object identities, duplicate keys and invalid records. All 263 castable spots stay in the
+snapshot, and confirmed entries carry a reason and a note. `pool_odds.py` leaves confirmed entries out
+by default, and `--include-unreachable` puts them back in. The map hides them unless
+`ShowUnreachableSpots` is on.
 
 ## Notes
 
 - Target framework: `netstandard2.1` (loads under BepInEx 5 on the game's Unity 6 Mono runtime).
-- The game ships `Newtonsoft.Json.dll` 13.0.0.0; the odds library compiles against Newtonsoft.Json 13 and
-  uses the game's copy at runtime.
-
-## Unreachable fishing spots
-
-`data/unreachable_spots.json` is the hand-kept list. Only the player confirms entries after checking
-them in game; `suspected` entries remain available. The initial seven generic-Lava entries are all
-suspected. List additional candidates with:
-
-```powershell
-./gamecode/.venv/Scripts/python -I tools/unreachable_candidates.py data/reelbug_data.json
-```
-
-After editing the list, re-run extraction, `tools/check_data.py`, and `tools/export_mod_snapshot.py`.
-Extraction and checking reject unknown keys, changed scene/object identities, duplicate keys and
-invalid records. All 263 castable spots remain in the snapshot; confirmed entries carry a reason and
-note. `pool_odds.py` excludes them by default; `--include-unreachable` includes them for inspection.
-
-Core now exposes `Spot.IsReachable` and the panel's developer note. `General.ShowUnreachableSpots`
-defaults to false. Drawing the markers and connecting that setting to their visibility is the next
-implementation task (Task 11); this data change does not add map markers yet.
+- The game ships `Newtonsoft.Json.dll` 13.0.0.0. The odds library compiles against Newtonsoft.Json 13
+  and uses the game's copy at runtime.
+- The panel shows only the game's own localised names, sprites and numbers, so it follows the game's
+  language.
+- Known gaps: markers for the Bay isles and the open sea fall in undrawn parts of the map. Four rooms
+  (`Bay_Open_Sea`, `Bay_Treasure_Island`, `Bay_Pirate_Intro`, `Room_Caravan_Spa`) have no map piece
+  and get no marker.
