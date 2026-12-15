@@ -21,8 +21,8 @@
 - Panel numbers equal `tools/pool_odds.py`: exact for the Linecaster (Basic) and Lava lures (to 1e-9), within 0.5 percentage points for the Lifeblood lure.
 - Python is run as `./gamecode/.venv/Scripts/python -I ...` from the repo root (Git Bash). Print only ASCII (the console is cp1252).
 - Config keys: `ToggleKey` (default `F`), `AddToSuperCycle` (default `true`), `Enabled` (default `true`), `ShowUnreachableSpots` (default `false`, added in Task 10b).
-- Stale-data footer text, verbatim: `Fishing data may be out of date: re-run the extractor`.
-- "No Reelbugs" panel text, verbatim: `Nothing bites here`.
+- **No new player-facing text** (player's rule, 2026-12-15). Everything the player sees is the game's own localised text (species, item, lure and area names, the map's key-prompt strings), a number or percentage, or a game sprite. Core view models carry data (ids, flags, numbers), never display sentences. Developer-only text stays in English: BepInEx log lines, config descriptions, and the unreachable note shown only with `ShowUnreachableSpots` on.
+- Stale data: a warning sprite in the panel footer; the log line, verbatim: `Fishing data may be out of date: re-run the extractor`, followed by the details.
 - Commit messages end with `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`.
 
 ## Review Focus
@@ -31,8 +31,9 @@
 2. **A spot whose group is the map-zone fallback, or whose effective group is missing from `groups`**: the panel must use the zone default, and a missing group must give "no data" rather than a crash. Test: `PanelModelTests.MissingGroupGivesNoDataPanel` (Task 8).
 3. **Zero-weight entries under a lure filter** (Chask in Lava Fields Right/Mid, Bay groups with Linecaster): a weight-0 species must show as 0% and must not count as "catchable" for the dull rule, while its slack lands on the last sorted entry. Test: `OddsEngineTests.LavaFieldsRightChaskIsZero` and `CatchStatusTests.ZeroWeightSpeciesDoesNotKeepMarkerLit` (Tasks 6, 7).
 4. **Player state not available** (`PlayerData.instance` or `SceneData.instance` null, e.g. map opened during a scene transition): fishing mode must not enter, and must log once instead of throwing every frame. Test: `GameStateReader.ReadProgress` returns `null` (Task 9) and `FishingMode.TryEnter` returns false with one log line; checked in Task 10's in-game checklist.
-5. **Lifeblood odds when the Lifeblood precompute is still running** (background thread at load): the panel must show the Basic table and a "calculating" note, never a half-filled table or an exception. Test: `OddsEngineTests.LifebloodNotReadyReturnsNull` (Task 6).
+5. **Lifeblood odds when the Lifeblood precompute is still running** (background thread at load): the panel must show the Basic table and a calculating indicator (a sprite, not a word), never a half-filled table or an exception. Test: `OddsEngineTests.LifebloodNotReadyReturnsNull` (Task 6).
 6. **Unreachable-list drift after a re-scan**: spot keys are `scene#index` in scan order, so a game patch can shift an index and make an entry hide a different, fishable spot. An entry whose `scene` + `go` no longer match its key must fail `check_data.py`, never silently hide a spot. Test: `check_data.py` (Task 10b).
+7. **English text reaching the player**: any hard-coded string in a panel, marker or prompt is a translation the player has to maintain. Core view models must expose no display text, and the plugin may set a `TMP_Text` only from a game lookup (localised name, existing prompt string) or a formatted number. Test: `PanelModelTests.ModelHasNoDisplayText` (Task 8b); review every `.text =` in `mod/ReelbugFishing/Fishing/`; Task 13's language check.
 
 ---
 
@@ -52,7 +53,7 @@ mod/
     GroupState.cs                  roll distribution, float32 x1.4f state, one roll
     OddsEngine.cs                  fresh first-catch odds per group/lure, one-off mixing, rolls per catch
     CatchStatus.cs                 PlayerProgress, P(new), dull rule, lure badge
-    PanelModel.cs                  rows, sections, footers, stock line (UI-free)
+    PanelModel.cs                  rows, sections, stock and flags; data only, no display text (UI-free)
     SuperCycle.cs                  S-cycle decision
     StaleCheck.cs                  snapshot-vs-live group comparison
   ReelbugFishing.Core.Tests/       net8.0 xUnit
@@ -538,6 +539,50 @@ git commit -m "Add panel model, S-cycle decision and stale-data comparison"
 
 ---
 
+### Task 8b: Panel model without display text
+
+Added after Task 8 was built, for the "no new player-facing text" rule. Task 8's `PanelModel` returns English sentences: the title, stock line, footer lines, "Junk" and the condition labels. This task makes it return data the plugin draws as game strings, sprites and numbers.
+
+**Files:**
+- Modify: `mod/ReelbugFishing.Core/PanelModel.cs`, `mod/ReelbugFishing.Core.Tests/PanelModelTests.cs`
+
+**Interfaces:**
+- Remove: `PanelModel.Title`, `StockLine`, `Footer`, `NothingBitesText`, `NoLifebloodText`, `LifebloodOneOffText`, `FormatStock`, `TitleCase`; `PanelSection.ConditionLabel`; `PanelRow.Name`.
+- `PanelModel` gains:
+  - `string MapZone` (the plugin looks up the localised area name);
+  - `string Group` (for the log only, never displayed);
+  - `bool NeverDepletes` and `int? BitesPerRest`, from `static (bool Never, int? Bites) PanelModel.Stock(float? poolWidth)` with the same rule as the old `FormatStock` (`null` poolWidth → `(false, null)`);
+  - `bool Stale` (`Build` takes `bool stale` in place of `string staleWarning`).
+  - It keeps `PNew`, `Sections`, `NothingBites` and `NoData`.
+- `PanelSection` gains `bool ConditionUnknown`: true for the sections of a variant pair whose live state is unknown, drawn with a `?` sprite. Attached variants (the Plasmidia section) set it false, because the plugin passes them only while live.
+- `PanelRow`: `ReelbugId` is the only name source; the plugin maps it to `Collectible` and the game's display name and icon. A `Junk` row gets `IReadOnlyList<string> ReelbugIds`, its outcomes ordered by probability descending, so the plugin can pick an icon.
+- Dropped outright, with no flag: the "no Lifeblood fish" footer (the missing Lifeblood section says it) and the "Lifeblood ignores the one-off" footer (the one-off row only appears under Basic/Lava). `RollsPerCatch` stays on the section; the plugin draws it as `×N.N`.
+
+- [ ] **Step 1: Rewrite the string assertions as field assertions**, and add one test:
+  - `LargePoolNeverDepletes` → `NeverDepletes`; `SmallPoolStock` → `BitesPerRest == 6`, `null`, `2`;
+  - `NothingBitesPanel` → `NothingBites` and no sections;
+  - `LifebloodSectionHasRollsPerCatchAndFooter` → `RollsPerCatch` set only;
+  - the two dropped-footer tests become `NoLifebloodFishMeansNoLifebloodSection` and `LifebloodSectionHasNoOneOffRow`;
+  - `UnknownVariantPairGivesLabelledSections` → every section `ConditionUnknown`; the attached-variant test → `ConditionUnknown == false`;
+  - `StaleWarningIsLastFooterLine` → `Stale`;
+  - `TitleUsesZoneAndGroup` → `MapZone` and `Group`;
+  - new `ModelHasNoDisplayText`: by reflection, the public string fields and properties of `PanelModel`, `PanelSection` and `PanelRow` are exactly `MapZone`, `Group` and `ReelbugId`, and `PanelModel` declares no public string constants.
+
+- [ ] **Step 2: Run to see them fail.** `dotnet test mod/ReelbugFishing.Core.Tests --filter PanelModelTests` → compile errors.
+
+- [ ] **Step 3: Implement.** The odds, row order and sums stay as they are. `RowsSumToOneForEverySpotAndLure` and the order tests must pass unchanged apart from `Name`.
+
+- [ ] **Step 4: Run all Core tests.** `dotnet test mod/ReelbugFishing.Core.Tests` → all PASS. Also update Task 9's `StaleDataMonitor` if it has been built (`Warning` becomes `bool Stale`; the log line is unchanged).
+
+- [ ] **Step 5: Commit**
+
+```bash
+git add mod/ReelbugFishing.Core mod/ReelbugFishing.Core.Tests mod/ReelbugFishing/Game/StaleDataMonitor.cs
+git commit -m "Return data instead of display text from the panel model"
+```
+
+---
+
 ### Task 9: Plugin wiring: data, game-state readers, stale monitor
 
 **Files:**
@@ -555,7 +600,7 @@ git commit -m "Add panel model, S-cycle decision and stale-data comparison"
   - `static class MapGeometry`:
     - `static bool TryGetMapPosition(GameMap map, Spot spot, out Vector2 local)`: `GameMap.GetSceneInfo(string sceneName, MapZone mapZone, out GameMapScene, out GameObject, out Vector2)` then `GameMap.GetMapPosition(Vector2 positionInScene, GameMapScene, GameObject, Vector2 scenePos, Vector2 sceneSize)`, both private, via cached `AccessTools.Method` delegates; `positionInScene` = `spot.Anchor`, `sceneSize` = `spot.SceneSize`, `mapZone` parsed from `spot.MapZone`. Returns false when the result is `(-1000, -1000)` or the scene object is null.
     - `static bool IsSceneMapped(GameMap map, string sceneName)`: the `GameMapScene` with that name (case-insensitive, cached per map instance) has `IsMapped`; if none is found, fall back to `PlayerData.instance` map-zone unlock for `spot.MapZone` (`GameMap` `unlockedMapZones` or the zone's `PlayerData` "has map" bool, whichever the decompiled `GameMap` uses).
-  - `StaleDataMonitor`: `static string Warning` (null or the verbatim footer text); `static void Check()` runs on map open: `Resources.FindObjectsOfTypeAll<ReelbugGroup>()`, read each one's private `reelbugGroup` array (`Reelbug` and the probability field of `Probability.ProbabilityBase<Reelbug>`, via `AccessTools`), compare with `StaleCheck.Compare` for groups present in the snapshot; also `StaleCheck.VersionDiffers(meta, Application.unityVersion, null)`. Log each difference once at Warning level.
+  - `StaleDataMonitor`: `static bool Stale` (Task 8b; built first as `static string Warning`, null or `StaleCheck.Warning`, which Task 8b turns into the flag); `static void Check()` runs on map open: `Resources.FindObjectsOfTypeAll<ReelbugGroup>()`, read each one's private `reelbugGroup` array (`Reelbug` and the probability field of `Probability.ProbabilityBase<Reelbug>`, via `AccessTools`), compare with `StaleCheck.Compare` for groups present in the snapshot; also `StaleCheck.VersionDiffers(meta, Application.unityVersion, null)`. Log each difference once at Warning level.
 
 - [ ] **Step 1: Implement** the files above and a temporary diagnostic: on `InventoryMapManager.ZoomIn` postfix, log `progress: <caught>/60 caught, lures <list>`, the number of spots with `TryGetMapPosition` true and `IsSceneMapped` true, `IsVariantLive` for the 4 variant spots, and `StaleDataMonitor.Warning`.
 
@@ -581,6 +626,7 @@ git commit -m "Read player progress, map positions and stale data in the plugin"
 
 **Interfaces:**
 - Consumes: `SuperCycle.Decide`, `GameStateReader.ReadProgress`, `PluginConfig`.
+- Produces, in `MapPatches`, the S key prompt: a postfix on `InventoryMapManager.UpdateKeyPromptState`. When the next press would enter fishing mode (`SuperCycle.Decide` gives `EnterFishing`), it hides `keyText` and shows the water marker sprite in its place, with no new word. Otherwise it restores `keyText`, which keeps the game's own localised label. In fishing mode the next state is PinsAndKey, so the game's `keyShowText` is already right.
 - Produces: `class FishingMode : MonoBehaviour` (one instance, attached to the plugin object):
   - `static FishingMode Instance`; `bool Active`; `PlayerProgress Progress` (refreshed on enter); `event Action Entered, Exited`.
   - `bool TryEnter()`: only when the map is zoomed (`InventoryMapManager` private `isZoomed` true, `zoomRoutine` null), the marker-placement menu is closed, and `ReadProgress()` is non-null. Hides pins by calling the private `MapPin.ApplyState(PinVisibilityStates.None)` on every pin in the private static `MapPin._activePins`, without touching the persisted value.
@@ -600,6 +646,7 @@ git commit -m "Read player progress, map positions and stale data in the plugin"
   - F in the zoomed map enters; F again leaves and the previous pin state is back.
   - S cycle: PinsAndKey → Pins → None → Fishing → PinsAndKey; quitting to menu while in Fishing and reopening the map shows a game state (check `MapPinVisibilityState` never reads 3 by logging it on exit).
   - With `AddToSuperCycle = false`, S cycles the three game states only.
+  - The S prompt shows the water marker sprite, not a word, when the next press enters fishing mode, and the game's own labels at every other step.
   - Back leaves fishing mode without closing the inventory or zooming out.
   - Zooming out, switching pane, closing the inventory each end fishing mode.
   - F does nothing on the zoomed-out map, during the zoom animation, and while the marker menu is open.
@@ -651,7 +698,7 @@ Evidence so far (not yet confirmed in game):
   - as before, 263 castable spots. It also prints the reachable count.
 - `pool_odds.py`: sources with `unreachable` are skipped when building pools, so a pool with no reachable source for a lure's body is not ranked. `--include-unreachable` restores the old behaviour.
 - Snapshot: each spot gains `"unreachable": {"reason", "note"}` or `null`, and the snapshot still holds 263 spots. Core: `class Unreachable { string Reason, Note; }`, `Spot.Unreachable`, `bool Spot.IsReachable => Unreachable == null`.
-- `PanelModel.Build`: when any spot passed in is unreachable, the first footer line is `Can't fish here: <note, or reason if no note>`. Sections are still built.
+- `PanelModel` gains `Unreachable Unreachable`: the first unreachable spot's entry, else `null`. Sections are still built. The plugin shows its English note (or reason) only because the spot is visible only with `ShowUnreachableSpots` on, which is a developer view; it is the one untranslated text allowed in the panel.
 - `PluginConfig.ShowUnreachableSpots` (`bool`, default `false`, section `General`). Task 11 reads it.
 
 - [ ] **Step 1: Write `tools/unreachable_candidates.py <reelbug_data.json>`.** It prints one row per castable spot that matches a rule, showing key, scene, go, kind, zone, group and the rules it matched:
@@ -666,9 +713,9 @@ Evidence so far (not yet confirmed in game):
   - `check_data.py`: the checks above, plus a temporary fixture entry with a wrong `go`, to see the drift check fire. Remove the fixture after.
   - `test_pool_odds.py`: `test_unreachable_source_is_not_pooled`, a synthetic data dict where a group's only source is unreachable, so it is absent from the rows. `--include-unreachable` brings it back.
   - `SnapshotTests.UnreachableSpotsCarryReason`: every spot with `Unreachable` has a non-empty `Reason`, and the snapshot still has 263 spots.
-  - `PanelModelTests.UnreachableFooterComesFirst`.
+  - `PanelModelTests.UnreachableSpotSetsUnreachable`. Extend `ModelHasNoDisplayText` (Task 8b) to allow the `Unreachable` object, which holds developer text.
 
-- [ ] **Step 3: Run them to see them fail.** pytest, `check_data.py`, `dotnet test --filter "UnreachableSpotsCarryReason|UnreachableFooterComesFirst"`.
+- [ ] **Step 3: Run them to see them fail.** pytest, `check_data.py`, `dotnet test --filter "UnreachableSpotsCarryReason|UnreachableSpotSetsUnreachable"`.
 
 - [ ] **Step 4: Fill the list (player-run).** Go through the Step 1 candidates in game, or by inspecting the scene with UnityExplorer. Record each as `confirmed` with a reason, note and evidence; anything unclear stays `suspected`. If the player can't check yet, commit the 7 generic-`Lava` spots as `suspected` and let Task 11's in-game check settle them: the markers make that easy.
 
@@ -764,16 +811,27 @@ git commit -m "Add the fishing cursor with lock-on"
 **Interfaces:**
 - Consumes: `FishingCursor.LockChanged`, `PanelModel.Build`, `GameStateReader`, `StaleDataMonitor.Warning`, `GameUi`, `CollectableItemManager.GetItemByName(collectible)` with `GetDisplayName(CollectableItem.ReadSource.Inventory)` and `GetIcon(CollectableItem.ReadSource.Inventory)`.
 - Produces: `class FishingPanel : MonoBehaviour` created on `Entered`, destroyed on `Exited`:
-  - Shown while `LockedMarker` is non-null; content from `PanelModel.Build(marker.Spots, Plugin.Odds, FishingMode.Instance.Progress, StaleDataMonitor.Warning)`; rebuilt on lock change and once per second while a Lifeblood section is `Calculating`.
-  - Layout as the spec's sketch: header (title, water/lava icon), subheader `New species: NN%` and the stock line, one row per `PanelRow` (icon, localised name, `NN.N%`, `NEW` for uncaught species, a tick and dimmed for caught), `Junk` row, `★ One-time: <item name> NN%`, a divider per section with the lure name and, for an unowned lure, the section greyed; condition labels above sections; footer lines.
+  - Shown while `LockedMarker` is non-null; content from `PanelModel.Build(marker.Spots, Plugin.Odds, FishingMode.Instance.Progress, StaleDataMonitor.Stale)`; rebuilt on lock change and once per second while a Lifeblood section is `Calculating`. Logs `Group` and the spot keys on each lock.
+  - Layout as the spec's sketch. **No hard-coded words** (Review Focus 7): every `TMP_Text` gets a game lookup or a formatted number. Sprites come from `GameUi`.
+    - Header: the localised area name for `MapZone`, and the water/lava icon. If the game has no name for the zone, the icon alone.
+    - Subheader: a "new" sprite + `NN%` (P(new)); a bench sprite + `∞` (`NeverDepletes`) or `~N` (`BitesPerRest`), or nothing when both are unset. Check that the game font has `∞`; if not, use a sprite.
+    - Section divider: the lure's icon, plus the lure's localised item name if the game has one; the section greyed for an unowned lure; `×N.N` for `RollsPerCatch`; an animated sprite or dots while `Calculating`; a `?` sprite when `ConditionUnknown`.
+    - Species rows: the icon, localised name, `NN.N%`, a "new" sprite for uncaught, a tick sprite and dimmed for caught.
+    - Junk row: the icon of `ReelbugIds[0]` (or the first one with an icon) + `NN.N%`, no label.
+    - One-off row: a star sprite, the item's localised name, `NN%`.
+    - A row whose reelbug has no localised name (the Plasmidia boss catch) uses a game name for it if one exists (e.g. its Journal entry), else icon only.
+    - `NothingBites`: header, `0%`, no rows. `NoData`: the same plus the warning sprite.
+    - `Stale`: a warning sprite in the footer.
+    - `Unreachable` (only seen with `ShowUnreachableSpots` on): its English note, the one allowed exception.
   - Art: frame, divider and fonts from the Hunter's Journal (`GameUi` constants found with UnityExplorer under the inventory's journal pane), TextMeshPro text. Placed beside the cursor on the side with more room, clamped inside the map view; never covers the cursor. To place it on screen, convert the cursor's map position through the `Map Camera` viewport, then onto the `Game Map Quad` as seen by the HUD camera. The panel's alpha follows the `NestedFadeGroupBase.AlphaTotal` on `Game Map Quads`, so it fades with the map.
-  - The `Title`'s zone part is replaced by the localised map-zone name if the game exposes one by `MapZone` (search `gamecode/decompiled` for the area-title lookup used by the map); otherwise keep the model's title.
+  - The localised map-zone name: search `gamecode/decompiled` for the area-title lookup the map uses by `MapZone`. Never fall back to the English group name or a title-cased `MapZone`.
+  - Lure names and icons: the lure items' own `CollectableItem`/tool data, looked up the same way as species.
 
 - [ ] **Step 1: Implement.**
 
 - [ ] **Step 2: Build.** Succeeds.
 
-- [ ] **Step 3: In-game checklist (player-run).** For 3 spots (one Bay Kelp water spot, one lava spot, one one-off spot) the panel percentages equal `pool_odds.py data/reelbug_data.json --save <copy of user1.dat> --oneoffs pending` for that pool (Basic/Lava to 0.1 pp as displayed, Lifeblood within 0.5 pp). Rows sum to 100%. Species names follow the game language (switch language once to check). The panel looks like inventory UI, not a debug window.
+- [ ] **Step 3: In-game checklist (player-run).** For 3 spots (one Bay Kelp water spot, one lava spot, one one-off spot) the panel percentages equal `pool_odds.py data/reelbug_data.json --save <copy of user1.dat> --oneoffs pending` for that pool (Basic/Lava to 0.1 pp as displayed, Lifeblood within 0.5 pp). Rows sum to 100%. The panel looks like inventory UI, not a debug window. **Language check:** switch the game to another language. Species, item, lure and area names follow it, and no English word remains in the panel, the markers or the S prompt (with `ShowUnreachableSpots` off).
 
 - [ ] **Step 4: Commit**
 
@@ -793,7 +851,7 @@ git commit -m "Add the Journal-style fishing panel"
 
 - [ ] **Step 2: Full test run.** `./gamecode/.venv/Scripts/python -m pytest tools/tests -q` and `dotnet test mod/ReelbugFishing.Core.Tests` → all PASS; `check_data.py` → OK.
 
-- [ ] **Step 3: Full in-game checklist (player-run)**, the spec's Testing list in one session: F and S enter/leave; S cycle normal states unchanged and the saved state never Fishing; markers line up in Bay, Shellwood, Greymoor, Peak and a lava area; lock-on; panel numbers match `pool_odds.py` for a few spots; fully caught pools dull; marker placement works with fishing mode off.
+- [ ] **Step 3: Full in-game checklist (player-run)**, the spec's Testing list in one session: F and S enter/leave; S cycle normal states unchanged and the saved state never Fishing; markers line up in Bay, Shellwood, Greymoor, Peak and a lava area; lock-on; panel numbers match `pool_odds.py` for a few spots; fully caught pools dull; marker placement works with fishing mode off; in another game language, no English word in the panel, markers or S prompt.
 
 - [ ] **Step 4: Commit**
 
@@ -806,7 +864,7 @@ git commit -m "Document building, deploying and re-exporting the fishing mod"
 
 ## Future work (not in this plan)
 
-Specified in the spec's [Future](../specs/2026-12-15-map-fishing-mode-design.md#future-keep-the-seams) section. Don't build these here, but don't close the seams they need:
+Specified in the spec's [Future](../specs/2026-12-15-map-fishing-mode-design.md#future-keep-the-seams) section. Don't build these here, but don't close the seams they need. The no-new-text rule applies to them too: in-game views use game strings, sprites and numbers.
 
 - **Species lookup** ("pick a fish, see where to go"): reuses `OddsEngine`, `PlayerProgress`, the variant rules and the unreachable list. Python first: `pool_odds.py --species <name>`.
 - **Speedrun routing with luck-aware decisions**: routes for categories that need reelbugs (for example all bosses and max%), where a lucky catch can mean leaving a pool early or switching route. It needs `GroupState` to keep exposing the ×1.4 state, spot keys and scene names to stay stable, the unreachable list to stay authoritative, and the planned per-catch hook (the HUD's `ReelbugGroup.GetReelbug` postfix).

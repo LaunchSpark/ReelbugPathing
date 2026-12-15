@@ -91,6 +91,14 @@ build a data-source seam now, plus a **stale-data check** that covers most of ap
   already caught.
 - The panel and marker look borrow from the **Hunter's Journal** and the existing map markers.
 - A **live top-of-screen HUD** while fishing is wanted eventually. Keep the parts it needs reusable.
+- **As little new player-facing text as possible** *(added 2026-12-15)*, so nothing needs translating.
+  - Everything the player reads is the game's own localised text, a number or percentage, or a game
+    sprite. That covers species, item, lure and area names and the map's existing key-prompt strings.
+    The mod adds no words of its own to the panel, markers or prompts.
+  - Developer-only text stays in English and is not translated: BepInEx log lines, config descriptions,
+    and the unreachable-spot note shown only while `ShowUnreachableSpots` is on.
+  - Where the old design had a sentence, it becomes an icon, a number or nothing. The details are under
+    Design.
 
 ## Design
 
@@ -103,6 +111,11 @@ build a data-source seam now, plus a **stale-data check** that covers most of ap
 - **S/Super cycle:** patch the cycle so that from `None` the next state is Fishing (entering fishing
   mode), and from Fishing the next is `PinsAndKey` (leaving it). Fishing is **not** written to the
   persisted `MapPinVisibilityState`; the saved value stays one of the game's three states.
+- **The S key prompt** shows the label of the state the next press gives, using the game's own
+  localised strings (`keyShowText`, `keyHideText`, `pinHideText` in
+  `InventoryMapManager.UpdateKeyPromptState`). When the next press enters fishing mode, the prompt shows
+  the water marker sprite in place of the label, not a new word. In fishing mode the next state is
+  PinsAndKey, so the game's own label is already right.
 - While in fishing mode, normal map pins are hidden, as in the `None` state, and the game's marker
   placement menu cannot be opened. Fishing mode also ends when the map zooms out, the pane changes or
   the inventory closes.
@@ -153,10 +166,13 @@ build a data-source seam now, plus a **stale-data check** that covers most of ap
       that water does not exist in the current save.
     - The builder decodes the switching logic with `tools/fsm_dump.py` and `tools/find_fsms.py` and reads
       the deciding `PlayerData` or `SceneData` value at runtime.
-    - Where the condition can't be determined, show **both** variants' tables, each under a condition
-      line (for example "Before Plasmidia is defeated: Plasmidia 100%" and "After: …").
+    - Where the condition can't be determined, show **both** variants' tables, each marked with a `?`
+      sprite instead of a condition sentence. (Task 3 of the plan decoded every condition, so this is
+      a fallback only.)
+    - An attached variant (the `bay_cave_10` Plasmidia section) is passed to the panel only while it is
+      live, so it needs no label either.
   - **Spots that never bite** (`belltown_room_spare`, `mosstown_02c` use the "No Reelbugs" group) get a
-    dull marker. Their panel says "Nothing bites here".
+    dull marker. Their panel shows the header, `0%` and no rows.
   - **Unreachable spots** *(added 2026-12-15)*: the code allows a cast at some spots that can't actually
     be fished, such as a lava volume with no visible surface, water with nowhere to stand, or water that
     only exists during a fight.
@@ -166,6 +182,8 @@ build a data-source seam now, plus a **stale-data check** that covers most of ap
       checking only.
     - Excluded spots stay in the data with a flag, and get no marker unless the `ShowUnreachableSpots`
       config is on. `pool_odds.py` skips them too.
+    - With `ShowUnreachableSpots` on, the panel shows the entry's English note. This is a developer
+      view, so its text is not translated.
     - The strongest lead: the 7 lava spots that roll the generic `Lava` group. They match the lava spots
       SilkFishing, another reelbug mod, removed as "obstructed or encounter-specific".
 - **Marker anchor** *(my call)*: the world-space centre of the source's `BoxCollider2D`, meaning
@@ -200,21 +218,23 @@ build a data-source seam now, plus a **stale-data check** that covers most of ap
 Styled after the Hunter's Journal (frame, header and body fonts, divider art), compact, and placed next
 to the cursor without covering it:
 
+The only words in it are game strings (area, species and item names). Everything else is a sprite or a
+number. `[x]` marks a game sprite:
+
 ```
 ┌──────────────────────────────────────┐
-│  SHELLWOOD — Shellwood Low      [≈]  │  area · pool        (water / lava icon)
-│  New species: 70%   ·  never depletes│  P(new) with best owned lure · bite stock
-├──────────────────────────────────────┤
-│ ◇ Pondpollo        37.0%   NEW       │  species icon · name · per-catch % · status
-│ ◇ Mandara          18.5%   NEW       │
-│ ◆ Scutter           7.4%   NEW       │
-│ ◆ Splinterswim      7.4%   NEW       │
-│ ✓ Squarb ...       ...               │  caught species dimmed with a tick
-│   Junk             29.6%             │  junk, rosaries and items rolled into one line
-│ ★ One-time: Rosary Necklace 35%      │  only at the 11 one-off spots, until it is rolled
-├──────────────────────────────────────┤
-│ Lifeblood Lure: no plasmified fish   │  per-lure note; for Lifeblood tables:
-│                                      │  "≈4 rolls per catch (0.5 s each + wait)"
+│  Shellwood                     [≈]   │  game's localised area name · water/lava icon
+│  [new] 70%          [bench] ∞        │  P(new) with best owned lure · bite stock (∞ or ~N)
+├────────────[Linecaster]──────────────┤  lure icon divider; greyed if the lure isn't owned
+│ [icon] Pondpollo     37.0%  [new]    │  species icon · game name · per-catch % · uncaught
+│ [icon] Mandara       18.5%  [new]    │
+│ [icon] Scutter        7.4%  [new]    │
+│ [icon] Squarb         7.4%  [✓]      │  caught species dimmed, tick sprite
+│ [junk]               29.6%           │  junk, rosaries and items in one row, no label
+│ [★] Rosary Necklace  20.2%           │  one-off item by its game name, until it is rolled
+├──────────[Lifeblood] ×4.2────────────┤  Lifeblood section; ×N.N = rolls per catch
+│ ...                                  │
+│                               [!]    │  stale-data sprite (the details go to the log)
 └──────────────────────────────────────┘
 ```
 
@@ -225,24 +245,36 @@ the column always sums to 100%. A fish that is 40% of catches next to 60% junk s
   - The main table is the Linecaster (Basic) lure's odds.
   - If the pool has Lifeblood fish, a second section lists them with their Lifeblood-lure odds, greyed
     if the Lifeblood Lure is not owned.
-  - A pool with no Lifeblood fish says so in the footer.
-  - A Lifeblood table shows **per-catch** odds; junk never lands, because it is re-rolled. It adds an
-    "≈N rolls per catch" line: the mean rolls per catch from the engine. Each extra roll costs a 0.5 s
-    retry plus a new wait.
+  - A pool with no Lifeblood fish has no Lifeblood section. That absence is the whole message; there is
+    no footer sentence.
+  - A Lifeblood table shows **per-catch** odds; junk never lands, because it is re-rolled. Its divider
+    shows `×N.N`, the mean rolls per catch from the engine. Each extra roll costs a 0.5 s retry plus a
+    new wait.
+  - The one-off row appears only in the Linecaster section. The Lifeblood Lure ignores the one-off, and
+    the row's absence there shows that, so there is no footer sentence.
 - **Lava spots:** the Lava lure table, greyed if the lure is not owned.
 - **Alternate-state spots:** show the live variant's table. If it can't be determined, show each
-  variant's table under its condition line (see Markers).
-- **"No Reelbugs" spots:** the panel says "Nothing bites here".
+  variant's table marked with a `?` sprite (see Markers).
+- **"No Reelbugs" spots:** the header, `0%` and no rows.
+- **Section dividers** carry the lure's icon from the game. The lure's localised item name may sit next
+  to it if the game has one. Lifeblood odds still being computed show an animated sprite or dots, not a
+  word.
 - **Species rows:**
-  - Uncaught species come first, highest odds first, then caught species, dimmed.
-  - Junk, currency and items are one combined line.
+  - Uncaught species come first, highest odds first, then caught species, dimmed with a tick sprite.
+    Uncaught species carry a "new" sprite from the game's UI, not the word NEW.
+  - Junk, currency and items are one combined row with a junk outcome's icon and no label.
+  - The one-off row is a star sprite, the item's localised name and its chance.
   - Names come from the game's localisation in the current language, and icons from the species'
     `CollectableItemReelbug` icon.
-- **Area name:** the localised map zone name if easy to get, otherwise the pool asset name. *Builder's
-  call.*
-- **Bite stock line:**
-  - "never depletes" for a Large Pool (pool width over 30).
-  - Otherwise "about N bites per bench rest", using `pool_odds.expected_stock`.
+  - A row whose catch has no localised name, such as the Plasmidia boss catch, uses the game's own name
+    for it where one exists (for example its Journal entry), otherwise only its icon.
+- **Area name:** the game's localised name for the map zone. If the game has none for that zone, the
+  header shows only the water or lava icon. The pool's group name is an internal English asset name and
+  is never shown; it goes to the log when the cursor locks on.
+- **Bite stock:** a bench sprite and a number.
+  - `∞` for a Large Pool (pool width over 30).
+  - Otherwise `~N`, the bites per bench rest, from `pool_odds.expected_stock`.
+  - If the game font has no `∞` glyph, use a sprite.
 
 ### Odds engine (shared, UI-free)
 
@@ -276,8 +308,7 @@ the column always sums to 100%. A fish that is 40% of catches next to 60% junk s
     scene + ID). The mod reads it to know whether the one-off is still pending. The snapshot needs the
     `PersistentBoolItem` ID for these 11 sources; extend `tools/scan_scenes.py` to record it.
   - With the Lifeblood lure the one-off is rolled, is not Lifeblood-attracted, and so is re-rolled away.
-    It is consumed without ever being landed. The Lifeblood table therefore ignores it, and the footer
-    says so.
+    It is consumed without ever being landed. The Lifeblood table therefore leaves it out.
 - **`tools/pool_odds.py` is updated to match** (a `--oneoffs pending|done` option, read from the save
   when one is given), so the reference implementation and the golden tests cover one-offs too.
 - **Alternate-state spots** use the group of whichever variant is live (see Markers). The golden tests
@@ -301,8 +332,9 @@ the column always sums to 100%. A fish that is 40% of catches next to 60% junk s
   need.
 - **Stale-data check:** whenever the game has a `ReelbugGroup` loaded
   (`Resources.FindObjectsOfTypeAll<ReelbugGroup>()`), compare its serialized entry weights and reelbug
-  names with the snapshot. On a mismatch, or if the game version differs from the snapshot's, show
-  "Fishing data may be out of date: re-run the extractor" in the panel footer and log details.
+  names with the snapshot. On a mismatch, or if the game version differs from the snapshot's, show a
+  warning sprite in the panel footer and log "Fishing data may be out of date: re-run the extractor"
+  with the details. The player-facing part is the sprite only.
 
 ### Config (BepInEx)
 
@@ -341,6 +373,8 @@ the column always sums to 100%. A fish that is 40% of catches next to 60% junk s
   - Panel numbers match `pool_odds.py` for a few spots.
   - Markers in fully caught pools are dulled.
   - Marker placement still works when fishing mode is off.
+  - With the game in another language, no English word appears in the panel, the markers or the S
+    prompt (`ShowUnreachableSpots` off).
 
 ## Future (keep the seams)
 
@@ -362,8 +396,8 @@ the column always sums to 100%. A fish that is 40% of catches next to 60% junk s
   - the expected catches to get it from a fresh state, simulated with the ×1.4 rule like
     `catches_to_first_new` with a single target.
   Best spots come first.
-- If a species needs a lure the player doesn't own, the list names that lure. If no reachable spot can
-  give a species, the list says so.
+- If a species needs a lure the player doesn't own, its row shows that lure's icon. If no reachable spot
+  can give a species, its row is greyed with a dash for the chance. No new words, as in the panel.
 - It uses the same odds engine, variant rules, one-off rules and unreachable list. Core gets
   `SpeciesLookup.SpotsFor(reelbugId, progress)`; Python comes first, as `pool_odds.py --species <name>`.
 - Once routing exists, spots are ranked by expected time including travel instead of by odds.
@@ -401,7 +435,9 @@ a lucky early catch can make it right to leave a pool early or to take a differe
    - An offline planner that compares routes by their time distribution.
    - Printable decision tables, for example "leave Bay Kelp East once you have X and Y", which need no
      mod.
-   - The in-game HUD ("stay" or "leave, next: …") for practice and route testing.
+   - The in-game HUD (stay, or leave with the next spot's area name and an arrow; sprites and game
+     strings only) for practice and route testing. The offline planner and decision tables are outside
+     the game and may be English.
 7. **Leaderboard rules**: speedrun leaderboards usually ban gameplay mods in runs. The planner and the
    decision tables are what runners would use in a run; the in-game advice is for practice. Check the
    Silksong leaderboard rules before promising more.
