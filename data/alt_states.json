@@ -1,8 +1,10 @@
 {
- "about": "Alternate-state water: sources whose existence depends on game state. Decoded from the scene FSMs with tools/find_refs.py and tools/fsm_dump.py; see docs/reelbug-mechanics.md. Condition kinds: playerDataBool {field, equals}, playerDataInt {field, op (== >= <), value}, sceneBool {scene, id, equals}, all {conditions}, not {condition}, never, unknown. A variant with attachTo and lure adds an extra section for that lure to the attached spot's panel instead of being its own marker.",
+ "about": "Alternate-state water: sources whose existence depends on game state. Each variant names its object by key plus scene and go, and x where two objects in the scene share a name; extraction and check_data reject a variant that no longer matches. Decoded from the scene FSMs with tools/find_refs.py and tools/fsm_dump.py; see docs/reelbug-mechanics.md. Condition kinds: playerDataBool {field, equals}, playerDataInt {field, op (== >= <), value}, sceneBool {scene, id, equals}, all {conditions}, not {condition}, never, unknown. A variant with attachTo and lure adds an extra section for that lure to the attached spot's panel instead of being its own marker.",
  "variants": [
   {
    "key": "Aqueduct_05#1",
+   "scene": "Aqueduct_05",
+   "go": "Surface Water Region NoFleaGames",
    "set": "aqueduct_05",
    "label": "Before the Flea Festival",
    "condition": {"kind": "not", "condition": {"kind": "all", "conditions": [
@@ -12,6 +14,8 @@
   },
   {
    "key": "Aqueduct_05_festival#0",
+   "scene": "Aqueduct_05_festival",
+   "go": "Surface Water Region NotPlaying",
    "set": "aqueduct_05",
    "label": "During the Flea Festival",
    "condition": {"kind": "all", "conditions": [
@@ -21,6 +25,8 @@
   },
   {
    "key": "Bay_Cave_10#0",
+   "scene": "Bay_Cave_10",
+   "go": "Surface Water Region Boss",
    "set": "bay_cave_10",
    "label": "Before the Plasmidia fight, the Lifeblood Lure on the left of the pool hooks Plasmidia",
    "condition": {"kind": "all", "conditions": [
@@ -32,6 +38,9 @@
   },
   {
    "key": "Bone_East_LavaChallenge#1",
+   "scene": "Bone_East_LavaChallenge",
+   "go": "Lava Box",
+   "x": 17.5,
    "set": "bone_east_lavachallenge",
    "label": "Only during the lava challenge's rising lava",
    "condition": {"kind": "never"},
