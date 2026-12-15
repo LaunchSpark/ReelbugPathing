@@ -13,8 +13,8 @@ namespace ReelbugFishing.Game
         private static readonly HashSet<string> Logged = new HashSet<string>();
         private static readonly FieldInfo EntriesField = typeof(ReelbugGroup).GetField("reelbugGroup", BindingFlags.NonPublic | BindingFlags.Instance);
 
-        /// <summary>Null, or the footer text when the data looks out of date.</summary>
-        public static string Warning { get; private set; }
+        /// <summary>True when the data looks out of date: the panel shows a warning sprite; details go to the log.</summary>
+        public static bool Stale { get; private set; }
 
         public static void Check()
         {
@@ -34,7 +34,7 @@ namespace ReelbugFishing.Game
                 stale = true;
                 LogOnce(g.name, $"group '{g.name}': {string.Join("; ", diffs)}");
             }
-            Warning = stale ? StaleCheck.Warning : null;
+            Stale = stale;
         }
 
         private static List<(string, float)> ReadEntries(ReelbugGroup g)
@@ -53,7 +53,7 @@ namespace ReelbugFishing.Game
 
         private static void LogOnce(string key, string msg)
         {
-            if (Logged.Add(key)) Plugin.Log.LogWarning("Fishing data may be out of date: " + msg);
+            if (Logged.Add(key)) Plugin.Log.LogWarning(StaleCheck.Warning + ". " + msg);
         }
     }
 }
