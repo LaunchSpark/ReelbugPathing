@@ -2855,7 +2855,8 @@
    ],
    "poolWidth": 278.52836971410943,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Aqueduct_03#0",
@@ -2876,7 +2877,8 @@
    ],
    "poolWidth": 291.3675300812647,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Aqueduct_04#0",
@@ -2897,7 +2899,8 @@
    ],
    "poolWidth": 116.9438244590583,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Aqueduct_05#0",
@@ -2918,7 +2921,8 @@
    ],
    "poolWidth": 27.441907170856666,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Aqueduct_05#1",
@@ -2961,7 +2965,8 @@
       ]
      }
     }
-   }
+   },
+   "unreachable": null
   },
   {
    "key": "Aqueduct_05_festival#0",
@@ -3001,7 +3006,8 @@
       }
      ]
     }
-   }
+   },
+   "unreachable": null
   },
   {
    "key": "Aqueduct_06#0",
@@ -3022,7 +3028,8 @@
    ],
    "poolWidth": 59.51995978092509,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Aqueduct_08#0",
@@ -3043,7 +3050,8 @@
    ],
    "poolWidth": 67.06474703203912,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Arborium_05#0",
@@ -3064,7 +3072,8 @@
    ],
    "poolWidth": 48.622095799823,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Arborium_05#1",
@@ -3085,7 +3094,8 @@
    ],
    "poolWidth": 10.059712297070746,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Arborium_05#2",
@@ -3106,7 +3116,8 @@
    ],
    "poolWidth": 10.059712297070746,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Arborium_09#0",
@@ -3127,7 +3138,8 @@
    ],
    "poolWidth": 25.14936432405966,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bay_01#0",
@@ -3148,7 +3160,8 @@
    ],
    "poolWidth": 1435.7581058754877,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bay_01#1",
@@ -3169,7 +3182,8 @@
    ],
    "poolWidth": 161.62329194908307,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bay_03#0",
@@ -3190,7 +3204,8 @@
    ],
    "poolWidth": 45.06238166507501,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bay_04#0",
@@ -3211,7 +3226,8 @@
    ],
    "poolWidth": 45.06238166507501,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bay_04#1",
@@ -3232,7 +3248,8 @@
    ],
    "poolWidth": 23.094471209013136,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bay_04#2",
@@ -3253,7 +3270,8 @@
    ],
    "poolWidth": 19.15151220765688,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bay_04#3",
@@ -3274,7 +3292,8 @@
    ],
    "poolWidth": 19.15151220765688,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bay_05#0",
@@ -3295,7 +3314,8 @@
    ],
    "poolWidth": 55.57588757245594,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bay_05#1",
@@ -3316,7 +3336,8 @@
    ],
    "poolWidth": 44.80968486177244,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bay_05#2",
@@ -3337,7 +3358,8 @@
    ],
    "poolWidth": 19.60423742985654,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bay_05#3",
@@ -3358,7 +3380,8 @@
    ],
    "poolWidth": 13.968018941649461,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bay_05#4",
@@ -3379,7 +3402,8 @@
    ],
    "poolWidth": 13.968018941649461,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bay_05#5",
@@ -3400,7 +3424,8 @@
    ],
    "poolWidth": 10.01332402395667,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bay_06#0",
@@ -3421,7 +3446,8 @@
    ],
    "poolWidth": 67.06474703203912,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bay_Cave_01#0",
@@ -3442,7 +3468,8 @@
    ],
    "poolWidth": 40.645301818847656,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bay_Cave_01#1",
@@ -3463,7 +3490,8 @@
    ],
    "poolWidth": 40.645301818847656,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bay_Cave_02#0",
@@ -3484,7 +3512,8 @@
    ],
    "poolWidth": 109.19464317595157,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bay_Cave_03#0",
@@ -3505,7 +3534,8 @@
    ],
    "poolWidth": 28.983259311462007,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bay_Cave_03#1",
@@ -3526,7 +3556,8 @@
    ],
    "poolWidth": 54.660615709915874,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bay_Cave_04#0",
@@ -3547,7 +3578,8 @@
    ],
    "poolWidth": 72.95176417823222,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bay_Cave_05#0",
@@ -3568,7 +3600,8 @@
    ],
    "poolWidth": 28.983259311462007,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bay_Cave_05#1",
@@ -3589,7 +3622,8 @@
    ],
    "poolWidth": 28.983259311462007,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bay_Cave_05#2",
@@ -3610,7 +3644,8 @@
    ],
    "poolWidth": 17.75224720648066,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bay_Cave_05#3",
@@ -3631,7 +3666,8 @@
    ],
    "poolWidth": 49.45268155172471,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bay_Cave_06#0",
@@ -3652,7 +3688,8 @@
    ],
    "poolWidth": 54.597321587975784,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bay_Cave_07#0",
@@ -3673,7 +3710,8 @@
    ],
    "poolWidth": 50.788205452261536,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bay_Cave_07#1",
@@ -3694,7 +3732,8 @@
    ],
    "poolWidth": 50.788205452261536,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bay_Cave_08#0",
@@ -3715,7 +3754,8 @@
    ],
    "poolWidth": 64.15185516018931,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bay_Cave_08#1",
@@ -3736,7 +3776,8 @@
    ],
    "poolWidth": 59.67613898463695,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bay_Cave_10#0",
@@ -3777,7 +3818,8 @@
     },
     "lure": "Lifeblood",
     "attachTo": "Bay_Cave_10#1"
-   }
+   },
+   "unreachable": null
   },
   {
    "key": "Bay_Cave_10#1",
@@ -3798,7 +3840,8 @@
    ],
    "poolWidth": 50.788205452261536,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bay_Cave_11#0",
@@ -3819,7 +3862,8 @@
    ],
    "poolWidth": 29.707839643490388,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bay_Cave_11#1",
@@ -3840,7 +3884,8 @@
    ],
    "poolWidth": 20.052494076387575,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bay_Cave_11#2",
@@ -3861,7 +3906,8 @@
    ],
    "poolWidth": 33.66795947745641,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bay_Cave_11#3",
@@ -3882,7 +3928,8 @@
    ],
    "poolWidth": 12.031496445832545,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bay_Cave_12#0",
@@ -3903,7 +3950,8 @@
    ],
    "poolWidth": 47.78363159409946,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bay_Cave_12#1",
@@ -3924,7 +3972,8 @@
    ],
    "poolWidth": 31.738784875379224,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bay_Cave_12#2",
@@ -3945,7 +3994,8 @@
    ],
    "poolWidth": 15.869392437689612,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bay_Cave_12#3",
@@ -3966,7 +4016,8 @@
    ],
    "poolWidth": 37.03231363750001,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bay_Cave_Sub#0",
@@ -3987,7 +4038,8 @@
    ],
    "poolWidth": 50.788205452261536,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bay_Fort_01#0",
@@ -4008,7 +4060,8 @@
    ],
    "poolWidth": 5251.9732227035565,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bay_Fort_02#0",
@@ -4029,7 +4082,8 @@
    ],
    "poolWidth": 67.06474703203912,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bay_Fort_07#0",
@@ -4050,7 +4104,8 @@
    ],
    "poolWidth": 5251.9732227035565,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bay_Island#0",
@@ -4071,7 +4126,8 @@
    ],
    "poolWidth": 1342.9541449537792,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bay_Island#1",
@@ -4092,7 +4148,8 @@
    ],
    "poolWidth": 1736.8721845597029,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bay_Island#2",
@@ -4113,7 +4170,8 @@
    ],
    "poolWidth": 38.345391697120704,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bay_Island_Basement#0",
@@ -4134,7 +4192,8 @@
    ],
    "poolWidth": 87.89652727248176,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bay_Island_Basement_03#0",
@@ -4155,7 +4214,8 @@
    ],
    "poolWidth": 376.7047905672298,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bay_Island_Basement_03#1",
@@ -4176,7 +4236,8 @@
    ],
    "poolWidth": 376.7047905672298,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bay_Island_Clam#0",
@@ -4197,7 +4258,8 @@
    ],
    "poolWidth": 5251.9732227035565,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bay_Island_Pillars#0",
@@ -4218,7 +4280,8 @@
    ],
    "poolWidth": 5251.9732227035565,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bay_Island_Tavern#0",
@@ -4239,7 +4302,8 @@
    ],
    "poolWidth": 5251.9732227035565,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bay_Island_Test#0",
@@ -4260,7 +4324,8 @@
    ],
    "poolWidth": 1895.4543545711786,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bay_Island_Test#1",
@@ -4281,7 +4346,8 @@
    ],
    "poolWidth": 305.5730897354697,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bay_Island_Test#2",
@@ -4302,7 +4368,8 @@
    ],
    "poolWidth": 1416.1739558379631,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bay_Island_Twins#0",
@@ -4323,7 +4390,8 @@
    ],
    "poolWidth": 5251.9732227035565,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bay_Mansion#0",
@@ -4344,7 +4412,8 @@
    ],
    "poolWidth": 5251.9732227035565,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bay_Mansion_Basement#0",
@@ -4365,7 +4434,8 @@
    ],
    "poolWidth": 40.645301818847656,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bay_Mansion_Basement#1",
@@ -4386,7 +4456,8 @@
    ],
    "poolWidth": 40.645301818847656,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bay_Open_Sea#0",
@@ -4407,7 +4478,8 @@
    ],
    "poolWidth": 5251.9732227035565,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bay_Pirate_Intro#0",
@@ -4428,7 +4500,8 @@
    ],
    "poolWidth": 1798.5546054840088,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bay_Raft#0",
@@ -4449,7 +4522,8 @@
    ],
    "poolWidth": 5251.9732227035565,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bay_Treasure_Island#0",
@@ -4470,7 +4544,8 @@
    ],
    "poolWidth": 5251.9732227035565,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Belltown_Room_Spare#0",
@@ -4491,7 +4566,8 @@
    ],
    "poolWidth": 2.7310456065219455,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bone_02#0",
@@ -4512,7 +4588,8 @@
    ],
    "poolWidth": 134.7422637939453,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bone_09#0",
@@ -4533,7 +4610,8 @@
    ],
    "poolWidth": 134.7422637939453,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bone_16#0",
@@ -4554,7 +4632,8 @@
    ],
    "poolWidth": 134.7422637939453,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bone_East_01#0",
@@ -4575,7 +4654,8 @@
    ],
    "poolWidth": 134.7422637939453,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bone_East_02#0",
@@ -4596,7 +4676,8 @@
    ],
    "poolWidth": 339.66363525390625,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bone_East_02b#0",
@@ -4617,7 +4698,8 @@
    ],
    "poolWidth": 332.12127685546875,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bone_East_07#0",
@@ -4638,7 +4720,8 @@
    ],
    "poolWidth": 134.7422637939453,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bone_East_08#0",
@@ -4659,7 +4742,8 @@
    ],
    "poolWidth": 154.9536001505312,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bone_East_09#0",
@@ -4680,7 +4764,8 @@
    ],
    "poolWidth": 134.7422637939453,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bone_East_12#0",
@@ -4701,7 +4786,8 @@
    ],
    "poolWidth": 48.678741455078125,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bone_East_14#0",
@@ -4722,7 +4808,8 @@
    ],
    "poolWidth": 385.35813793197303,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bone_East_14b#0",
@@ -4743,7 +4830,8 @@
    ],
    "poolWidth": 385.35813793197303,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bone_East_14b#1",
@@ -4769,7 +4857,8 @@
     "boolId": "Lava Box (1)",
     "boolScene": "Bone_East_14b"
    },
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bone_East_LavaChallenge#0",
@@ -4790,7 +4879,8 @@
    ],
    "poolWidth": 134.7422637939453,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Bone_East_LavaChallenge#1",
@@ -4817,7 +4907,8 @@
     "condition": {
      "kind": "never"
     }
-   }
+   },
+   "unreachable": null
   },
   {
    "key": "Bonegrave#0",
@@ -4843,7 +4934,8 @@
     "boolId": "Surface Water Region",
     "boolScene": "Bonegrave"
    },
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Clover_01#0",
@@ -4864,7 +4956,8 @@
    ],
    "poolWidth": 27.936643545493098,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Clover_01b#0",
@@ -4885,7 +4978,8 @@
    ],
    "poolWidth": 27.936643545493098,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Clover_01b#1",
@@ -4906,7 +5000,8 @@
    ],
    "poolWidth": 27.936643545493098,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Clover_02c#0",
@@ -4927,7 +5022,8 @@
    ],
    "poolWidth": 52.18062283667041,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Clover_02c#1",
@@ -4948,7 +5044,8 @@
    ],
    "poolWidth": 40.19593923315006,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Clover_02c#2",
@@ -4969,7 +5066,8 @@
    ],
    "poolWidth": 34.50933086171199,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Clover_02c#3",
@@ -4990,7 +5088,8 @@
    ],
    "poolWidth": 49.83749508341589,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Clover_03#0",
@@ -5011,7 +5110,8 @@
    ],
    "poolWidth": 67.06474703203912,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Clover_04b#0",
@@ -5032,7 +5132,8 @@
    ],
    "poolWidth": 251.35058583033242,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Clover_04b#1",
@@ -5053,7 +5154,8 @@
    ],
    "poolWidth": 251.35058583033242,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Clover_06#0",
@@ -5074,7 +5176,8 @@
    ],
    "poolWidth": 84.66911333454118,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Clover_10#0",
@@ -5095,7 +5198,8 @@
    ],
    "poolWidth": 36.88561498612444,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Clover_10#1",
@@ -5116,7 +5220,8 @@
    ],
    "poolWidth": 17.604638850489437,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Clover_16#0",
@@ -5137,7 +5242,8 @@
    ],
    "poolWidth": 67.06474703203912,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Clover_16#1",
@@ -5158,7 +5264,8 @@
    ],
    "poolWidth": 35.20903785874998,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Clover_16#2",
@@ -5179,7 +5286,8 @@
    ],
    "poolWidth": 67.06474703203912,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Clover_16#3",
@@ -5200,7 +5308,8 @@
    ],
    "poolWidth": 23.325969835519572,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Clover_18#0",
@@ -5221,7 +5330,8 @@
    ],
    "poolWidth": 259.1388589741,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Clover_19#0",
@@ -5242,7 +5352,8 @@
    ],
    "poolWidth": 39.15963183772601,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Clover_21#0",
@@ -5263,7 +5374,8 @@
    ],
    "poolWidth": 71.96875021059805,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Crawl_02#0",
@@ -5284,7 +5396,8 @@
    ],
    "poolWidth": 67.06474703203912,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Dock_02#0",
@@ -5305,7 +5418,8 @@
    ],
    "poolWidth": 168.42710692860237,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Dock_02b#0",
@@ -5326,7 +5440,8 @@
    ],
    "poolWidth": 168.42710692860237,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Dock_03c#0",
@@ -5347,7 +5462,8 @@
    ],
    "poolWidth": 134.7422637939453,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Dock_03d#0",
@@ -5368,7 +5484,8 @@
    ],
    "poolWidth": 134.7422637939453,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Dock_04#0",
@@ -5389,7 +5506,8 @@
    ],
    "poolWidth": 30.31700855051122,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Dock_05#0",
@@ -5410,7 +5528,8 @@
    ],
    "poolWidth": 67.37113189697266,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Dock_08#0",
@@ -5431,7 +5550,8 @@
    ],
    "poolWidth": 48.678741455078125,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Dock_09#0",
@@ -5452,7 +5572,8 @@
    ],
    "poolWidth": 134.7422637939453,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Dock_11#0",
@@ -5473,7 +5594,8 @@
    ],
    "poolWidth": 14.267371198942556,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Dock_12#0",
@@ -5494,7 +5616,8 @@
    ],
    "poolWidth": 134.7422637939453,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Dock_13#0",
@@ -5515,7 +5638,8 @@
    ],
    "poolWidth": 134.7422637939453,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Dock_15#0",
@@ -5536,7 +5660,8 @@
    ],
    "poolWidth": 134.7422637939453,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Dock_16#0",
@@ -5557,7 +5682,8 @@
    ],
    "poolWidth": 134.7422637939453,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Dust_02#0",
@@ -5578,7 +5704,8 @@
    ],
    "poolWidth": 67.06474703203912,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Dust_04#0",
@@ -5599,7 +5726,8 @@
    ],
    "poolWidth": 38.56210974344049,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Dust_04#1",
@@ -5620,7 +5748,8 @@
    ],
    "poolWidth": 38.56210974344049,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Dust_05#0",
@@ -5641,7 +5770,8 @@
    ],
    "poolWidth": 144.77936118050457,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Dust_05#1",
@@ -5662,7 +5792,8 @@
    ],
    "poolWidth": 54.725067857971226,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Dust_06#0",
@@ -5683,7 +5814,8 @@
    ],
    "poolWidth": 34.36413909787552,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Dust_09#0",
@@ -5704,7 +5836,8 @@
    ],
    "poolWidth": 164.80626481786385,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Dust_09#1",
@@ -5725,7 +5858,8 @@
    ],
    "poolWidth": 39.22211679497468,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Dust_10#0",
@@ -5746,7 +5880,8 @@
    ],
    "poolWidth": 23.514527012458984,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Dust_10#1",
@@ -5767,7 +5902,8 @@
    ],
    "poolWidth": 30.849108297165003,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Dust_10#2",
@@ -5788,7 +5924,8 @@
    ],
    "poolWidth": 16.581376207403537,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Dust_11#0",
@@ -5809,7 +5946,8 @@
    ],
    "poolWidth": 34.36413909787552,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Dust_Barb#0",
@@ -5830,7 +5968,8 @@
    ],
    "poolWidth": 67.06474703203912,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Greymoor_03#0",
@@ -5851,7 +5990,8 @@
    ],
    "poolWidth": 34.54815138570984,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Greymoor_08#0",
@@ -5872,7 +6012,8 @@
    ],
    "poolWidth": 54.822913796764624,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Greymoor_12#0",
@@ -5893,7 +6034,8 @@
    ],
    "poolWidth": 67.06474703203912,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Greymoor_13#0",
@@ -5914,7 +6056,8 @@
    ],
    "poolWidth": 30.461879384643453,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Greymoor_13#1",
@@ -5935,7 +6078,8 @@
    ],
    "poolWidth": 30.461879384643453,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Greymoor_15#0",
@@ -5961,7 +6105,8 @@
     "boolId": "Surface Water Region",
     "boolScene": "Greymoor_15"
    },
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Greymoor_15b#0",
@@ -5982,7 +6127,8 @@
    ],
    "poolWidth": 151.73400088020935,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Greymoor_16#0",
@@ -6008,7 +6154,8 @@
     "boolId": "Surface Water Region",
     "boolScene": "Greymoor_16"
    },
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Greymoor_21#0",
@@ -6029,7 +6176,8 @@
    ],
    "poolWidth": 57.67573293555415,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Greymoor_24#0",
@@ -6050,7 +6198,8 @@
    ],
    "poolWidth": 20.561795415469533,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Hang_01#0",
@@ -6076,7 +6225,8 @@
     "boolId": "Surface Water Region",
     "boolScene": "Hang_01"
    },
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Hang_01#1",
@@ -6097,7 +6247,8 @@
    ],
    "poolWidth": 38.50076100846809,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Hang_02#0",
@@ -6118,7 +6269,8 @@
    ],
    "poolWidth": 100.00079766491763,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Hang_02#1",
@@ -6139,7 +6291,8 @@
    ],
    "poolWidth": 31.50995116252716,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Hang_03#0",
@@ -6160,7 +6313,8 @@
    ],
    "poolWidth": 31.017441202116515,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Hang_09#0",
@@ -6186,7 +6340,8 @@
     "boolId": "Surface Water Region",
     "boolScene": "Hang_09"
    },
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Hang_09#1",
@@ -6207,7 +6362,8 @@
    ],
    "poolWidth": 10.312480568512228,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Hang_10#0",
@@ -6228,7 +6384,8 @@
    ],
    "poolWidth": 131.6145520595801,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Hang_13#0",
@@ -6249,7 +6406,8 @@
    ],
    "poolWidth": 67.06474703203912,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Hang_13#1",
@@ -6270,7 +6428,8 @@
    ],
    "poolWidth": 100.00079766491763,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Hang_13#2",
@@ -6291,7 +6450,8 @@
    ],
    "poolWidth": 100.00079766491763,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Mosstown_02c#0",
@@ -6312,7 +6472,8 @@
    ],
    "poolWidth": 3.269311831547043,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Peak_02#0",
@@ -6333,7 +6494,8 @@
    ],
    "poolWidth": 101.18911868324673,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Peak_04#0",
@@ -6354,7 +6516,8 @@
    ],
    "poolWidth": 232.60440878025486,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Peak_05c#0",
@@ -6375,7 +6538,8 @@
    ],
    "poolWidth": 69.57973264421526,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Peak_05e#0",
@@ -6396,7 +6560,8 @@
    ],
    "poolWidth": 69.57973264421526,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Peak_05e#1",
@@ -6417,7 +6582,8 @@
    ],
    "poolWidth": 69.57973264421526,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Peak_06#0",
@@ -6438,7 +6604,8 @@
    ],
    "poolWidth": 54.49010484371411,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Room_Caravan_Spa#0",
@@ -6459,7 +6626,8 @@
    ],
    "poolWidth": 72.70771623106248,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Room_CrowCourt_02#0",
@@ -6480,7 +6648,8 @@
    ],
    "poolWidth": 67.06474703203912,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Room_CrowCourt_02#1",
@@ -6501,7 +6670,8 @@
    ],
    "poolWidth": 18.233227781362984,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Room_Forge#0",
@@ -6527,7 +6697,8 @@
     "boolId": "Lava Box",
     "boolScene": "Room_Forge"
    },
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Shadow_01#0",
@@ -6548,7 +6719,8 @@
    ],
    "poolWidth": 45.268825257932804,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Shadow_02#0",
@@ -6569,7 +6741,8 @@
    ],
    "poolWidth": 67.06474703203912,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Shadow_03#0",
@@ -6590,7 +6763,8 @@
    ],
    "poolWidth": 19.28094827517407,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Shadow_03#1",
@@ -6611,7 +6785,8 @@
    ],
    "poolWidth": 19.332142477798925,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Shadow_03#2",
@@ -6632,7 +6807,8 @@
    ],
    "poolWidth": 19.892503562498632,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Shadow_03#3",
@@ -6653,7 +6829,8 @@
    ],
    "poolWidth": 16.432357869824273,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Shadow_04#0",
@@ -6674,7 +6851,8 @@
    ],
    "poolWidth": 69.62097585325529,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Shadow_04b#0",
@@ -6695,7 +6873,8 @@
    ],
    "poolWidth": 19.374735065942104,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Shadow_04b#1",
@@ -6716,7 +6895,8 @@
    ],
    "poolWidth": 27.387075361093594,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Shadow_04b#2",
@@ -6737,7 +6917,8 @@
    ],
    "poolWidth": 15.739699569402092,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Shadow_05#0",
@@ -6758,7 +6939,8 @@
    ],
    "poolWidth": 30.17921683862187,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Shadow_05#1",
@@ -6779,7 +6961,8 @@
    ],
    "poolWidth": 30.17921683862187,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Shadow_05#2",
@@ -6800,7 +6983,8 @@
    ],
    "poolWidth": 45.268825257932804,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Shadow_05#3",
@@ -6821,7 +7005,8 @@
    ],
    "poolWidth": 45.268825257932804,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Shadow_08#0",
@@ -6842,7 +7027,8 @@
    ],
    "poolWidth": 55.32841399991594,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Shadow_09#0",
@@ -6863,7 +7049,8 @@
    ],
    "poolWidth": 126.75290647223301,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Shadow_10#0",
@@ -6884,7 +7071,8 @@
    ],
    "poolWidth": 35.66030464638607,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Shadow_10#1",
@@ -6905,7 +7093,8 @@
    ],
    "poolWidth": 12.400075808071051,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Shadow_10#2",
@@ -6926,7 +7115,8 @@
    ],
    "poolWidth": 11.265444000720208,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Shadow_10#3",
@@ -6947,7 +7137,8 @@
    ],
    "poolWidth": 11.346490081571574,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Shadow_10#4",
@@ -6968,7 +7159,8 @@
    ],
    "poolWidth": 22.265402035245643,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Shadow_10#5",
@@ -6989,7 +7181,8 @@
    ],
    "poolWidth": 29.787496335268315,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Shadow_10#6",
@@ -7010,7 +7203,8 @@
    ],
    "poolWidth": 35.741443999215335,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Shadow_10#7",
@@ -7031,7 +7225,8 @@
    ],
    "poolWidth": 35.741443999215335,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Shadow_11#0",
@@ -7052,7 +7247,8 @@
    ],
    "poolWidth": 67.06474703203912,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Shadow_12#0",
@@ -7073,7 +7269,8 @@
    ],
    "poolWidth": 179.0509550951101,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Shadow_12#1",
@@ -7094,7 +7291,8 @@
    ],
    "poolWidth": 16.288777167424314,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Shadow_13#0",
@@ -7115,7 +7313,8 @@
    ],
    "poolWidth": 415.8083574669654,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Shadow_13#1",
@@ -7136,7 +7335,8 @@
    ],
    "poolWidth": 207.9041787334827,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Shadow_15#0",
@@ -7157,7 +7357,8 @@
    ],
    "poolWidth": 54.90730918954978,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Shadow_16#0",
@@ -7178,7 +7379,8 @@
    ],
    "poolWidth": 15.155630443773589,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Shadow_16#1",
@@ -7199,7 +7401,8 @@
    ],
    "poolWidth": 35.66030464638607,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Shadow_18#0",
@@ -7220,7 +7423,8 @@
    ],
    "poolWidth": 179.1818168914324,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Shadow_19#0",
@@ -7241,7 +7445,8 @@
    ],
    "poolWidth": 67.06474703203912,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Shadow_20#0",
@@ -7262,7 +7467,8 @@
    ],
    "poolWidth": 81.82791806458226,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Shadow_20#1",
@@ -7283,7 +7489,8 @@
    ],
    "poolWidth": 18.320342597399986,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Shadow_20#2",
@@ -7304,7 +7511,8 @@
    ],
    "poolWidth": 34.35064252154052,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Shadow_20#3",
@@ -7325,7 +7533,8 @@
    ],
    "poolWidth": 38.64453310012141,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Shadow_20#4",
@@ -7346,7 +7555,8 @@
    ],
    "poolWidth": 20.288381331153005,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Shadow_20#5",
@@ -7367,7 +7577,8 @@
    ],
    "poolWidth": 13.297036079832424,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Shadow_20#6",
@@ -7388,7 +7599,8 @@
    ],
    "poolWidth": 13.297036079832424,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Shadow_21#0",
@@ -7409,7 +7621,8 @@
    ],
    "poolWidth": 19.28094827517407,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Shadow_21#1",
@@ -7430,7 +7643,8 @@
    ],
    "poolWidth": 19.332142477798925,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Shadow_22#0",
@@ -7456,7 +7670,8 @@
     "boolId": "Surface Water Region",
     "boolScene": "Shadow_22"
    },
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Shadow_24#0",
@@ -7477,7 +7692,8 @@
    ],
    "poolWidth": 48.15972359019452,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Shadow_24#1",
@@ -7498,7 +7714,8 @@
    ],
    "poolWidth": 60.801652425643624,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Shadow_24#2",
@@ -7519,7 +7736,8 @@
    ],
    "poolWidth": 26.60125289063899,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Shadow_27#0",
@@ -7540,7 +7758,8 @@
    ],
    "poolWidth": 37.4560252179499,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Shadow_27#1",
@@ -7566,7 +7785,8 @@
     "boolId": "Surface Water Region (2)",
     "boolScene": "Shadow_27"
    },
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Shadow_28#0",
@@ -7587,7 +7807,8 @@
    ],
    "poolWidth": 11.91381385885552,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Shadow_Weavehome#0",
@@ -7608,7 +7829,8 @@
    ],
    "poolWidth": 90.54921139582802,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Shadow_Weavehome#1",
@@ -7629,7 +7851,8 @@
    ],
    "poolWidth": 45.06238166507501,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Shellwood_01#0",
@@ -7650,7 +7873,8 @@
    ],
    "poolWidth": 77.13239350385356,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Shellwood_02#0",
@@ -7671,7 +7895,8 @@
    ],
    "poolWidth": 67.39354892401298,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Shellwood_04b#0",
@@ -7692,7 +7917,8 @@
    ],
    "poolWidth": 119.20717923339362,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Shellwood_11#0",
@@ -7713,7 +7939,8 @@
    ],
    "poolWidth": 28.785602665717306,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Shellwood_13#0",
@@ -7734,7 +7961,8 @@
    ],
    "poolWidth": 32.890514526471634,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Shellwood_14#0",
@@ -7755,7 +7983,8 @@
    ],
    "poolWidth": 67.06474703203912,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Shellwood_16#0",
@@ -7776,7 +8005,8 @@
    ],
    "poolWidth": 67.06474703203912,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Shellwood_18#0",
@@ -7797,7 +8027,8 @@
    ],
    "poolWidth": 17.267521216589557,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Shellwood_19#0",
@@ -7818,7 +8049,8 @@
    ],
    "poolWidth": 13.056998827712505,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Shellwood_20#0",
@@ -7839,7 +8071,8 @@
    ],
    "poolWidth": 67.06474703203912,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Shellwood_25#0",
@@ -7860,7 +8093,8 @@
    ],
    "poolWidth": 46.63148282476868,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Shellwood_25#1",
@@ -7881,7 +8115,8 @@
    ],
    "poolWidth": 31.81138439127062,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Shellwood_25#2",
@@ -7902,7 +8137,8 @@
    ],
    "poolWidth": 31.81138439127062,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Shellwood_26#0",
@@ -7923,7 +8159,8 @@
    ],
    "poolWidth": 52.82958260978285,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Shellwood_26#1",
@@ -7944,7 +8181,8 @@
    ],
    "poolWidth": 29.720926792182127,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Slab_03#0",
@@ -7965,7 +8203,8 @@
    ],
    "poolWidth": 32.69406435981773,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Slab_07#0",
@@ -7986,7 +8225,8 @@
    ],
    "poolWidth": 67.06474703203912,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Slab_12#0",
@@ -8007,7 +8247,8 @@
    ],
    "poolWidth": 33.53237351601956,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Song_07#0",
@@ -8028,7 +8269,8 @@
    ],
    "poolWidth": 15.089562388984177,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Song_10#0",
@@ -8049,7 +8291,8 @@
    ],
    "poolWidth": 11.736330609474408,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Song_10#1",
@@ -8070,7 +8313,8 @@
    ],
    "poolWidth": 11.736330609474408,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Sprintmaster_Cave#0",
@@ -8091,7 +8335,8 @@
    ],
    "poolWidth": 92.1052474975586,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Tut_02#0",
@@ -8112,7 +8357,8 @@
    ],
    "poolWidth": 52.906647067369704,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Under_07b#0",
@@ -8138,7 +8384,8 @@
     "boolId": "Surface Water Region",
     "boolScene": "Under_07b"
    },
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Under_07b#1",
@@ -8159,7 +8406,8 @@
    ],
    "poolWidth": 8.332407355656528,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Under_07b#2",
@@ -8180,7 +8428,8 @@
    ],
    "poolWidth": 9.12753216305589,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Under_13#0",
@@ -8201,7 +8450,8 @@
    ],
    "poolWidth": 134.7422637939453,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Under_18#0",
@@ -8227,7 +8477,8 @@
     "boolId": "Lava Box",
     "boolScene": "Under_18"
    },
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Under_19#0",
@@ -8248,7 +8499,8 @@
    ],
    "poolWidth": 170.3439931412977,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Under_19b#0",
@@ -8269,7 +8521,8 @@
    ],
    "poolWidth": 35.24358312621371,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Weave_03#0",
@@ -8290,7 +8543,8 @@
    ],
    "poolWidth": 38.849726606210425,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Weave_03#1",
@@ -8311,7 +8565,8 @@
    ],
    "poolWidth": 45.64842524945652,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Weave_03#2",
@@ -8332,7 +8587,8 @@
    ],
    "poolWidth": 20.525249758673,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Weave_05b#0",
@@ -8353,7 +8609,8 @@
    ],
    "poolWidth": 134.7422637939453,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Weave_07#0",
@@ -8374,7 +8631,8 @@
    ],
    "poolWidth": 36.1772615556024,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Weave_08#0",
@@ -8395,7 +8653,8 @@
    ],
    "poolWidth": 134.7422637939453,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Weave_11#0",
@@ -8416,7 +8675,8 @@
    ],
    "poolWidth": 18.681592235764583,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Weave_11#1",
@@ -8437,7 +8697,8 @@
    ],
    "poolWidth": 12.91572812092113,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Wisp_02#0",
@@ -8458,7 +8719,8 @@
    ],
    "poolWidth": 61.19664108219695,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   },
   {
    "key": "Wisp_07#0",
@@ -8479,7 +8741,8 @@
    ],
    "poolWidth": 67.06474703203912,
    "oneOff": null,
-   "variant": null
+   "variant": null,
+   "unreachable": null
   }
  ]
 }

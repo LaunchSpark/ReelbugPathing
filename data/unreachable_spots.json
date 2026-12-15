@@ -1,0 +1,65 @@
+[
+  {
+    "key": "Bone_East_LavaChallenge#0",
+    "scene": "Bone_East_LavaChallenge",
+    "go": "Lava Box",
+    "reason": "other",
+    "note": "Generic Lava group; check whether a reachable surface permits fishing.",
+    "status": "suspected",
+    "evidence": "Local extracted data: castable lava source using the generic Lava group; not confirmed in game."
+  },
+  {
+    "key": "Bone_East_LavaChallenge#1",
+    "scene": "Bone_East_LavaChallenge",
+    "go": "Lava Box",
+    "reason": "other",
+    "note": "Generic Lava group; check whether a reachable surface permits fishing.",
+    "status": "suspected",
+    "evidence": "Local extracted data: castable lava source using the generic Lava group; not confirmed in game."
+  },
+  {
+    "key": "Dock_03d#0",
+    "scene": "Dock_03d",
+    "go": "Lava Box",
+    "reason": "other",
+    "note": "Generic Lava group; check whether a reachable surface permits fishing.",
+    "status": "suspected",
+    "evidence": "Local extracted data: castable lava source using the generic Lava group; not confirmed in game."
+  },
+  {
+    "key": "Dock_05#0",
+    "scene": "Dock_05",
+    "go": "Lava Box",
+    "reason": "other",
+    "note": "Generic Lava group; check whether a reachable surface permits fishing.",
+    "status": "suspected",
+    "evidence": "Local extracted data: castable lava source using the generic Lava group; not confirmed in game."
+  },
+  {
+    "key": "Dock_08#0",
+    "scene": "Dock_08",
+    "go": "Lava Box",
+    "reason": "other",
+    "note": "Generic Lava group; check whether a reachable surface permits fishing.",
+    "status": "suspected",
+    "evidence": "Local extracted data: castable lava source using the generic Lava group; not confirmed in game."
+  },
+  {
+    "key": "Dock_09#0",
+    "scene": "Dock_09",
+    "go": "Lava Box",
+    "reason": "other",
+    "note": "Generic Lava group; check whether a reachable surface permits fishing.",
+    "status": "suspected",
+    "evidence": "Local extracted data: castable lava source using the generic Lava group; not confirmed in game."
+  },
+  {
+    "key": "Weave_08#0",
+    "scene": "Weave_08",
+    "go": "Lava Box",
+    "reason": "other",
+    "note": "Generic Lava group; check whether a reachable surface permits fishing.",
+    "status": "suspected",
+    "evidence": "Local extracted data: castable lava source using the generic Lava group; not confirmed in game."
+  }
+]

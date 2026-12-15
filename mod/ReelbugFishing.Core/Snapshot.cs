@@ -64,8 +64,17 @@ namespace ReelbugFishing.Core
         public float? PoolWidth;
         public OneOff OneOff;
         public Variant Variant;
+        public Unreachable Unreachable;
 
         public bool IsLava => Kind == "lava";
+        public bool IsReachable => Unreachable == null;
+    }
+
+    /// <summary>Player-confirmed exclusion. Text is for the developer view only.</summary>
+    public class Unreachable
+    {
+        public string Reason;
+        public string Note;
     }
 
     /// <summary>ReelbugSource.reelbugGroupPersistent: a one-time item, saved in a PersistentBoolItem.</summary>
