@@ -27,7 +27,7 @@ public class PanelModelTests
     {
         foreach (var spot in TestData.Snapshot.Spots)
         {
-            var m = PanelModel.Build(new[] { spot }, Engine.Value, Progress(true, Lure.Lava, Lure.Lifeblood), null);
+            var m = PanelModel.Build(new[] { spot }, Engine.Value, Progress(true, Lure.Lava, Lure.Lifeblood), false);
             foreach (var sec in m.Sections.Where(s => !s.Calculating && s.Rows.Count > 0))
                 Assert.True(Math.Abs(sec.Rows.Sum(r => r.Probability) - 1) < 1e-9, $"{spot.Key} {sec.Lure}: {sec.Rows.Sum(r => r.Probability)}");
         }
@@ -37,7 +37,7 @@ public class PanelModelTests
     public void UncaughtFirstThenCaughtThenJunkThenOneOff()
     {
         var spot = SpotOf("Greymoor_15#0");  // has a one-off; Greymoor Craw
-        var m = PanelModel.Build(new[] { spot }, Engine.Value, Caught("Squarb"), null);
+        var m = PanelModel.Build(new[] { spot }, Engine.Value, Caught("Squarb"), false);
         var rows = m.Sections[0].Rows;
         var kinds = rows.Select(r => r.Kind).ToList();
         Assert.Equal(RowKind.OneOff, kinds[^1]);
@@ -46,27 +46,31 @@ public class PanelModelTests
         int firstCaught = species.FindIndex(r => r.Caught);
         Assert.True(firstCaught > 0);
         Assert.All(species.Skip(firstCaught), r => Assert.True(r.Caught));
-        Assert.Equal(species.Take(firstCaught).OrderByDescending(r => r.Probability).Select(r => r.Name), species.Take(firstCaught).Select(r => r.Name));
-        Assert.Equal("Squarb", species[firstCaught].Name);
+        Assert.Equal(species.Take(firstCaught).OrderByDescending(r => r.Probability).Select(r => r.ReelbugId), species.Take(firstCaught).Select(r => r.ReelbugId));
+        Assert.Equal(TestData.ReelbugId("Squarb"), species[firstCaught].ReelbugId);
     }
 
     [Fact]
     public void PendingOneOffRowEqualsOneOffChance()
     {
         var spot = SpotOf("Greymoor_15#0");
-        var row = PanelModel.Build(new[] { spot }, Engine.Value, Progress(), null).Sections[0].Rows.Single(r => r.Kind == RowKind.OneOff);
+        var row = PanelModel.Build(new[] { spot }, Engine.Value, Progress(), false).Sections[0].Rows.Single(r => r.Kind == RowKind.OneOff);
         Assert.Equal(Engine.Value.OneOffChance(spot)!.Value, row.Probability, 12);
         Assert.Equal("Rosary String Frayed", row.ReelbugId);
     }
 
     [Fact]
     public void DoneOneOffHasNoRow() =>
-        Assert.DoesNotContain(PanelModel.Build(new[] { SpotOf("Greymoor_15#0") }, Engine.Value, Progress(false), null)
+        Assert.DoesNotContain(PanelModel.Build(new[] { SpotOf("Greymoor_15#0") }, Engine.Value, Progress(false), false)
             .Sections[0].Rows, r => r.Kind == RowKind.OneOff);
 
     [Fact]
-    public void LargePoolNeverDepletes() =>
-        Assert.Equal("never depletes", PanelModel.Build(new[] { SpotOf("Bone_East_14b#1") }, Engine.Value, Progress(), null).StockLine);
+    public void LargePoolNeverDepletes()
+    {
+        var m = PanelModel.Build(new[] { SpotOf("Bone_East_14b#1") }, Engine.Value, Progress(), false);
+        Assert.True(m.NeverDepletes);
+        Assert.Null(m.BitesPerRest);
+    }
 
     [Fact]
     public void SmallPoolStock()
@@ -74,25 +78,28 @@ public class PanelModelTests
         var src = Synthetic.Source(new JObject { ["A"] = Synthetic.Reelbug("A") }, new JObject { ["G"] = Synthetic.Group(("A", 1)) },
             Synthetic.Spot("S#0", "G", poolWidth: 10f), Synthetic.Spot("T#0", "G", poolWidth: null), Synthetic.Spot("U#0", "G", poolWidth: 2f));
         var e = new OddsEngine(src);
-        Assert.Equal("about 6 bites per bench rest", PanelModel.Build(new[] { src.Spots[0] }, e, Progress(), null).StockLine);
-        Assert.Null(PanelModel.Build(new[] { src.Spots[1] }, e, Progress(), null).StockLine);
-        Assert.Equal("about 2 bites per bench rest", PanelModel.Build(new[] { src.Spots[2] }, e, Progress(), null).StockLine);  // width clamps to 5
+        Assert.Equal(6, PanelModel.Build(new[] { src.Spots[0] }, e, Progress(), false).BitesPerRest);
+        var none = PanelModel.Build(new[] { src.Spots[1] }, e, Progress(), false);
+        Assert.Null(none.BitesPerRest);
+        Assert.False(none.NeverDepletes);
+        Assert.Equal(2, PanelModel.Build(new[] { src.Spots[2] }, e, Progress(), false).BitesPerRest);  // width clamps to 5
+        Assert.Equal((false, (int?)null), PanelModel.Stock(null));
     }
 
     [Fact]
     public void NothingBitesPanel()
     {
-        var m = PanelModel.Build(new[] { TestData.Snapshot.Spots.First(s => s.Group == "No Reelbugs") }, Engine.Value, Progress(), null);
+        var m = PanelModel.Build(new[] { TestData.Snapshot.Spots.First(s => s.Group == "No Reelbugs") }, Engine.Value, Progress(), false);
         Assert.True(m.NothingBites);
         Assert.Empty(m.Sections);
-        Assert.Equal(new[] { "Nothing bites here" }, m.Footer);
+        Assert.Equal(0, m.PNew);
     }
 
     [Fact]
     public void MissingGroupGivesNoDataPanel()
     {
         var src = Synthetic.Source(new JObject(), new JObject(), Synthetic.Spot("Gone#0", "Missing"));
-        var m = PanelModel.Build(new[] { src.Spots[0] }, new OddsEngine(src), Progress(), null);
+        var m = PanelModel.Build(new[] { src.Spots[0] }, new OddsEngine(src), Progress(), false);
         Assert.True(m.NoData);
         Assert.Empty(m.Sections);
     }
@@ -101,7 +108,7 @@ public class PanelModelTests
     public void LifebloodNotReadyShowsCalculating()
     {
         var cold = new OddsEngine(TestData.Source);
-        var m = PanelModel.Build(new[] { SpotOf("Bay_Cave_10#1") }, cold, Progress(true, Lure.Lifeblood), null);
+        var m = PanelModel.Build(new[] { SpotOf("Bay_Cave_10#1") }, cold, Progress(true, Lure.Lifeblood), false);
         Assert.Equal(new[] { Lure.Basic, Lure.Lifeblood }, m.Sections.Select(s => s.Lure));
         Assert.True(m.Sections[1].Calculating);
         Assert.Empty(m.Sections[1].Rows);
@@ -109,30 +116,30 @@ public class PanelModelTests
     }
 
     [Fact]
-    public void LifebloodSectionHasRollsPerCatchAndFooter()
+    public void LifebloodSectionHasRollsPerCatch()
     {
-        var m = PanelModel.Build(new[] { SpotOf("Bay_Cave_10#1") }, Engine.Value, Progress(true, Lure.Lifeblood), null);
+        var m = PanelModel.Build(new[] { SpotOf("Bay_Cave_10#1") }, Engine.Value, Progress(true, Lure.Lifeblood), false);
         var lb = m.Sections.Single(s => s.Lure == Lure.Lifeblood);
         Assert.True(lb.LureOwned);
         Assert.NotNull(lb.RollsPerCatch);
-        Assert.Contains(m.Footer, f => f.StartsWith("≈") && f.EndsWith(" rolls per catch (0.5 s each + wait)"));
+        Assert.All(m.Sections.Where(s => s.Lure != Lure.Lifeblood), s => Assert.Null(s.RollsPerCatch));
     }
 
     [Fact]
     public void UnownedLureSectionIsMarked()
     {
-        var m = PanelModel.Build(new[] { SpotOf("Bone_East_14b#1") }, Engine.Value, Progress(), null);
+        var m = PanelModel.Build(new[] { SpotOf("Bone_East_14b#1") }, Engine.Value, Progress(), false);
         Assert.Equal(Lure.Lava, m.Sections.Single().Lure);
         Assert.False(m.Sections.Single().LureOwned);
     }
 
     [Fact]
-    public void WaterWithoutLifebloodFishSaysSo() =>
-        Assert.Contains("No Lifeblood-attracted fish here",
-            PanelModel.Build(new[] { SpotOf("Greymoor_15#0") }, Engine.Value, Progress(), null).Footer);
+    public void NoLifebloodFishMeansNoLifebloodSection() =>
+        Assert.DoesNotContain(PanelModel.Build(new[] { SpotOf("Greymoor_15#0") }, Engine.Value, Progress(true, Lure.Lifeblood), false).Sections,
+            s => s.Lure == Lure.Lifeblood);
 
     [Fact]
-    public void LifebloodIgnoresOneOffFooter()
+    public void LifebloodSectionHasNoOneOffRow()
     {
         // No spot in this build has both a one-off and Lifeblood fish, so build one.
         var src = Synthetic.Source(
@@ -141,46 +148,74 @@ public class PanelModelTests
             Synthetic.Spot("S#0", "G", oneOff: new JObject { ["group"] = "One", ["chance"] = 20f, ["boolId"] = "x", ["boolScene"] = "S" }));
         var e = new OddsEngine(src, lifebloodSims: 2000);
         e.PrecomputeLifeblood();
-        var m = PanelModel.Build(new[] { src.Spots[0] }, e, Progress(true, Lure.Lifeblood), null);
-        Assert.Contains("Lifeblood Lure ignores the one-time item", m.Footer);
+        var m = PanelModel.Build(new[] { src.Spots[0] }, e, Progress(true, Lure.Lifeblood), false);
         Assert.DoesNotContain(m.Sections.Single(x => x.Lure == Lure.Lifeblood).Rows, r => r.Kind == RowKind.OneOff);
         Assert.Contains(m.Sections.Single(x => x.Lure == Lure.Basic).Rows, r => r.Kind == RowKind.OneOff);
-        Assert.DoesNotContain("Lifeblood Lure ignores the one-time item",
-            PanelModel.Build(new[] { src.Spots[0] }, e, Progress(false, Lure.Lifeblood), null).Footer);
     }
 
     [Fact]
     public void UnknownVariantPairGivesLabelledSections()
     {
         var pair = new[] { SpotOf("Aqueduct_05#1"), SpotOf("Aqueduct_05_festival#0") };
-        var m = PanelModel.Build(pair, Engine.Value, Progress(), null);
-        Assert.Equal(new[] { "Before the Flea Festival", "During the Flea Festival" }, m.Sections.Select(s => s.ConditionLabel));
+        var m = PanelModel.Build(pair, Engine.Value, Progress(), false);
+        Assert.Equal(2, m.Sections.Count);
+        Assert.All(m.Sections, s => Assert.True(s.ConditionUnknown));
     }
 
     [Fact]
-    public void AttachedVariantAddsLabelledSection()
+    public void AttachedVariantAddsKnownSection()
     {
-        var m = PanelModel.Build(new[] { SpotOf("Bay_Cave_10#1"), SpotOf("Bay_Cave_10#0") }, Engine.Value, Progress(true, Lure.Lifeblood), null);
+        var m = PanelModel.Build(new[] { SpotOf("Bay_Cave_10#1"), SpotOf("Bay_Cave_10#0") }, Engine.Value, Progress(true, Lure.Lifeblood), false);
         Assert.Equal(new[] { Lure.Basic, Lure.Lifeblood, Lure.Lifeblood }, m.Sections.Select(s => s.Lure));
         var boss = m.Sections[2];
-        Assert.StartsWith("Before the Plasmidia fight", boss.ConditionLabel);
-        Assert.Null(m.Sections[0].ConditionLabel);
-        Assert.Equal("Bay Kelp Deep", m.Title.Split(" - ")[1]);
+        Assert.All(m.Sections, s => Assert.False(s.ConditionUnknown));
+        Assert.Equal("Boss Blue Angel", boss.Rows.Single().ReelbugIds[0]);  // the boss catch is not a species: junk row, drawn with its icon
+        Assert.Equal("Bay Kelp Deep", m.Group);
     }
 
     [Fact]
-    public void StaleWarningIsLastFooterLine()
+    public void StaleFlagIsPassedThrough()
     {
-        const string w = "Fishing data may be out of date: re-run the extractor";
-        Assert.Equal(w, PanelModel.Build(new[] { SpotOf("Greymoor_15#0") }, Engine.Value, Progress(), w).Footer[^1]);
+        Assert.True(PanelModel.Build(new[] { SpotOf("Greymoor_15#0") }, Engine.Value, Progress(), true).Stale);
+        Assert.False(PanelModel.Build(new[] { SpotOf("Greymoor_15#0") }, Engine.Value, Progress(), false).Stale);
+        var src = Synthetic.Source(new JObject(), new JObject(), Synthetic.Spot("Gone#0", "Missing"));
+        Assert.True(PanelModel.Build(new[] { src.Spots[0] }, new OddsEngine(src), Progress(), true).Stale);
     }
 
     [Fact]
-    public void TitleUsesZoneAndGroup()
+    public void HeaderCarriesZoneAndGroup()
     {
         var spot = SpotOf("Greymoor_15#0");
-        Assert.Equal("Greymoor - " + spot.Group, PanelModel.Build(new[] { spot }, Engine.Value, Progress(), null).Title);
-        Assert.Equal("Pharloom Bay", PanelModel.TitleCase("PHARLOOM_BAY"));
+        var m = PanelModel.Build(new[] { spot }, Engine.Value, Progress(), false);
+        Assert.Equal(spot.MapZone, m.MapZone);
+        Assert.Equal(spot.Group, m.Group);
+    }
+
+    [Fact]
+    public void JunkRowListsJunkOutcomesByProbability()
+    {
+        var junk = PanelModel.Build(new[] { SpotOf("Greymoor_15#0") }, Engine.Value, Progress(), false)
+            .Sections[0].Rows.Single(r => r.Kind == RowKind.Junk);
+        Assert.Null(junk.ReelbugId);
+        Assert.NotEmpty(junk.ReelbugIds);
+        Assert.All(junk.ReelbugIds, id => Assert.False(TestData.Snapshot.Reelbugs[id].IsSpecies));
+        Assert.DoesNotContain("Rosary String Frayed", junk.ReelbugIds);  // the one-off has its own row
+        var odds = Engine.Value.SpotOdds(SpotOf("Greymoor_15#0"), Lure.Basic, true)!;
+        var p = junk.ReelbugIds.Select(id => odds[id]).ToList();
+        Assert.Equal(p.OrderByDescending(x => x), p);
+    }
+
+    [Fact]
+    public void ModelHasNoDisplayText()
+    {
+        static IEnumerable<string> StringMembers(Type t) =>
+            t.GetFields(System.Reflection.BindingFlags.Public | System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.Static)
+                .Where(f => f.FieldType == typeof(string)).Select(f => f.Name)
+            .Concat(t.GetProperties(System.Reflection.BindingFlags.Public | System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.Static)
+                .Where(pr => pr.PropertyType == typeof(string)).Select(pr => pr.Name));
+        var names = new[] { typeof(PanelModel), typeof(PanelSection), typeof(PanelRow) }.SelectMany(StringMembers).OrderBy(n => n).ToArray();
+        Assert.Equal(new[] { "Group", "MapZone", "ReelbugId" }, names);
+        Assert.Empty(typeof(PanelModel).GetFields(System.Reflection.BindingFlags.Public | System.Reflection.BindingFlags.Static).Where(f => f.IsLiteral));
     }
 
     [Fact]
@@ -188,6 +223,6 @@ public class PanelModelTests
     {
         var spot = SpotOf("Greymoor_15#0");
         var p = Caught("Squarb");
-        Assert.Equal(CatchStatus.Evaluate(spot, Engine.Value, p).PNew, PanelModel.Build(new[] { spot }, Engine.Value, p, null).PNew, 12);
+        Assert.Equal(CatchStatus.Evaluate(spot, Engine.Value, p).PNew, PanelModel.Build(new[] { spot }, Engine.Value, p, false).PNew, 12);
     }
 }

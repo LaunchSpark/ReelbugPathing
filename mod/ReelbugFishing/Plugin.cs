@@ -78,7 +78,7 @@ namespace ReelbugFishing
             Plugin.Log.LogInfo($"ZoomIn {mapZone}: progress {progress.CaughtCollectibles.Count}/60 caught, lures "
                                + string.Join(",", progress.OwnedLures.OrderBy(l => l)) + $"; spots placed {placed}/{Plugin.Data.Spots.Count}, "
                                + $"mapped {mapped}; one-offs pending {pending}/11; variants {variants}; "
-                               + $"stale warning: {StaleDataMonitor.Warning ?? "none"}");
+                               + $"stale: {StaleDataMonitor.Stale}");
         }
     }
 }
