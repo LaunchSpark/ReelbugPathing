@@ -108,14 +108,18 @@ share their base scene's map piece, tilemap and save keys (`GameManager.GetBaseS
 ## Tools in this repo
 
 | Script | Purpose |
-|---|---|
+| --- | --- |
 | `tools/scan_scenes.py` | Finds every `ReelbugSource` across scene bundles: group, one-off group, stock FSM, persistence, pool width |
 | `tools/find_refs.py` | Lists components in a scene that reference a GameObject or its parents (what switches it on), dumping referencing FSMs |
-| `tools/check_data.py` | Invariants over `data/reelbug_data.json` that the mod snapshot relies on |
+| `tools/check_data.py` | Invariants over `data/reelbug_data.json` that the mod snapshot relies on, including the unreachable list: fails if an entry's key now names a different scene or object |
 | `tools/extract_reelbug_data.py` | Builds `data/reelbug_data.json`: groups (raw weights), reelbugs, species, zone defaults, sources |
 | `tools/fsm_dump.py` / `tools/find_fsms.py` | Decode and find PlayMaker FSMs (data version 1 and 2) |
 | `tools/save_reader.py` | Reads caught and deposited species and owned lures from `userN.dat` |
-| `tools/pool_odds.py` | Per pool: P(next catch is an uncaught species), expected catches until one, and **stay-until-done** (catches to collect every uncaught species that pool can give: mean / median / p90, plus rolls, which exceed catches with the Lifeblood lure). It simulates the 1.4× state from a fresh start and assumes every cast lands its catch. |
+| `tools/pool_odds.py` | Per pool: P(next catch is an uncaught species), expected catches until one, and **stay-until-done** (catches to collect every uncaught species that pool can give: mean / median / p90, plus rolls, which exceed catches with the Lifeblood lure). It simulates the 1.4× state from a fresh start and assumes every cast lands its catch. `--oneoffs pending\|done` counts each spot's one-off item as still to come or taken (default: read per spot from `--save`, else pending); `--include-unreachable` keeps confirmed unreachable spots. |
+| `tools/export_mod_snapshot.py` | Writes `mod/ReelbugFishing/Resources/snapshot.json`, the data the plugin embeds: the castable spots placed on the map (with their variant, one-off item and unreachable entry), the groups they use and the reelbugs |
+| `tools/export_golden.py` | Writes `mod/ReelbugFishing.Core.Tests/golden.json`: the reference odds from `pool_odds.py` (exact Basic/Lava tables, Monte Carlo Lifeblood tables and rolls per catch, one-off spots, sort cases) that the C# engine is tested against |
+| `tools/unreachable_spots.py` / `tools/unreachable_candidates.py` | Validate and apply `data/unreachable_spots.json`; list candidate unreachable spots |
+| `tools/game_launch.py` / `tools/game_cmd.py` | Start the modded game and drive it through the plugin's developer test channel (see `CLAUDE.md`) |
 
 The game files, the decompiled source and the Python venv live in the git-ignored `gamecode/` folder
 and are never committed.
