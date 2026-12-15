@@ -1,0 +1,13 @@
+<Project>
+  <!-- Paths to the local game install and the Thunderstore Mod Manager profile.
+       Override on the command line: dotnet build -p:SilksongDir=... -p:ProfileDir=... -->
+  <PropertyGroup>
+    <SilksongDir Condition="'$(SilksongDir)' == ''">D:\SteamLibrary\steamapps\common\Hollow Knight Silksong</SilksongDir>
+    <GameManaged>$(SilksongDir)\Hollow Knight Silksong_Data\Managed</GameManaged>
+    <ProfileDir Condition="'$(ProfileDir)' == ''">$(APPDATA)\Thunderstore Mod Manager\DataFolder\HollowKnightSilksong\profiles\ReelbugFishing</ProfileDir>
+    <BepInExCore>$(ProfileDir)\BepInEx\core</BepInExCore>
+    <LangVersion>9.0</LangVersion>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+  </PropertyGroup>
+</Project>

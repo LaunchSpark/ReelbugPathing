@@ -1,0 +1,50 @@
+{
+ "about": "Alternate-state water: sources whose existence depends on game state. Each variant names its object by key plus scene and go, and x where two objects in the scene share a name; extraction and check_data reject a variant that no longer matches. Decoded from the scene FSMs with tools/find_refs.py and tools/fsm_dump.py; see docs/reelbug-mechanics.md. Condition kinds: playerDataBool {field, equals}, playerDataInt {field, op (== >= <), value}, sceneBool {scene, id, equals}, all {conditions}, not {condition}, never, unknown. A variant with attachTo and lure adds an extra section for that lure to the attached spot's panel instead of being its own marker.",
+ "variants": [
+  {
+   "key": "Aqueduct_05#1",
+   "scene": "Aqueduct_05",
+   "go": "Surface Water Region NoFleaGames",
+   "set": "aqueduct_05",
+   "label": "Before the Flea Festival",
+   "condition": {"kind": "not", "condition": {"kind": "all", "conditions": [
+     {"kind": "playerDataInt", "field": "CaravanTroupeLocation", "op": "==", "value": 3},
+     {"kind": "playerDataBool", "field": "FleaGamesStarted", "equals": true}]}},
+   "source": "Aqueduct_05 Caravan_States FSM 'Conditions': Check Location (CaravanTroupeLocation == Aqueduct) -> Check State (FleaGamesStarted -> Festival, which turns this water off); every other path (Pre, Festival Intro, Fleatopia) turns it on"
+  },
+  {
+   "key": "Aqueduct_05_festival#0",
+   "scene": "Aqueduct_05_festival",
+   "go": "Surface Water Region NotPlaying",
+   "set": "aqueduct_05",
+   "label": "During the Flea Festival",
+   "condition": {"kind": "all", "conditions": [
+     {"kind": "playerDataInt", "field": "CaravanTroupeLocation", "op": "==", "value": 3},
+     {"kind": "playerDataBool", "field": "FleaGamesStarted", "equals": true}]},
+   "source": "The Festival state activates 'Festival Loader', which loads the Aqueduct_05_festival sub-scene; this water sits under 'Flea Game - Bouncing/Inactive While Playing' at the same spot as NoFleaGames"
+  },
+  {
+   "key": "Bay_Cave_10#0",
+   "scene": "Bay_Cave_10",
+   "go": "Surface Water Region Boss",
+   "set": "bay_cave_10",
+   "label": "Before the Plasmidia fight, the Lifeblood Lure on the left of the pool hooks Plasmidia",
+   "condition": {"kind": "all", "conditions": [
+     {"kind": "playerDataBool", "field": "encounteredBlueAngel", "equals": false},
+     {"kind": "playerDataBool", "field": "defeatedBlueAngel", "equals": false}]},
+   "lure": "Lifeblood",
+   "attachTo": "Bay_Cave_10#1",
+   "source": "Bay_Cave_10 'Surface Water Region Control' FSM 'Control': encountered or defeated BlueAngel -> Normal on, Boss off; otherwise Normal on, and Boss replaces it while LinecasterToolState == 2 (Lifeblood) and the hero is left of x = 50.8"
+  },
+  {
+   "key": "Bone_East_LavaChallenge#1",
+   "scene": "Bone_East_LavaChallenge",
+   "go": "Lava Box",
+   "x": 17.5,
+   "set": "bone_east_lavachallenge",
+   "label": "Only during the lava challenge's rising lava",
+   "condition": {"kind": "never"},
+   "source": "Battle Scene/Rising Lava/Rising Lava Set, animated on by 'Rise Control' (Rise Antic sets Lava Set Is Active) and off at End"
+  }
+ ]
+}

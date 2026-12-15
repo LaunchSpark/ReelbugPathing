@@ -1,0 +1,41 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <AssemblyName>ReelbugFishing</AssemblyName>
+    <RootNamespace>ReelbugFishing</RootNamespace>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="BepInEx" HintPath="$(BepInExCore)\BepInEx.dll" Private="false" />
+    <Reference Include="0Harmony" HintPath="$(BepInExCore)\0Harmony.dll" Private="false" />
+    <Reference Include="Assembly-CSharp" HintPath="$(GameManaged)\Assembly-CSharp.dll" Private="false" />
+    <Reference Include="UnityEngine" HintPath="$(GameManaged)\UnityEngine.dll" Private="false" />
+    <Reference Include="UnityEngine.CoreModule" HintPath="$(GameManaged)\UnityEngine.CoreModule.dll" Private="false" />
+    <Reference Include="Unity.InputSystem" HintPath="$(GameManaged)\Unity.InputSystem.dll" Private="false" />
+    <Reference Include="UnityEngine.ScreenCaptureModule" HintPath="$(GameManaged)\UnityEngine.ScreenCaptureModule.dll" Private="false" />
+    <Reference Include="UnityEngine.ImageConversionModule" HintPath="$(GameManaged)\UnityEngine.ImageConversionModule.dll" Private="false" />
+    <Reference Include="UnityEngine.Physics2DModule" HintPath="$(GameManaged)\UnityEngine.Physics2DModule.dll" Private="false" />
+    <Reference Include="PlayMaker" HintPath="$(GameManaged)\PlayMaker.dll" Private="false" />
+    <Reference Include="UnityEngine.UI" HintPath="$(GameManaged)\UnityEngine.UI.dll" Private="false" />
+    <Reference Include="TeamCherry.Localization" HintPath="$(GameManaged)\TeamCherry.Localization.dll" Private="false" />
+    <Reference Include="TeamCherry.NestedFadeGroup" HintPath="$(GameManaged)\TeamCherry.NestedFadeGroup.dll" Private="false" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ReelbugFishing.Core\ReelbugFishing.Core.csproj" />
+    <EmbeddedResource Include="Resources\snapshot.json" LogicalName="ReelbugFishing.snapshot.json" />
+  </ItemGroup>
+
+  <!-- Copy the plugin into the mod manager profile after every build. -->
+  <Target Name="Deploy" AfterTargets="Build" Condition="Exists('$(ProfileDir)\BepInEx')">
+    <ItemGroup>
+      <PluginFiles Include="$(OutDir)ReelbugFishing*.dll" />
+    </ItemGroup>
+    <!-- SkipUnchangedFiles: no copy when nothing changed. WarnAndContinue: the running game locks the DLL; quit it to deploy. -->
+    <Copy SourceFiles="@(PluginFiles)" DestinationFolder="$(ProfileDir)\BepInEx\plugins\ReelbugFishing" SkipUnchangedFiles="true" ContinueOnError="WarnAndContinue">
+      <Output TaskParameter="CopiedFiles" ItemName="DeployedFiles" />
+    </Copy>
+    <Message Importance="high" Condition="'@(DeployedFiles)' != ''" Text="Deployed @(DeployedFiles->'%(Filename)%(Extension)') to $(ProfileDir)\BepInEx\plugins\ReelbugFishing" />
+  </Target>
+</Project>
