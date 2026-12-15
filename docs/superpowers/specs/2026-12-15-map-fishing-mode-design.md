@@ -171,8 +171,9 @@ build a data-source seam now, plus a **stale-data check** that covers most of ap
       a fallback only.)
     - An attached variant (the `bay_cave_10` Plasmidia section) is passed to the panel only while it is
       live, so it needs no label either.
-  - **Spots that never bite** (`belltown_room_spare`, `mosstown_02c` use the "No Reelbugs" group) get a
-    dull marker. Their panel shows the header, `0%` and no rows.
+  - **Spots that never bite** (`belltown_room_spare`, `mosstown_02c` use the "No Reelbugs" group) get
+    **no marker** *(changed 2026-12-15, the player's rule: a marker means fish)*. A pool the player has
+    fully caught still has fish and keeps its dull marker.
   - **Unreachable spots** *(added 2026-12-15)*: the code allows a cast at some spots that can't actually
     be fished, such as a lava volume with no visible surface, water with nowhere to stand, or water that
     only exists during a fight.
