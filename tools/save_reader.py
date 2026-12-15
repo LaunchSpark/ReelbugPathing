@@ -60,6 +60,12 @@ def caught_reelbugs(pd: dict) -> dict:
                           + (["Lifeblood"] if pd.get("HasLocketLure") else [])}
 
 
+def persistent_bools(root: dict) -> dict:
+    """SceneData persistent bools {(SceneName, ID): Value} (semi-persistent ones are never saved)."""
+    pb = (root.get("sceneData") or {}).get("persistentBools") or {}
+    return {(e["SceneName"], e["ID"]): bool(e["Value"]) for e in pb.get("serializedList", [])}
+
+
 if __name__ == "__main__":
     pd = find_player_data(decode_save(open(sys.argv[1], "rb").read()))
     print(json.dumps(caught_reelbugs(pd), indent=1))

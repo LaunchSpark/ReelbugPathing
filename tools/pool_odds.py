@@ -2,7 +2,7 @@
 
 Usage:
   python -I pool_odds.py <reelbug_data.json> [--save userN.dat] [--lures Basic,Lava,Lifeblood]
-                         [--sims 20000] [--json out.json]
+                         [--sims 20000] [--json out.json] [--oneoffs pending|done]
 
 Model (each rule cites the game code it mirrors; see docs/reelbug-mechanics.md):
   * ReelbugGroup.GetReelbug: entries whose requiredLureType is set and != equipped lure get weight 0.
@@ -13,6 +13,9 @@ Model (each rule cites the game code it mirrors; see docs/reelbug-mechanics.md):
   * Lifeblood lure: Linecaster Lure FSM re-rolls (Locket Retry) until the roll is
     Lifeblood-attracted; every re-roll updates the 1.4x state.
   * Basic/Lifeblood lures only work in water, the Lava lure only in lava.
+  * One-off items (ReelbugSource.reelbugGroupPersistent): while not yet rolled, each roll first takes the
+    one-off with p = floor(chance)/99, skipping the main group; consumed at roll time. Per spot, from the
+    save's SceneData persistent bools (or --oneoffs). Never lands with the Lifeblood lure (re-rolled away).
 """
 import argparse
 import json
@@ -190,6 +193,38 @@ def first_catch_distribution(entries, reelbugs, lure, sims, rng):
     return dict(out)
 
 
+def oneoff_p1(chance):
+    """ReelbugSource.GetReelbug: Random.Range(1, 100) is an int 1..99; the one-off is taken when it is <= chance."""
+    return math.floor(chance) / 99
+
+
+def spot_first_catch(entries, reelbugs, lure, oneoff_entries, chance, pending, sims, rng):
+    """First-catch distribution at one spot, including its one-off persistent group while that is pending.
+    The one-off roll skips the main group (its 1.4x state does not move) and is consumed at roll time.
+    With the Lifeblood lure the one-off is rolled, is not attracted and is re-rolled away, so it never lands."""
+    base = first_catch_distribution(entries, reelbugs, lure, sims, rng)
+    if lure == "Lifeblood" or not oneoff_entries or not pending:
+        return base
+    p1 = oneoff_p1(chance)
+    st = GroupState(oneoff_entries, reelbugs, lure)
+    out = defaultdict(float)
+    for k, v in base.items():
+        out[k] += (1 - p1) * v
+    for rid, p in zip(st.ids, roll_distribution(st.effective())):
+        out[rid] += p1 * p
+    return {k: v for k, v in out.items() if v > 0}
+
+
+def mean_rolls_first_catch(entries, reelbugs, sims, rng):
+    """Lifeblood lure: mean rolls (each extra one a 0.5 s Locket Retry) until the first attracted catch."""
+    total = 0
+    for _ in range(sims):
+        st = GroupState(entries, reelbugs, "Lifeblood")
+        catch(st, "Lifeblood", reelbugs, rng)
+        total += st.rolls
+    return total / sims
+
+
 def catches_to_first_new(entries, reelbugs, lure, missing, sims, rng, cap=200):
     total, hits = 0, 0
     for _ in range(sims):
@@ -252,6 +287,8 @@ def main():
     ap.add_argument("--sims", type=int, default=20000)
     ap.add_argument("--seed", type=int, default=1)
     ap.add_argument("--json")
+    ap.add_argument("--oneoffs", choices=("pending", "done"),
+                    help="one-off items: default read per spot from --save, else pending")
     a = ap.parse_args()
     rng = random.Random(a.seed)
 
@@ -260,12 +297,13 @@ def main():
     species = {k for k, v in reelbugs.items() if v["isSpecies"]}
     coll_to_rb = {v["collectible"]: k for k, v in reelbugs.items() if v["isSpecies"]}
 
-    caught = set()
+    caught, save_bools = set(), None
     if a.save:
         sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
         import save_reader
-        c = save_reader.caught_reelbugs(save_reader.find_player_data(
-            save_reader.decode_save(open(a.save, "rb").read())))
+        root = save_reader.decode_save(open(a.save, "rb").read())
+        c = save_reader.caught_reelbugs(save_reader.find_player_data(root))
+        save_bools = save_reader.persistent_bools(root)
         caught = {coll_to_rb[n] for n in c["deposited"] + list(c["inBag"]) if n in coll_to_rb}
         save_lures = set(c["ownedLures"])
     else:
@@ -310,6 +348,19 @@ def main():
             if done and finite and not any(x == float("inf") for x in stocks):
                 per_visit = max(max(finite), 1)  # best hole of this pool; a bench rest restocks it
                 done["benchRestsNeeded"] = max(0, math.ceil(done["mean"] / per_visit) - 1)
+            one_offs = []
+            for s in srcs:
+                o = s.get("oneOff")
+                if not o:
+                    continue
+                if a.oneoffs:
+                    pending = a.oneoffs == "pending"
+                else:
+                    pending = not (save_bools or {}).get((o["boolScene"], o["boolId"]), False)
+                p1 = oneoff_p1(o["chance"]) if pending and lure != "Lifeblood" else 0.0
+                one_offs.append({"key": s["key"], "item": ", ".join(e["reelbug"] for e in groups[o["group"]]),
+                                 "pending": pending, "pOneOff": round(100 * p1, 2),
+                                 "pNextNewHere": round(100 * p_new * (1 - p1), 2)})
             rows.append({
                 "pool": gname, "lure": lure,
                 "zoneFallback": any(s["groupIsZoneFallback"] for s in srcs),
@@ -318,6 +369,7 @@ def main():
                 "expCatchesToNew": round(exp_n, 2) if exp_n else None,
                 "newSpeciesHere": new_here,
                 "stayUntilDone": {k: (round(v, 2) if isinstance(v, float) else v) for k, v in done.items()} if done else None,
+                "oneOffSpots": one_offs,
                 "maxCastsPerVisit": "unlimited" if any(x == float("inf") for x in stocks) else
                                     (round(max(x for x in stocks if x is not None), 1) if any(x is not None for x in stocks) else None),
                 "firstCatchDistribution": {reelbugs[k]["displayName"] or k: round(100 * v, 2)
@@ -340,6 +392,10 @@ def main():
             cpv += f" (+{sd['benchRestsNeeded']} bench)"
         print(f"{r['pool'][:26]:26} {r['lure']:9} {r['pNextNew']:>6.1f}% {str(r['expCatchesToNew']):>8} {all_here:>22} "
               f"{rolls:>6} {cpv:>11}  " + ", ".join(f"{n} {p}%" for n, p in r["newSpeciesHere"]))
+        for o in r["oneOffSpots"]:
+            if o["pending"] and o["pOneOff"]:
+                print(f"{'':26} {'':9} one-time item at {o['key']}: {o['item']} {o['pOneOff']}% of the first roll "
+                      f"(P(new) there {o['pNextNewHere']}%)")
     print("\nP(new): next catch is an uncaught species (fresh state). E[->new]: mean catches until one is.\n"
           "all here: catches to collect EVERY uncaught species this pool can give, staying put (mean/median/p90).\n"
           "rolls: mean rolls for that run (> catches only with Lifeblood, each extra roll = a 0.5 s retry).")
