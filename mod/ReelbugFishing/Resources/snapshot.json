@@ -2846,12 +2846,16 @@
    "group": "Swamp Aqueduct High",
    "groupIsZoneFallback": false,
    "anchor": [
-    179.51475350911122,
-    -0.9393616039594002
+    152.62528432602824,
+    0.7209691722587339
    ],
    "sceneSize": [
     265,
     42
+   ],
+   "waterX": [
+    40.2505686520565,
+    265.0
    ],
    "poolWidth": 278.52836971410943,
    "oneOff": null,
@@ -2868,12 +2872,16 @@
    "group": "Swamp Aqueduct Low",
    "groupIsZoneFallback": false,
    "anchor": [
-    134.49062182311172,
-    -0.9393558502197266
+    130.5,
+    0.7209720611572266
    ],
    "sceneSize": [
     261,
     44
+   ],
+   "waterX": [
+    0.0,
+    261.0
    ],
    "poolWidth": 291.3675300812647,
    "oneOff": null,
@@ -2890,12 +2898,16 @@
    "group": "Swamp Aqueduct Low",
    "groupIsZoneFallback": false,
    "anchor": [
-    55.888085104659694,
+    57.179998667094424,
     4.582381248474121
    ],
    "sceneSize": [
     185,
     60
+   ],
+   "waterX": [
+    0.0,
+    114.35999733418885
    ],
    "poolWidth": 116.9438244590583,
    "oneOff": null,
@@ -2919,6 +2931,10 @@
     332,
     100
    ],
+   "waterX": [
+    12.862331090574799,
+    40.304238261431465
+   ],
    "poolWidth": 27.441907170856666,
    "oneOff": null,
    "variant": null,
@@ -2935,11 +2951,15 @@
    "groupIsZoneFallback": false,
    "anchor": [
     258.5459982426728,
-    1.7039661407470703
+    2.042633056640625
    ],
    "sceneSize": [
     332,
     100
+   ],
+   "waterX": [
+    189.0490184353721,
+    328.0429780499735
    ],
    "poolWidth": 138.9939596146014,
    "oneOff": null,
@@ -2979,11 +2999,15 @@
    "groupIsZoneFallback": false,
    "anchor": [
     258.5460058720673,
-    1.7039661407470703
+    2.042633056640625
    ],
    "sceneSize": [
     332,
     100
+   ],
+   "waterX": [
+    189.04902606476662,
+    328.04298567936803
    ],
    "poolWidth": 138.9939596146014,
    "oneOff": null,
@@ -3019,12 +3043,16 @@
    "group": "Swamp Aqueduct High",
    "groupIsZoneFallback": false,
    "anchor": [
-    120.43983517992274,
-    1.2423810958862305
+    120.3399276447301,
+    1.811840534210205
    ],
    "sceneSize": [
     150,
     120
+   ],
+   "waterX": [
+    90.67985528946019,
+    150.0
    ],
    "poolWidth": 59.51995978092509,
    "oneOff": null,
@@ -3041,12 +3069,16 @@
    "group": "Swamp Aqueduct Low",
    "groupIsZoneFallback": false,
    "anchor": [
-    21.80164384015916,
-    -1.9776188135147095
+    27.66700867808936,
+    0.2018405795097351
    ],
    "sceneSize": [
     60,
     20
+   ],
+   "waterX": [
+    0.0,
+    55.33401735617872
    ],
    "poolWidth": 67.06474703203912,
    "oneOff": null,
@@ -3070,6 +3102,10 @@
     132,
     29
    ],
+   "waterX": [
+    79.65837641644248,
+    128.28047221626548
+   ],
    "poolWidth": 48.622095799823,
    "oneOff": null,
    "variant": null,
@@ -3091,6 +3127,10 @@
    "sceneSize": [
     132,
     29
+   ],
+   "waterX": [
+    17.54588995939207,
+    27.605602256462817
    ],
    "poolWidth": 10.059712297070746,
    "oneOff": null,
@@ -3114,6 +3154,10 @@
     132,
     29
    ],
+   "waterX": [
+    42.81589041715574,
+    52.87560271422649
+   ],
    "poolWidth": 10.059712297070746,
    "oneOff": null,
    "variant": null,
@@ -3136,6 +3180,10 @@
     66,
     112
    ],
+   "waterX": [
+    38.264675213305736,
+    63.4140395373654
+   ],
    "poolWidth": 25.14936432405966,
    "oneOff": null,
    "variant": null,
@@ -3151,12 +3199,16 @@
    "group": "Bay Town",
    "groupIsZoneFallback": false,
    "anchor": [
-    782.1317192882416,
+    182.12633317524887,
     2.7505149841308594
    ],
    "sceneSize": [
     300,
     105
+   ],
+   "waterX": [
+    64.25266635049775,
+    300.0
    ],
    "poolWidth": 1435.7581058754877,
    "oneOff": null,
@@ -3173,12 +3225,16 @@
    "group": "Bay Left",
    "groupIsZoneFallback": false,
    "anchor": [
-    -17.228091159377072,
+    31.79177740758223,
     2.7505149841308594
    ],
    "sceneSize": [
     300,
     105
+   ],
+   "waterX": [
+    0.0,
+    63.58355481516446
    ],
    "poolWidth": 161.62329194908307,
    "oneOff": null,
@@ -3195,12 +3251,16 @@
    "group": "Bay Left",
    "groupIsZoneFallback": false,
    "anchor": [
-    13.159404775662551,
+    14.5,
     13.712381362915039
    ],
    "sceneSize": [
     29,
     96
+   ],
+   "waterX": [
+    0.0,
+    29.0
    ],
    "poolWidth": 45.06238166507501,
    "oneOff": null,
@@ -3224,6 +3284,10 @@
     310,
     25
    ],
+   "waterX": [
+    138.10821730005864,
+    183.17059896513365
+   ],
    "poolWidth": 45.06238166507501,
    "oneOff": null,
    "variant": null,
@@ -3246,6 +3310,10 @@
     310,
     25
    ],
+   "waterX": [
+    227.93683231637988,
+    251.031303525393
+   ],
    "poolWidth": 23.094471209013136,
    "oneOff": null,
    "variant": null,
@@ -3262,11 +3330,15 @@
    "groupIsZoneFallback": false,
    "anchor": [
     98.00049754082602,
-    0.652381420135498
+    1.5168406963348389
    ],
    "sceneSize": [
     310,
     25
+   ],
+   "waterX": [
+    88.42474143699758,
+    107.57625364465446
    ],
    "poolWidth": 19.15151220765688,
    "oneOff": null,
@@ -3284,11 +3356,15 @@
    "groupIsZoneFallback": false,
    "anchor": [
     24.22849818169516,
-    0.652381420135498
+    1.5168406963348389
    ],
    "sceneSize": [
     310,
     25
+   ],
+   "waterX": [
+    14.65274207786672,
+    33.8042542855236
    ],
    "poolWidth": 19.15151220765688,
    "oneOff": null,
@@ -3312,6 +3388,10 @@
     130,
     148
    ],
+   "waterX": [
+    4.056417751844947,
+    59.63230532430089
+   ],
    "poolWidth": 55.57588757245594,
    "oneOff": null,
    "variant": null,
@@ -3333,6 +3413,10 @@
    "sceneSize": [
     130,
     148
+   ],
+   "waterX": [
+    50.027276906135285,
+    94.83696176790772
    ],
    "poolWidth": 44.80968486177244,
    "oneOff": null,
@@ -3356,6 +3440,10 @@
     130,
     148
    ],
+   "waterX": [
+    20.555682800225554,
+    40.15992023008209
+   ],
    "poolWidth": 19.60423742985654,
    "oneOff": null,
    "variant": null,
@@ -3371,12 +3459,16 @@
    "group": "White Lake Descent",
    "groupIsZoneFallback": false,
    "anchor": [
-    6.314434532656378,
+    6.649222001740554,
     49.67238426208496
    ],
    "sceneSize": [
     130,
     148
+   ],
+   "waterX": [
+    0.0,
+    13.298444003481109
    ],
    "poolWidth": 13.968018941649461,
    "oneOff": null,
@@ -3400,6 +3492,10 @@
     130,
     148
    ],
+   "waterX": [
+    52.69042519534605,
+    66.65844413699551
+   ],
    "poolWidth": 13.968018941649461,
    "oneOff": null,
    "variant": null,
@@ -3421,6 +3517,10 @@
    "sceneSize": [
     130,
     148
+   ],
+   "waterX": [
+    102.00325799265437,
+    112.01658201661104
    ],
    "poolWidth": 10.01332402395667,
    "oneOff": null,
@@ -3444,6 +3544,10 @@
     90,
     90
    ],
+   "waterX": [
+    8.151466750531199,
+    75.21621378257032
+   ],
    "poolWidth": 67.06474703203912,
    "oneOff": null,
    "variant": null,
@@ -3459,12 +3563,16 @@
    "group": "Bay Kelp Entrance",
    "groupIsZoneFallback": false,
    "anchor": [
-    19.037765502929688,
+    19.680208206176758,
     24.441558837890625
    ],
    "sceneSize": [
     150,
     60
+   ],
+   "waterX": [
+    0.0,
+    39.360416412353516
    ],
    "poolWidth": 40.645301818847656,
    "oneOff": null,
@@ -3488,6 +3596,10 @@
     150,
     60
    ],
+   "waterX": [
+    81.05964279174805,
+    121.7049446105957
+   ],
    "poolWidth": 40.645301818847656,
    "oneOff": null,
    "variant": null,
@@ -3510,6 +3622,10 @@
     220,
     44
    ],
+   "waterX": [
+    60.08732503171541,
+    169.28196820766698
+   ],
    "poolWidth": 109.19464317595157,
    "oneOff": null,
    "variant": null,
@@ -3526,11 +3642,15 @@
    "groupIsZoneFallback": false,
    "anchor": [
     136.2166994804693,
-    -1.287618637084961
+    0.5468406677246094
    ],
    "sceneSize": [
     185,
     26
+   ],
+   "waterX": [
+    121.72506982473828,
+    150.7083291362003
    ],
    "poolWidth": 28.983259311462007,
    "oneOff": null,
@@ -3548,11 +3668,15 @@
    "groupIsZoneFallback": false,
    "anchor": [
     64.41280153483967,
-    0.48238086700439453
+    1.431840419769287
    ],
    "sceneSize": [
     185,
     26
+   ],
+   "waterX": [
+    37.082493679881736,
+    91.74310938979761
    ],
    "poolWidth": 54.660615709915874,
    "oneOff": null,
@@ -3570,11 +3694,15 @@
    "groupIsZoneFallback": false,
    "anchor": [
     149.32247308180195,
-    -1.9276187419891357
+    0.22684061527252197
    ],
    "sceneSize": [
     190,
     40
+   ],
+   "waterX": [
+    112.84659099268583,
+    185.79835517091806
    ],
    "poolWidth": 72.95176417823222,
    "oneOff": null,
@@ -3598,6 +3726,10 @@
     194,
     68
    ],
+   "waterX": [
+    67.82310396926846,
+    96.80636328073047
+   ],
    "poolWidth": 28.983259311462007,
    "oneOff": null,
    "variant": null,
@@ -3619,6 +3751,10 @@
    "sceneSize": [
     194,
     68
+   ],
+   "waterX": [
+    36.633105342559475,
+    65.61636465402148
    ],
    "poolWidth": 28.983259311462007,
    "oneOff": null,
@@ -3642,6 +3778,10 @@
     194,
     68
    ],
+   "waterX": [
+    9.648152623885153,
+    27.400399830365814
+   ],
    "poolWidth": 17.75224720648066,
    "oneOff": null,
    "variant": null,
@@ -3664,6 +3804,10 @@
     194,
     68
    ],
+   "waterX": [
+    142.79842823457648,
+    192.25110978630119
+   ],
    "poolWidth": 49.45268155172471,
    "oneOff": null,
    "variant": null,
@@ -3680,11 +3824,15 @@
    "groupIsZoneFallback": false,
    "anchor": [
     31.133275979094833,
-    -1.2523813620209694
+    0.5644593052566051
    ],
    "sceneSize": [
     80,
     156
+   ],
+   "waterX": [
+    3.8346151851069408,
+    58.431936773082725
    ],
    "poolWidth": 54.597321587975784,
    "oneOff": null,
@@ -3702,11 +3850,15 @@
    "groupIsZoneFallback": false,
    "anchor": [
     87.00851664472066,
-    0.7088680267333984
+    1.545083999633789
    ],
    "sceneSize": [
     126,
     57
+   ],
+   "waterX": [
+    61.61441391858989,
+    112.40261937085143
    ],
    "poolWidth": 50.788205452261536,
    "oneOff": null,
@@ -3723,12 +3875,16 @@
    "group": "Bay Kelp Lower",
    "groupIsZoneFallback": false,
    "anchor": [
-    124.61286702227153,
+    112.60938214807038,
     33.56238102912903
    ],
    "sceneSize": [
     126,
     57
+   ],
+   "waterX": [
+    99.21876429614076,
+    126.0
    ],
    "poolWidth": 50.788205452261536,
    "oneOff": null,
@@ -3752,6 +3908,10 @@
     148,
     38
    ],
+   "waterX": [
+    70.88880908588283,
+    135.04066424607214
+   ],
    "poolWidth": 64.15185516018931,
    "oneOff": null,
    "variant": null,
@@ -3767,12 +3927,16 @@
    "group": "Bay Kelp West",
    "groupIsZoneFallback": false,
    "anchor": [
-    5.697426285998533,
+    17.767747889158503,
     8.224915027618408
    ],
    "sceneSize": [
     148,
     38
+   ],
+   "waterX": [
+    0.0,
+    35.53549577831701
    ],
    "poolWidth": 59.67613898463695,
    "oneOff": null,
@@ -3795,6 +3959,10 @@
    "sceneSize": [
     120,
     120
+   ],
+   "waterX": [
+    12.830617608165085,
+    63.61882306042662
    ],
    "poolWidth": 50.788205452261536,
    "oneOff": null,
@@ -3838,6 +4006,10 @@
     120,
     120
    ],
+   "waterX": [
+    12.830617608165085,
+    63.61882306042662
+   ],
    "poolWidth": 50.788205452261536,
    "oneOff": null,
    "variant": null,
@@ -3854,11 +4026,15 @@
    "groupIsZoneFallback": false,
    "anchor": [
     33.36134222714554,
-    1.5623817443847656
+    1.9718408584594727
    ],
    "sceneSize": [
     190,
     70
+   ],
+   "waterX": [
+    18.507422405400348,
+    48.215262048890736
    ],
    "poolWidth": 29.707839643490388,
    "oneOff": null,
@@ -3882,6 +4058,10 @@
     190,
     70
    ],
+   "waterX": [
+    55.72298967851225,
+    75.77548375489982
+   ],
    "poolWidth": 20.052494076387575,
    "oneOff": null,
    "variant": null,
@@ -3903,6 +4083,10 @@
    "sceneSize": [
     190,
     70
+   ],
+   "waterX": [
+    80.46497197033364,
+    114.13293144779004
    ],
    "poolWidth": 33.66795947745641,
    "oneOff": null,
@@ -3926,6 +4110,10 @@
     190,
     70
    ],
+   "waterX": [
+    0.0844896078885995,
+    12.115986053721144
+   ],
    "poolWidth": 12.031496445832545,
    "oneOff": null,
    "variant": null,
@@ -3947,6 +4135,10 @@
    "sceneSize": [
     64,
     145
+   ],
+   "waterX": [
+    2.3929804770154988,
+    50.17661207111496
    ],
    "poolWidth": 47.78363159409946,
    "oneOff": null,
@@ -3970,6 +4162,10 @@
     64,
     145
    ],
+   "waterX": [
+    31.106651254442795,
+    62.84543612982202
+   ],
    "poolWidth": 31.738784875379224,
    "oneOff": null,
    "variant": null,
@@ -3992,6 +4188,10 @@
     64,
     145
    ],
+   "waterX": [
+    1.4488267640011827,
+    17.318219201690795
+   ],
    "poolWidth": 15.869392437689612,
    "oneOff": null,
    "variant": null,
@@ -4007,12 +4207,16 @@
    "group": "Bay Kelp Lower",
    "groupIsZoneFallback": false,
    "anchor": [
-    3.171217247747336,
+    10.84368703324867,
     29.282381057739258
    ],
    "sceneSize": [
     64,
     145
+   ],
+   "waterX": [
+    0.0,
+    21.68737406649734
    ],
    "poolWidth": 37.03231363750001,
    "oneOff": null,
@@ -4029,12 +4233,16 @@
    "group": "Bay Kelp Lower",
    "groupIsZoneFallback": false,
    "anchor": [
-    16.692827557806595,
+    21.04346514196868,
     5.168867588043213
    ],
    "sceneSize": [
     140,
     45
+   ],
+   "waterX": [
+    0.0,
+    42.08693028393736
    ],
    "poolWidth": 50.788205452261536,
    "oneOff": null,
@@ -4051,12 +4259,16 @@
    "group": "Bay Fort",
    "groupIsZoneFallback": false,
    "anchor": [
-    208.98750755446963,
-    1.2505149841308594
+    200.0,
+    1.8159074783325195
    ],
    "sceneSize": [
     400,
     55
+   ],
+   "waterX": [
+    0.0,
+    400.0
    ],
    "poolWidth": 5251.9732227035565,
    "oneOff": null,
@@ -4073,12 +4285,16 @@
    "group": "Bay Fort Inside",
    "groupIsZoneFallback": false,
    "anchor": [
-    28.171644679392557,
+    27.5,
     7.912381172180176
    ],
    "sceneSize": [
     55,
     148
+   ],
+   "waterX": [
+    0.0,
+    55.0
    ],
    "poolWidth": 67.06474703203912,
    "oneOff": null,
@@ -4095,12 +4311,16 @@
    "group": "Bay Fort",
    "groupIsZoneFallback": false,
    "anchor": [
-    208.98750755446963,
-    1.2505149841308594
+    300.0,
+    1.8159074783325195
    ],
    "sceneSize": [
     600,
     70
+   ],
+   "waterX": [
+    0.0,
+    600.0
    ],
    "poolWidth": 5251.9732227035565,
    "oneOff": null,
@@ -4117,12 +4337,16 @@
    "group": "Bay Blue Island Left",
    "groupIsZoneFallback": false,
    "anchor": [
-    -434.376262683596,
-    1.2505149841308594
+    118.5504048966468,
+    1.8159074783325195
    ],
    "sceneSize": [
     630,
     198
+   ],
+   "waterX": [
+    0.0,
+    237.1008097932936
    ],
    "poolWidth": 1342.9541449537792,
    "oneOff": null,
@@ -4139,12 +4363,16 @@
    "group": "Bay Blue Island",
    "groupIsZoneFallback": false,
    "anchor": [
-    1241.7749945819378,
-    1.2505149841308594
+    501.6694511510432,
+    1.8159074783325195
    ],
    "sceneSize": [
     630,
     198
+   ],
+   "waterX": [
+    373.33890230208635,
+    630.0
    ],
    "poolWidth": 1736.8721845597029,
    "oneOff": null,
@@ -4162,11 +4390,15 @@
    "groupIsZoneFallback": false,
    "anchor": [
     287.0531927008333,
-    1.2505149841308594
+    1.8159074783325195
    ],
    "sceneSize": [
     630,
     198
+   ],
+   "waterX": [
+    267.8804968522729,
+    306.22588854939363
    ],
    "poolWidth": 38.345391697120704,
    "oneOff": null,
@@ -4184,11 +4416,15 @@
    "groupIsZoneFallback": false,
    "anchor": [
     312.5991043975373,
-    1.798940658569336
+    2.090120315551758
    ],
    "sceneSize": [
     360,
     264
+   ],
+   "waterX": [
+    268.6508407612964,
+    356.5473680337782
    ],
    "poolWidth": 87.89652727248176,
    "oneOff": null,
@@ -4205,12 +4441,16 @@
    "group": "Bay Blue Island Basement",
    "groupIsZoneFallback": false,
    "anchor": [
-    283.13075254701835,
-    1.798940658569336
+    197.38917863170172,
+    2.090120315551758
    ],
    "sceneSize": [
     300,
     76
+   ],
+   "waterX": [
+    94.77835726340345,
+    300.0
    ],
    "poolWidth": 376.7047905672298,
    "oneOff": null,
@@ -4227,12 +4467,16 @@
    "group": "Bay Blue Island Basement",
    "groupIsZoneFallback": false,
    "anchor": [
-    -133.26924134946603,
-    1.798940658569336
+    27.541576967074434,
+    2.090120315551758
    ],
    "sceneSize": [
     300,
     76
+   ],
+   "waterX": [
+    0.0,
+    55.08315393414887
    ],
    "poolWidth": 376.7047905672298,
    "oneOff": null,
@@ -4249,12 +4493,16 @@
    "group": "Bay Clam",
    "groupIsZoneFallback": false,
    "anchor": [
-    208.98750755446963,
-    1.2505149841308594
+    300.0,
+    1.8159074783325195
    ],
    "sceneSize": [
     600,
     250
+   ],
+   "waterX": [
+    0.0,
+    600.0
    ],
    "poolWidth": 5251.9732227035565,
    "oneOff": null,
@@ -4271,12 +4519,16 @@
    "group": "Bay Pillars",
    "groupIsZoneFallback": false,
    "anchor": [
-    226.8875071729999,
-    1.8505150079727173
+    200.0,
+    2.1159074902534485
    ],
    "sceneSize": [
     400,
     220
+   ],
+   "waterX": [
+    0.0,
+    400.0
    ],
    "poolWidth": 5251.9732227035565,
    "oneOff": null,
@@ -4293,12 +4545,16 @@
    "group": "Bay Tavern",
    "groupIsZoneFallback": false,
    "anchor": [
-    208.98750755446963,
-    1.2505149841308594
+    300.0,
+    1.8159074783325195
    ],
    "sceneSize": [
     600,
     150
+   ],
+   "waterX": [
+    0.0,
+    600.0
    ],
    "poolWidth": 5251.9732227035565,
    "oneOff": null,
@@ -4315,12 +4571,16 @@
    "group": "Bay Reef Left",
    "groupIsZoneFallback": false,
    "anchor": [
-    -657.3797344379127,
-    1.2505149841308594
+    145.1737214238383,
+    1.8159074783325195
    ],
    "sceneSize": [
     1024,
     150
+   ],
+   "waterX": [
+    0.0,
+    290.3474428476766
    ],
    "poolWidth": 1895.4543545711786,
    "oneOff": null,
@@ -4338,11 +4598,15 @@
    "groupIsZoneFallback": false,
    "anchor": [
     444.83245118099876,
-    1.2505149841308594
+    1.8159074783325195
    ],
    "sceneSize": [
     1024,
     150
+   ],
+   "waterX": [
+    292.0459063132639,
+    597.6189960487336
    ],
    "poolWidth": 305.5730897354697,
    "oneOff": null,
@@ -4359,12 +4623,16 @@
    "group": "Bay Reef Right",
    "groupIsZoneFallback": false,
    "anchor": [
-    1432.7021086360328,
-    1.2505149841308594
+    874.3075653585256,
+    1.8159074783325195
    ],
    "sceneSize": [
     1024,
     150
+   ],
+   "waterX": [
+    724.6151307170512,
+    1024.0
    ],
    "poolWidth": 1416.1739558379631,
    "oneOff": null,
@@ -4381,12 +4649,16 @@
    "group": "Bay Twins",
    "groupIsZoneFallback": false,
    "anchor": [
-    208.98750755446963,
-    1.2505149841308594
+    300.0,
+    1.8159074783325195
    ],
    "sceneSize": [
     600,
     140
+   ],
+   "waterX": [
+    0.0,
+    600.0
    ],
    "poolWidth": 5251.9732227035565,
    "oneOff": null,
@@ -4403,12 +4675,16 @@
    "group": "Bay Mansion",
    "groupIsZoneFallback": false,
    "anchor": [
-    208.98750755446963,
-    1.2505149841308594
+    300.0,
+    1.8159074783325195
    ],
    "sceneSize": [
     600,
     150
+   ],
+   "waterX": [
+    0.0,
+    600.0
    ],
    "poolWidth": 5251.9732227035565,
    "oneOff": null,
@@ -4432,6 +4708,10 @@
     120,
     60
    ],
+   "waterX": [
+    2.9124488830566406,
+    43.5577507019043
+   ],
    "poolWidth": 40.645301818847656,
    "oneOff": null,
    "variant": null,
@@ -4454,6 +4734,10 @@
     120,
     60
    ],
+   "waterX": [
+    66.39665603637695,
+    107.04195785522461
+   ],
    "poolWidth": 40.645301818847656,
    "oneOff": null,
    "variant": null,
@@ -4469,12 +4753,16 @@
    "group": "Bay Open Sea",
    "groupIsZoneFallback": false,
    "anchor": [
-    208.98750755446963,
-    1.2505149841308594
+    300.0,
+    1.8159074783325195
    ],
    "sceneSize": [
     600,
     140
+   ],
+   "waterX": [
+    0.0,
+    600.0
    ],
    "poolWidth": 5251.9732227035565,
    "oneOff": null,
@@ -4491,17 +4779,24 @@
    "group": "Bay Generic",
    "groupIsZoneFallback": true,
    "anchor": [
-    440.33044815063477,
-    1.2505149841308594
+    75.0,
+    1.8159074783325195
    ],
    "sceneSize": [
     150,
     150
    ],
+   "waterX": [
+    0.0,
+    150.0
+   ],
    "poolWidth": 1798.5546054840088,
    "oneOff": null,
    "variant": null,
-   "unreachable": null
+   "unreachable": {
+    "reason": "other",
+    "note": "The pirate intro cutscene room; it can't be revisited after the intro."
+   }
   },
   {
    "key": "Bay_Raft#0",
@@ -4513,12 +4808,16 @@
    "group": "Bay Raft",
    "groupIsZoneFallback": false,
    "anchor": [
-    208.98750755446963,
-    1.2505149841308594
+    300.0,
+    1.8159074783325195
    ],
    "sceneSize": [
     600,
     140
+   ],
+   "waterX": [
+    0.0,
+    600.0
    ],
    "poolWidth": 5251.9732227035565,
    "oneOff": null,
@@ -4535,12 +4834,16 @@
    "group": "Bay Treasure Island",
    "groupIsZoneFallback": false,
    "anchor": [
-    208.98750755446963,
+    300.0,
     49.86051559448242
    ],
    "sceneSize": [
     600,
     200
+   ],
+   "waterX": [
+    0.0,
+    600.0
    ],
    "poolWidth": 5251.9732227035565,
    "oneOff": null,
@@ -4564,9 +4867,21 @@
     55,
     26
    ],
+   "waterX": [
+    20.81898656848412,
+    23.550032175006066
+   ],
    "poolWidth": 2.7310456065219455,
    "oneOff": null,
-   "variant": null,
+   "variant": {
+    "set": "belltown_room_spare_spa",
+    "label": "Once the spa furnishing is bought",
+    "condition": {
+     "kind": "playerDataBool",
+     "field": "BelltownFurnishingSpa",
+     "equals": true
+    }
+   },
    "unreachable": null
   },
   {
@@ -4580,11 +4895,15 @@
    "groupIsZoneFallback": false,
    "anchor": [
     80.39546966552734,
-    -0.13098692893981934
+    1.3695861101150513
    ],
    "sceneSize": [
     155,
     46
+   ],
+   "waterX": [
+    13.024337768554688,
+    147.7666015625
    ],
    "poolWidth": 134.7422637939453,
    "oneOff": null,
@@ -4602,11 +4921,15 @@
    "groupIsZoneFallback": false,
    "anchor": [
     95.4554672241211,
-    -2.3709869384765625
+    0.2495861053466797
    ],
    "sceneSize": [
     164,
     45
+   ],
+   "waterX": [
+    28.084335327148438,
+    162.82659912109375
    ],
    "poolWidth": 134.7422637939453,
    "oneOff": null,
@@ -4623,12 +4946,16 @@
    "group": "Lava Marrow Left",
    "groupIsZoneFallback": false,
    "anchor": [
-    77.23546600341797,
+    72.43216705322266,
     4.799013137817383
    ],
    "sceneSize": [
     135,
     75
+   ],
+   "waterX": [
+    9.864334106445312,
+    135.0
    ],
    "poolWidth": 134.7422637939453,
    "oneOff": null,
@@ -4645,12 +4972,16 @@
    "group": "Lava Dock High",
    "groupIsZoneFallback": false,
    "anchor": [
-    36.20440101623535,
-    -0.02098703384399414
+    23.5,
+    1.4245860576629639
    ],
    "sceneSize": [
     47,
     83
+   ],
+   "waterX": [
+    0.0,
+    47.0
    ],
    "poolWidth": 134.7422637939453,
    "oneOff": null,
@@ -4667,12 +4998,16 @@
    "group": "Lava Fields Left",
    "groupIsZoneFallback": false,
    "anchor": [
-    161.55432891845703,
-    -1.7509870529174805
+    81.0,
+    0.5595860481262207
    ],
    "sceneSize": [
     162,
     35
+   ],
+   "waterX": [
+    0.0,
+    162.0
    ],
    "poolWidth": 339.66363525390625,
    "oneOff": null,
@@ -4689,12 +5024,16 @@
    "group": "Lava Fields Left",
    "groupIsZoneFallback": false,
    "anchor": [
-    157.78314971923828,
-    -2.19098699092865
+    161.92189407348633,
+    0.339586079120636
    ],
    "sceneSize": [
     330,
     35
+   ],
+   "waterX": [
+    0.0,
+    323.84378814697266
    ],
    "poolWidth": 332.12127685546875,
    "oneOff": null,
@@ -4711,12 +5050,16 @@
    "group": "Lava Fields Left",
    "groupIsZoneFallback": false,
    "anchor": [
-    33.92583084106445,
-    1.1290130615234375
+    20.0,
+    1.9995861053466797
    ],
    "sceneSize": [
     40,
     190
+   ],
+   "waterX": [
+    0.0,
+    40.0
    ],
    "poolWidth": 134.7422637939453,
    "oneOff": null,
@@ -4733,12 +5076,16 @@
    "group": "Lava Fields_Mid",
    "groupIsZoneFallback": false,
    "anchor": [
-    79.89878771411259,
-    1.1290130615234375
+    76.21099381942349,
+    1.9995861053466797
    ],
    "sceneSize": [
     150,
     50
+   ],
+   "waterX": [
+    2.4219876388469856,
+    150.0
    ],
    "poolWidth": 154.9536001505312,
    "oneOff": null,
@@ -4755,12 +5102,16 @@
    "group": "Lava Fields_Mid",
    "groupIsZoneFallback": false,
    "anchor": [
-    54.010128021240234,
-    0.05901312828063965
+    50.0,
+    1.4645861387252808
    ],
    "sceneSize": [
     100,
     97
+   ],
+   "waterX": [
+    0.0,
+    100.0
    ],
    "poolWidth": 134.7422637939453,
    "oneOff": null,
@@ -4778,11 +5129,15 @@
    "groupIsZoneFallback": false,
    "anchor": [
     95.05006408691406,
-    -0.460986852645874
+    1.204586148262024
    ],
    "sceneSize": [
     180,
     32
+   ],
+   "waterX": [
+    70.710693359375,
+    119.38943481445312
    ],
    "poolWidth": 48.678741455078125,
    "oneOff": null,
@@ -4799,12 +5154,16 @@
    "group": "Lava Fields Right",
    "groupIsZoneFallback": false,
    "anchor": [
-    187.4721074881345,
-    2.0690131187438965
+    70.0,
+    2.469586133956909
    ],
    "sceneSize": [
     140,
     80
+   ],
+   "waterX": [
+    0.0,
+    140.0
    ],
    "poolWidth": 385.35813793197303,
    "oneOff": null,
@@ -4821,12 +5180,16 @@
    "group": "Lava Fields Right",
    "groupIsZoneFallback": false,
    "anchor": [
-    47.57211073062717,
-    1.2490129470825195
+    120.12558984830684,
+    2.0595860481262207
    ],
    "sceneSize": [
     309,
     75
+   ],
+   "waterX": [
+    0.0,
+    240.2511796966137
    ],
    "poolWidth": 385.35813793197303,
    "oneOff": null,
@@ -4843,12 +5206,16 @@
    "group": "Lava Fields Right",
    "groupIsZoneFallback": false,
    "anchor": [
-    448.97212274692356,
-    1.2490129470825195
+    282.6465268904685,
+    2.0595860481262207
    ],
    "sceneSize": [
     309,
     75
+   ],
+   "waterX": [
+    256.29305378093704,
+    309.0
    ],
    "poolWidth": 385.35813793197303,
    "oneOff": {
@@ -4870,12 +5237,16 @@
    "group": "Lava",
    "groupIsZoneFallback": false,
    "anchor": [
-    47.325467109680176,
-    -1.5209868550300598
+    14.5,
+    0.674586147069931
    ],
    "sceneSize": [
     29,
     289
+   ],
+   "waterX": [
+    0.0,
+    29.0
    ],
    "poolWidth": 134.7422637939453,
    "oneOff": null,
@@ -4892,12 +5263,16 @@
    "group": "Lava",
    "groupIsZoneFallback": false,
    "anchor": [
-    32.455467224121094,
-    -1.4209990501403809
+    14.5,
+    0.7245800495147705
    ],
    "sceneSize": [
     29,
     289
+   ],
+   "waterX": [
+    0.0,
+    29.0
    ],
    "poolWidth": 134.7422637939453,
    "oneOff": null,
@@ -4921,11 +5296,15 @@
    "groupIsZoneFallback": false,
    "anchor": [
     260.61756776176117,
-    1.6123809814453125
+    1.996840476989746
    ],
    "sceneSize": [
     315,
     82
+   ],
+   "waterX": [
+    243.69419833979464,
+    277.5409371837277
    ],
    "poolWidth": 33.84673884393305,
    "oneOff": {
@@ -4948,16 +5327,23 @@
    "groupIsZoneFallback": true,
    "anchor": [
     156.5188130591614,
-    1.2823810577392578
+    1.8318405151367188
    ],
    "sceneSize": [
     175,
     22
    ],
+   "waterX": [
+    142.55049128641485,
+    170.48713483190795
+   ],
    "poolWidth": 27.936643545493098,
    "oneOff": null,
    "variant": null,
-   "unreachable": null
+   "unreachable": {
+    "reason": "other",
+    "note": "Verdania pool: a special interaction makes the reelbugs disappear, so none can be caught here."
+   }
   },
   {
    "key": "Clover_01b#0",
@@ -4970,16 +5356,23 @@
    "groupIsZoneFallback": true,
    "anchor": [
     89.5188130591614,
-    -0.5176188945770264
+    0.9318405389785767
    ],
    "sceneSize": [
     175,
     21
    ],
+   "waterX": [
+    75.55049128641485,
+    103.48713483190795
+   ],
    "poolWidth": 27.936643545493098,
    "oneOff": null,
    "variant": null,
-   "unreachable": null
+   "unreachable": {
+    "reason": "other",
+    "note": "Verdania pool: a special interaction makes the reelbugs disappear, so none can be caught here."
+   }
   },
   {
    "key": "Clover_01b#1",
@@ -4992,16 +5385,23 @@
    "groupIsZoneFallback": true,
    "anchor": [
     156.5188130591614,
-    1.2823810577392578
+    1.8318405151367188
    ],
    "sceneSize": [
     175,
     21
    ],
+   "waterX": [
+    142.55049128641485,
+    170.48713483190795
+   ],
    "poolWidth": 27.936643545493098,
    "oneOff": null,
    "variant": null,
-   "unreachable": null
+   "unreachable": {
+    "reason": "other",
+    "note": "Verdania pool: a special interaction makes the reelbugs disappear, so none can be caught here."
+   }
   },
   {
    "key": "Clover_02c#0",
@@ -5020,10 +5420,17 @@
     209,
     75
    ],
+   "waterX": [
+    144.23013649217455,
+    196.41075932884496
+   ],
    "poolWidth": 52.18062283667041,
    "oneOff": null,
    "variant": null,
-   "unreachable": null
+   "unreachable": {
+    "reason": "other",
+    "note": "Verdania pool: a special interaction makes the reelbugs disappear, so none can be caught here."
+   }
   },
   {
    "key": "Clover_02c#1",
@@ -5042,10 +5449,17 @@
     209,
     75
    ],
+   "waterX": [
+    156.29518578425177,
+    196.49112501740183
+   ],
    "poolWidth": 40.19593923315006,
    "oneOff": null,
    "variant": null,
-   "unreachable": null
+   "unreachable": {
+    "reason": "other",
+    "note": "Verdania pool: a special interaction makes the reelbugs disappear, so none can be caught here."
+   }
   },
   {
    "key": "Clover_02c#2",
@@ -5064,10 +5478,17 @@
     209,
     75
    ],
+   "waterX": [
+    63.52375205613339,
+    98.03308291784538
+   ],
    "poolWidth": 34.50933086171199,
    "oneOff": null,
    "variant": null,
-   "unreachable": null
+   "unreachable": {
+    "reason": "other",
+    "note": "Verdania pool: a special interaction makes the reelbugs disappear, so none can be caught here."
+   }
   },
   {
    "key": "Clover_02c#3",
@@ -5086,10 +5507,17 @@
     209,
     75
    ],
+   "waterX": [
+    10.951074407046235,
+    60.78856949046212
+   ],
    "poolWidth": 49.83749508341589,
    "oneOff": null,
    "variant": null,
-   "unreachable": null
+   "unreachable": {
+    "reason": "other",
+    "note": "Verdania pool: a special interaction makes the reelbugs disappear, so none can be caught here."
+   }
   },
   {
    "key": "Clover_03#0",
@@ -5101,17 +5529,24 @@
    "group": "Verdania",
    "groupIsZoneFallback": true,
    "anchor": [
-    -13.196299067820291,
+    10.168037224099635,
     62.5623836517334
    ],
    "sceneSize": [
     30,
     176
    ],
+   "waterX": [
+    0.0,
+    20.33607444819927
+   ],
    "poolWidth": 67.06474703203912,
    "oneOff": null,
    "variant": null,
-   "unreachable": null
+   "unreachable": {
+    "reason": "other",
+    "note": "Verdania pool: a special interaction makes the reelbugs disappear, so none can be caught here."
+   }
   },
   {
    "key": "Clover_04b#0",
@@ -5123,17 +5558,24 @@
    "group": "Verdania",
    "groupIsZoneFallback": true,
    "anchor": [
-    174.2535859375057,
+    124.28914651116975,
     10.782381057739258
    ],
    "sceneSize": [
     200,
     95
    ],
+   "waterX": [
+    48.578293022339494,
+    200.0
+   ],
    "poolWidth": 251.35058583033242,
    "oneOff": null,
    "variant": null,
-   "unreachable": null
+   "unreachable": {
+    "reason": "other",
+    "note": "Verdania pool: a special interaction makes the reelbugs disappear, so none can be caught here."
+   }
   },
   {
    "key": "Clover_04b#1",
@@ -5145,17 +5587,24 @@
    "group": "Verdania",
    "groupIsZoneFallback": true,
    "anchor": [
-    -78.7464140624943,
+    23.464439426335957,
     11.162382125854492
    ],
    "sceneSize": [
     200,
     95
    ],
+   "waterX": [
+    0.0,
+    46.928878852671915
+   ],
    "poolWidth": 251.35058583033242,
    "oneOff": null,
    "variant": null,
-   "unreachable": null
+   "unreachable": {
+    "reason": "other",
+    "note": "Verdania pool: a special interaction makes the reelbugs disappear, so none can be caught here."
+   }
   },
   {
    "key": "Clover_06#0",
@@ -5168,16 +5617,23 @@
    "groupIsZoneFallback": true,
    "anchor": [
     144.7507872781789,
-    2.262380599975586
+    2.321840286254883
    ],
    "sceneSize": [
     270,
     30
    ],
+   "waterX": [
+    102.41623061090831,
+    187.0853439454495
+   ],
    "poolWidth": 84.66911333454118,
    "oneOff": null,
    "variant": null,
-   "unreachable": null
+   "unreachable": {
+    "reason": "other",
+    "note": "Verdania pool: a special interaction makes the reelbugs disappear, so none can be caught here."
+   }
   },
   {
    "key": "Clover_10#0",
@@ -5190,16 +5646,23 @@
    "groupIsZoneFallback": true,
    "anchor": [
     84.78440225796385,
-    1.0423812866210938
+    1.7118406295776367
    ],
    "sceneSize": [
     136,
     54
    ],
+   "waterX": [
+    66.34159476490163,
+    103.22720975102607
+   ],
    "poolWidth": 36.88561498612444,
    "oneOff": null,
    "variant": null,
-   "unreachable": null
+   "unreachable": {
+    "reason": "other",
+    "note": "Verdania pool: a special interaction makes the reelbugs disappear, so none can be caught here."
+   }
   },
   {
    "key": "Clover_10#1",
@@ -5218,10 +5681,17 @@
     136,
     54
    ],
+   "waterX": [
+    117.40522518634259,
+    135.00986403683203
+   ],
    "poolWidth": 17.604638850489437,
    "oneOff": null,
    "variant": null,
-   "unreachable": null
+   "unreachable": {
+    "reason": "other",
+    "note": "Verdania pool: a special interaction makes the reelbugs disappear, so none can be caught here."
+   }
   },
   {
    "key": "Clover_16#0",
@@ -5233,17 +5703,24 @@
    "group": "Verdania",
    "groupIsZoneFallback": true,
    "anchor": [
-    114.9461798750508,
+    110.70690317951562,
     14.702383041381836
    ],
    "sceneSize": [
     140,
     100
    ],
+   "waterX": [
+    81.41380635903124,
+    140.0
+   ],
    "poolWidth": 67.06474703203912,
    "oneOff": null,
    "variant": null,
-   "unreachable": null
+   "unreachable": {
+    "reason": "other",
+    "note": "Verdania pool: a special interaction makes the reelbugs disappear, so none can be caught here."
+   }
   },
   {
    "key": "Clover_16#1",
@@ -5262,10 +5739,17 @@
     140,
     100
    ],
+   "waterX": [
+    47.81819224881792,
+    83.0272301075679
+   ],
    "poolWidth": 35.20903785874998,
    "oneOff": null,
    "variant": null,
-   "unreachable": null
+   "unreachable": {
+    "reason": "other",
+    "note": "Verdania pool: a special interaction makes the reelbugs disappear, so none can be caught here."
+   }
   },
   {
    "key": "Clover_16#2",
@@ -5277,17 +5761,24 @@
    "group": "Verdania",
    "groupIsZoneFallback": true,
    "anchor": [
-    138.19617224565627,
+    122.33189936481836,
     58.80537986755371
    ],
    "sceneSize": [
     140,
     100
    ],
+   "waterX": [
+    104.66379872963671,
+    140.0
+   ],
    "poolWidth": 67.06474703203912,
    "oneOff": null,
    "variant": null,
-   "unreachable": null
+   "unreachable": {
+    "reason": "other",
+    "note": "Verdania pool: a special interaction makes the reelbugs disappear, so none can be caught here."
+   }
   },
   {
    "key": "Clover_16#3",
@@ -5306,10 +5797,17 @@
     140,
     100
    ],
+   "waterX": [
+    16.371574241485177,
+    39.69754407700475
+   ],
    "poolWidth": 23.325969835519572,
    "oneOff": null,
    "variant": null,
-   "unreachable": null
+   "unreachable": {
+    "reason": "other",
+    "note": "Verdania pool: a special interaction makes the reelbugs disappear, so none can be caught here."
+   }
   },
   {
    "key": "Clover_18#0",
@@ -5321,17 +5819,24 @@
    "group": "Verdania",
    "groupIsZoneFallback": true,
    "anchor": [
-    143.17651750522054,
-    2.1223812103271484
+    104.30354400908527,
+    2.251840591430664
    ],
    "sceneSize": [
     195,
     80
    ],
+   "waterX": [
+    13.607088018170543,
+    195.0
+   ],
    "poolWidth": 259.1388589741,
    "oneOff": null,
    "variant": null,
-   "unreachable": null
+   "unreachable": {
+    "reason": "other",
+    "note": "Verdania pool: a special interaction makes the reelbugs disappear, so none can be caught here."
+   }
   },
   {
    "key": "Clover_19#0",
@@ -5350,10 +5855,17 @@
     100,
     30
    ],
+   "waterX": [
+    24.00741081857859,
+    63.1670426563046
+   ],
    "poolWidth": 39.15963183772601,
    "oneOff": null,
    "variant": null,
-   "unreachable": null
+   "unreachable": {
+    "reason": "other",
+    "note": "Verdania pool: a special interaction makes the reelbugs disappear, so none can be caught here."
+   }
   },
   {
    "key": "Clover_21#0",
@@ -5366,16 +5878,23 @@
    "groupIsZoneFallback": true,
    "anchor": [
     54.331126729766765,
-    -0.7376194000244141
+    0.8218402862548828
    ],
    "sceneSize": [
     170,
     26
    ],
+   "waterX": [
+    18.346751624467743,
+    90.31550183506579
+   ],
    "poolWidth": 71.96875021059805,
    "oneOff": null,
    "variant": null,
-   "unreachable": null
+   "unreachable": {
+    "reason": "other",
+    "note": "Verdania pool: a special interaction makes the reelbugs disappear, so none can be caught here."
+   }
   },
   {
    "key": "Crawl_02#0",
@@ -5387,12 +5906,16 @@
    "group": "Moss Crawl",
    "groupIsZoneFallback": false,
    "anchor": [
-    5.716112605417948,
-    -1.6376187801361084
+    15.0,
+    0.37184059619903564
    ],
    "sceneSize": [
     30,
     150
+   ],
+   "waterX": [
+    0.0,
+    30.0
    ],
    "poolWidth": 67.06474703203912,
    "oneOff": null,
@@ -5409,12 +5932,16 @@
    "group": "Lava Dock Mid",
    "groupIsZoneFallback": false,
    "anchor": [
-    119.19425380277335,
-    -1.3809869289398193
+    79.99035016923608,
+    0.7445861101150513
    ],
    "sceneSize": [
     125,
     101
+   ],
+   "waterX": [
+    34.98070033847216,
+    125.0
    ],
    "poolWidth": 168.42710692860237,
    "oneOff": null,
@@ -5431,12 +5958,16 @@
    "group": "Lava Dock Mid",
    "groupIsZoneFallback": false,
    "anchor": [
-    64.19425380277335,
-    -1.9709869623184204
+    47.0,
+    0.44958609342575073
    ],
    "sceneSize": [
     94,
     120
+   ],
+   "waterX": [
+    0.0,
+    94.0
    ],
    "poolWidth": 168.42710692860237,
    "oneOff": null,
@@ -5454,11 +5985,15 @@
    "groupIsZoneFallback": false,
    "anchor": [
     94.55546569824219,
-    -1.5679869651794434
+    0.6510860919952393
    ],
    "sceneSize": [
     163,
     80
+   ],
+   "waterX": [
+    27.18433380126953,
+    161.92659759521484
    ],
    "poolWidth": 134.7422637939453,
    "oneOff": null,
@@ -5475,12 +6010,16 @@
    "group": "Lava",
    "groupIsZoneFallback": false,
    "anchor": [
-    94.55546569824219,
-    -1.3809869289398193
+    68.59216690063477,
+    0.7445861101150513
    ],
    "sceneSize": [
     110,
     78
+   ],
+   "waterX": [
+    27.18433380126953,
+    110.0
    ],
    "poolWidth": 134.7422637939453,
    "oneOff": null,
@@ -5497,12 +6036,16 @@
    "group": "Lava Dock Mid",
    "groupIsZoneFallback": false,
    "anchor": [
-    13.94497995999177,
-    -0.1209869384765625
+    14.55174211762369,
+    1.3745861053466797
    ],
    "sceneSize": [
     30,
     105
+   ],
+   "waterX": [
+    0.0,
+    29.10348423524738
    ],
    "poolWidth": 30.31700855051122,
    "oneOff": null,
@@ -5520,12 +6063,13 @@
    "groupIsZoneFallback": false,
    "anchor": [
     141.01772689819336,
-    0.38901329040527344
+    1.6295862197875977
    ],
    "sceneSize": [
     30,
     18
    ],
+   "waterX": null,
    "poolWidth": 67.37113189697266,
    "oneOff": null,
    "variant": null,
@@ -5541,12 +6085,16 @@
    "group": "Lava",
    "groupIsZoneFallback": false,
    "anchor": [
-    95.05006408691406,
-    -0.460986852645874
+    90.3553466796875,
+    1.204586148262024
    ],
    "sceneSize": [
     110,
     35
+   ],
+   "waterX": [
+    70.710693359375,
+    110.0
    ],
    "poolWidth": 48.678741455078125,
    "oneOff": null,
@@ -5563,12 +6111,16 @@
    "group": "Lava",
    "groupIsZoneFallback": false,
    "anchor": [
-    49.3654670715332,
-    2.2490129470825195
+    38.5,
+    2.5595860481262207
    ],
    "sceneSize": [
     77,
     35
+   ],
+   "waterX": [
+    0.0,
+    77.0
    ],
    "poolWidth": 134.7422637939453,
    "oneOff": null,
@@ -5586,11 +6138,15 @@
    "groupIsZoneFallback": false,
    "anchor": [
     41.99358020543889,
-    -0.6816436340241125
+    0.14543995844621804
    ],
    "sceneSize": [
     148,
     77
+   ],
+   "waterX": [
+    34.85989460596761,
+    49.12726580491017
    ],
    "poolWidth": 14.267371198942556,
    "oneOff": null,
@@ -5607,12 +6163,16 @@
    "group": "Lava Dock Low",
    "groupIsZoneFallback": false,
    "anchor": [
-    51.370147705078125,
+    24.0,
     14.739013671875
    ],
    "sceneSize": [
     48,
     67
+   ],
+   "waterX": [
+    0.0,
+    48.0
    ],
    "poolWidth": 134.7422637939453,
    "oneOff": null,
@@ -5629,12 +6189,16 @@
    "group": "Lava Dock Low",
    "groupIsZoneFallback": false,
    "anchor": [
-    27.510857582092285,
-    -1.210986852645874
+    17.5,
+    0.8295861482620239
    ],
    "sceneSize": [
     35,
     76
+   ],
+   "waterX": [
+    0.0,
+    35.0
    ],
    "poolWidth": 134.7422637939453,
    "oneOff": null,
@@ -5651,12 +6215,16 @@
    "group": "Lava Dock Low",
    "groupIsZoneFallback": false,
    "anchor": [
-    29.825467109680176,
-    0.18901300430297852
+    14.5,
+    1.5295860767364502
    ],
    "sceneSize": [
     29,
     77
+   ],
+   "waterX": [
+    0.0,
+    29.0
    ],
    "poolWidth": 134.7422637939453,
    "oneOff": null,
@@ -5673,12 +6241,16 @@
    "group": "Lava Marrow Right",
    "groupIsZoneFallback": false,
    "anchor": [
-    46.96148681640625,
-    0.6378459930419922
+    37.5,
+    1.754002571105957
    ],
    "sceneSize": [
     75,
     39
+   ],
+   "waterX": [
+    0.0,
+    75.0
    ],
    "poolWidth": 134.7422637939453,
    "oneOff": null,
@@ -5695,12 +6267,16 @@
    "group": "Swamp Sinners Low",
    "groupIsZoneFallback": false,
    "anchor": [
-    11.579559794749002,
-    -1.1776187419891357
+    20.0,
+    0.601840615272522
    ],
    "sceneSize": [
     40,
     130
+   ],
+   "waterX": [
+    0.0,
+    40.0
    ],
    "poolWidth": 67.06474703203912,
    "oneOff": null,
@@ -5717,12 +6293,16 @@
    "group": "Swamp Sinners Mid",
    "groupIsZoneFallback": false,
    "anchor": [
-    15.463706325788735,
+    17.37238059875449,
     15.872381210327148
    ],
    "sceneSize": [
     110,
     90
+   ],
+   "waterX": [
+    0.0,
+    34.74476119750898
    ],
    "poolWidth": 38.56210974344049,
    "oneOff": null,
@@ -5746,6 +6326,10 @@
     110,
     90
    ],
+   "waterX": [
+    36.312652522183726,
+    74.87476226562421
+   ],
    "poolWidth": 38.56210974344049,
    "oneOff": null,
    "variant": null,
@@ -5761,12 +6345,16 @@
    "group": "Swamp Sinners High",
    "groupIsZoneFallback": false,
    "anchor": [
-    69.48598620930352,
-    -0.6476187705993652
+    70.9378333997779,
+    0.8668406009674072
    ],
    "sceneSize": [
     352,
     31
+   ],
+   "waterX": [
+    0.0,
+    141.8756667995558
    ],
    "poolWidth": 144.77936118050457,
    "oneOff": null,
@@ -5783,12 +6371,16 @@
    "group": "Swamp Sinners High",
    "groupIsZoneFallback": false,
    "anchor": [
-    337.8508293904124,
+    331.2441477307134,
     6.082381248474121
    ],
    "sceneSize": [
     352,
     31
+   ],
+   "waterX": [
+    310.4882954614268,
+    352.0
    ],
    "poolWidth": 54.725067857971226,
    "oneOff": null,
@@ -5805,12 +6397,16 @@
    "group": "Swamp Sinners High",
    "groupIsZoneFallback": false,
    "anchor": [
-    13.511056097708206,
+    15.0,
     6.382381439208984
    ],
    "sceneSize": [
     30,
     190
+   ],
+   "waterX": [
+    0.0,
+    30.0
    ],
    "poolWidth": 34.36413909787552,
    "oneOff": null,
@@ -5828,11 +6424,15 @@
    "groupIsZoneFallback": false,
    "anchor": [
     94.26579775082791,
-    0.7423810958862305
+    1.561840534210205
    ],
    "sceneSize": [
     180,
     52
+   ],
+   "waterX": [
+    11.86266534189599,
+    176.66893015975984
    ],
    "poolWidth": 164.80626481786385,
    "oneOff": null,
@@ -5856,6 +6456,10 @@
     180,
     52
    ],
+   "waterX": [
+    0.6233207434984251,
+    39.84543753847311
+   ],
    "poolWidth": 39.22211679497468,
    "oneOff": null,
    "variant": null,
@@ -5877,6 +6481,10 @@
    "sceneSize": [
     160,
     80
+   ],
+   "waterX": [
+    97.80904893400043,
+    121.32357594645941
    ],
    "poolWidth": 23.514527012458984,
    "oneOff": null,
@@ -5900,6 +6508,10 @@
     160,
     80
    ],
+   "waterX": [
+    127.39245909602414,
+    158.24156739318914
+   ],
    "poolWidth": 30.849108297165003,
    "oneOff": null,
    "variant": null,
@@ -5921,6 +6533,10 @@
    "sceneSize": [
     160,
     80
+   ],
+   "waterX": [
+    100.28883493151875,
+    116.87021113892229
    ],
    "poolWidth": 16.581376207403537,
    "oneOff": null,
@@ -5944,6 +6560,10 @@
     140,
     40
    ],
+   "waterX": [
+    12.708985709537046,
+    47.07312480741257
+   ],
    "poolWidth": 34.36413909787552,
    "oneOff": null,
    "variant": null,
@@ -5959,12 +6579,16 @@
    "group": "Swamp Sinners Low",
    "groupIsZoneFallback": false,
    "anchor": [
-    11.579559794749002,
-    -1.0776188373565674
+    22.5,
+    0.6518405675888062
    ],
    "sceneSize": [
     45,
     32
+   ],
+   "waterX": [
+    0.0,
+    45.0
    ],
    "poolWidth": 67.06474703203912,
    "oneOff": null,
@@ -5988,6 +6612,10 @@
     120,
     140
    ],
+   "waterX": [
+    12.360441095288706,
+    46.90859248099855
+   ],
    "poolWidth": 34.54815138570984,
    "oneOff": null,
    "variant": null,
@@ -6003,12 +6631,16 @@
    "group": "Greymoor Low",
    "groupIsZoneFallback": false,
    "anchor": [
-    134.52204209072806,
-    -1.785719185443213
+    134.05529259617288,
+    0.3722057338140985
    ],
    "sceneSize": [
     161,
     38
+   ],
+   "waterX": [
+    107.11058519234575,
+    161.0
    ],
    "poolWidth": 54.822913796764624,
    "oneOff": null,
@@ -6026,11 +6658,15 @@
    "groupIsZoneFallback": false,
    "anchor": [
     103.37164544233201,
-    0.07238125801086426
+    1.226840615272522
    ],
    "sceneSize": [
     180,
     35
+   ],
+   "waterX": [
+    69.83927192631245,
+    136.90401895835157
    ],
    "poolWidth": 67.06474703203912,
    "oneOff": null,
@@ -6048,11 +6684,15 @@
    "groupIsZoneFallback": false,
    "anchor": [
     117.71182131899604,
-    -0.26761889457702637
+    1.0568405389785767
    ],
    "sceneSize": [
     180,
     23
+   ],
+   "waterX": [
+    102.48088162667432,
+    132.94276101131777
    ],
    "poolWidth": 30.461879384643453,
    "oneOff": null,
@@ -6070,11 +6710,15 @@
    "groupIsZoneFallback": false,
    "anchor": [
     64.0518252862812,
-    -0.26761889457702637
+    1.0568405389785767
    ],
    "sceneSize": [
     180,
     23
+   ],
+   "waterX": [
+    48.820885593959474,
+    79.28276497860293
    ],
    "poolWidth": 30.461879384643453,
    "oneOff": null,
@@ -6091,12 +6735,16 @@
    "group": "Greymoor Craw",
    "groupIsZoneFallback": false,
    "anchor": [
-    41.21384744313764,
+    39.0,
     3.592381000518799
    ],
    "sceneSize": [
     78,
     84
+   ],
+   "waterX": [
+    0.0,
+    78.0
    ],
    "poolWidth": 85.50755331377695,
    "oneOff": {
@@ -6125,6 +6773,10 @@
     220,
     141
    ],
+   "waterX": [
+    60.48638140939329,
+    212.22038228960264
+   ],
    "poolWidth": 151.73400088020935,
    "oneOff": null,
    "variant": null,
@@ -6141,11 +6793,15 @@
    "groupIsZoneFallback": false,
    "anchor": [
     60.63634011073373,
-    1.492380142211914
+    1.9368400573730469
    ],
    "sceneSize": [
     171,
     60
+   ],
+   "waterX": [
+    31.52440180949725,
+    89.7482784119702
    ],
    "poolWidth": 58.223876602472956,
    "oneOff": {
@@ -6174,6 +6830,10 @@
     80,
     25
    ],
+   "waterX": [
+    9.747743219840686,
+    67.42347615539484
+   ],
    "poolWidth": 57.67573293555415,
    "oneOff": null,
    "variant": null,
@@ -6195,6 +6855,10 @@
    "sceneSize": [
     84,
     26
+   ],
+   "waterX": [
+    18.830830415210585,
+    39.39262583068012
    ],
    "poolWidth": 20.561795415469533,
    "oneOff": null,
@@ -6218,6 +6882,10 @@
     50,
     100
    ],
+   "waterX": [
+    34.26294296444809,
+    39.29280214129443
+   ],
    "poolWidth": 5.029859176846344,
    "oneOff": {
     "group": "Item Rosary String Large",
@@ -6238,12 +6906,16 @@
    "group": "Citadel Junk Only",
    "groupIsZoneFallback": false,
    "anchor": [
-    52.3792207249744,
+    41.56442011037018,
     55.09238243103027
    ],
    "sceneSize": [
     50,
     100
+   ],
+   "waterX": [
+    33.12884022074036,
+    50.0
    ],
    "poolWidth": 38.50076100846809,
    "oneOff": null,
@@ -6260,12 +6932,16 @@
    "group": "Citadel Towers Low",
    "groupIsZoneFallback": false,
    "anchor": [
-    74.11948343932636,
+    68.57374885627996,
     19.452381134033203
    ],
    "sceneSize": [
     114,
     48
+   ],
+   "waterX": [
+    23.147497712559925,
+    114.0
    ],
    "poolWidth": 100.00079766491763,
    "oneOff": null,
@@ -6283,11 +6959,15 @@
    "groupIsZoneFallback": false,
    "anchor": [
     17.557614057722276,
-    -0.8676187992095947
+    0.7568405866622925
    ],
    "sceneSize": [
     114,
     48
+   ],
+   "waterX": [
+    1.8026384764586965,
+    33.312589638985855
    ],
    "poolWidth": 31.50995116252716,
    "oneOff": null,
@@ -6304,12 +6984,16 @@
    "group": "Citadel Towers Low",
    "groupIsZoneFallback": false,
    "anchor": [
-    16.061886079368378,
-    0.8723812103271484
+    15.27658273915506,
+    1.626840591430664
    ],
    "sceneSize": [
     30,
     98
+   ],
+   "waterX": [
+    0.5531654783101203,
+    30.0
    ],
    "poolWidth": 31.017441202116515,
    "oneOff": null,
@@ -6332,6 +7016,10 @@
    "sceneSize": [
     114,
     48
+   ],
+   "waterX": [
+    20.939270400433543,
+    88.00401743247266
    ],
    "poolWidth": 67.06474703203912,
    "oneOff": {
@@ -6360,6 +7048,10 @@
     114,
     48
    ],
+   "waterX": [
+    84.55678468555368,
+    94.86926525406591
+   ],
    "poolWidth": 10.312480568512228,
    "oneOff": null,
    "variant": null,
@@ -6375,12 +7067,16 @@
    "group": "Citadel Towers Low",
    "groupIsZoneFallback": false,
    "anchor": [
-    39.06935396953122,
-    0.902381420135498
+    46.0,
+    1.6418406963348389
    ],
    "sceneSize": [
     92,
     48
+   ],
+   "waterX": [
+    0.0,
+    92.0
    ],
    "poolWidth": 131.6145520595801,
    "oneOff": null,
@@ -6397,12 +7093,16 @@
    "group": "Citadel Towers High",
    "groupIsZoneFallback": false,
    "anchor": [
-    8.570392123545389,
-    -1.8876187801361084
+    21.051382819782475,
+    0.24684059619903564
    ],
    "sceneSize": [
     92,
     60
+   ],
+   "waterX": [
+    0.0,
+    42.10276563956495
    ],
    "poolWidth": 67.06474703203912,
    "oneOff": null,
@@ -6419,12 +7119,16 @@
    "group": "Citadel Towers High",
    "groupIsZoneFallback": false,
    "anchor": [
-    70.1810666715246,
+    56.090333919532895,
     16.242382049560547
    ],
    "sceneSize": [
     92,
     60
+   ],
+   "waterX": [
+    20.18066783906579,
+    92.0
    ],
    "poolWidth": 100.00079766491763,
    "oneOff": null,
@@ -6441,12 +7145,16 @@
    "group": "Citadel Towers High",
    "groupIsZoneFallback": false,
    "anchor": [
-    109.84107033363398,
+    75.92033575058758,
     49.44238090515137
    ],
    "sceneSize": [
     92,
     60
+   ],
+   "waterX": [
+    59.840671501175166,
+    92.0
    ],
    "poolWidth": 100.00079766491763,
    "oneOff": null,
@@ -6464,11 +7172,15 @@
    "groupIsZoneFallback": false,
    "anchor": [
     47.024607588466324,
-    0.8523807525634766
+    1.6168403625488281
    ],
    "sceneSize": [
     55,
     16
+   ],
+   "waterX": [
+    45.3899516726928,
+    48.659263504239846
    ],
    "poolWidth": 3.269311831547043,
    "oneOff": null,
@@ -6485,12 +7197,16 @@
    "group": "Peak Low",
    "groupIsZoneFallback": false,
    "anchor": [
-    14.538251280392188,
-    1.2003803253173828
+    32.56640531100778,
+    1.7908401489257812
    ],
    "sceneSize": [
     100,
     212
+   ],
+   "waterX": [
+    0.0,
+    65.13281062201555
    ],
    "poolWidth": 101.18911868324673,
    "oneOff": null,
@@ -6507,12 +7223,16 @@
    "group": "Peak Mid",
    "groupIsZoneFallback": false,
    "anchor": [
-    236.23714426670662,
+    235.96746993828958,
     8.200380325317383
    ],
    "sceneSize": [
     352,
     41
+   ],
+   "waterX": [
+    119.9349398765792,
+    352.0
    ],
    "poolWidth": 232.60440878025486,
    "oneOff": null,
@@ -6536,6 +7256,10 @@
     268,
     125
    ],
+   "waterX": [
+    194.26570662236009,
+    263.84543926657534
+   ],
    "poolWidth": 69.57973264421526,
    "oneOff": null,
    "variant": null,
@@ -6552,11 +7276,15 @@
    "groupIsZoneFallback": false,
    "anchor": [
     55.05141492444818,
-    0.9693813323974609
+    1.6753406524658203
    ],
    "sceneSize": [
     115,
     64
+   ],
+   "waterX": [
+    20.261548602340554,
+    89.84128124655581
    ],
    "poolWidth": 69.57973264421526,
    "oneOff": null,
@@ -6573,12 +7301,16 @@
    "group": "Peak High",
    "groupIsZoneFallback": false,
    "anchor": [
-    97.96557660657709,
+    89.08785514223473,
     36.96938133239746
    ],
    "sceneSize": [
     115,
     64
+   ],
+   "waterX": [
+    63.17571028446946,
+    115.0
    ],
    "poolWidth": 69.57973264421526,
    "oneOff": null,
@@ -6595,12 +7327,16 @@
    "group": "Peak Core",
    "groupIsZoneFallback": false,
    "anchor": [
-    29.531961177841367,
-    0.04238128662109375
+    26.643454377992157,
+    1.2118406295776367
    ],
    "sceneSize": [
     51,
     233
+   ],
+   "waterX": [
+    2.2869087559843138,
+    51.0
    ],
    "poolWidth": 54.49010484371411,
    "oneOff": null,
@@ -6617,12 +7353,16 @@
    "group": "Flea Spa",
    "groupIsZoneFallback": false,
    "anchor": [
-    10.864404945326896,
-    1.8181805236761193
+    16.5,
+    2.1999243089596803
    ],
    "sceneSize": [
     33,
     30
+   ],
+   "waterX": [
+    0.0,
+    33.0
    ],
    "poolWidth": 72.70771623106248,
    "oneOff": null,
@@ -6639,12 +7379,16 @@
    "group": "Greymoor Craw Room",
    "groupIsZoneFallback": false,
    "anchor": [
-    -19.938355930959005,
+    6.797008792530278,
     15.34238052368164
    ],
    "sceneSize": [
     70,
     92
+   ],
+   "waterX": [
+    0.0,
+    13.594017585060556
    ],
    "poolWidth": 67.06474703203912,
    "oneOff": null,
@@ -6661,12 +7405,16 @@
    "group": "Greymoor Craw Room",
    "groupIsZoneFallback": false,
    "anchor": [
-    64.56103766660999,
+    62.72221188796425,
     68.50237846374512
    ],
    "sceneSize": [
     70,
     92
+   ],
+   "waterX": [
+    55.4444237759285,
+    70.0
    ],
    "poolWidth": 18.233227781362984,
    "oneOff": null,
@@ -6683,12 +7431,16 @@
    "group": "Lava Dock Mid",
    "groupIsZoneFallback": false,
    "anchor": [
-    141.01772689819336,
-    1.1290130615234375
+    123.66608047485352,
+    1.9995861053466797
    ],
    "sceneSize": [
     140,
     69
+   ],
+   "waterX": [
+    107.33216094970703,
+    140.0
    ],
    "poolWidth": 67.37113189697266,
    "oneOff": {
@@ -6711,11 +7463,15 @@
    "groupIsZoneFallback": false,
    "anchor": [
     50.37911827494645,
-    -0.5576190948486328
+    0.9118404388427734
    ],
    "sceneSize": [
     87,
     177
+   ],
+   "waterX": [
+    27.744705645980048,
+    73.01353090391285
    ],
    "poolWidth": 45.268825257932804,
    "oneOff": null,
@@ -6732,12 +7488,16 @@
    "group": "Swamp Bilewater Low",
    "groupIsZoneFallback": false,
    "anchor": [
-    32.55164574750779,
+    33.042009631763676,
     17.485382080078125
    ],
    "sceneSize": [
     70,
     207
+   ],
+   "waterX": [
+    0.0,
+    66.08401926352735
    ],
    "poolWidth": 67.06474703203912,
    "oneOff": null,
@@ -6761,6 +7521,10 @@
     145,
     43
    ],
+   "waterX": [
+    6.036388301945635,
+    25.317336577119704
+   ],
    "poolWidth": 19.28094827517407,
    "oneOff": null,
    "variant": null,
@@ -6782,6 +7546,10 @@
    "sceneSize": [
     145,
     43
+   ],
+   "waterX": [
+    35.8061886625959,
+    55.138331140394826
    ],
    "poolWidth": 19.332142477798925,
    "oneOff": null,
@@ -6805,6 +7573,10 @@
     145,
     43
    ],
+   "waterX": [
+    78.37563957386749,
+    98.26814313636612
+   ],
    "poolWidth": 19.892503562498632,
    "oneOff": null,
    "variant": null,
@@ -6827,6 +7599,10 @@
     145,
     43
    ],
+   "waterX": [
+    45.68674052303538,
+    62.119098392859655
+   ],
    "poolWidth": 16.432357869824273,
    "oneOff": null,
    "variant": null,
@@ -6843,11 +7619,15 @@
    "groupIsZoneFallback": false,
    "anchor": [
     41.259427581935824,
-    0.7423836938481378
+    1.561841821162503
    ],
    "sceneSize": [
     78,
     89
+   ],
+   "waterX": [
+    6.44893965530818,
+    76.06991550856347
    ],
    "poolWidth": 69.62097585325529,
    "oneOff": null,
@@ -6871,6 +7651,10 @@
     185,
     74
    ],
+   "waterX": [
+    70.24295336608986,
+    89.61768843203197
+   ],
    "poolWidth": 19.374735065942104,
    "oneOff": null,
    "variant": null,
@@ -6892,6 +7676,10 @@
    "sceneSize": [
     185,
     74
+   ],
+   "waterX": [
+    95.57900099465951,
+    122.9660763557531
    ],
    "poolWidth": 27.387075361093594,
    "oneOff": null,
@@ -6915,6 +7703,10 @@
     185,
     74
    ],
+   "waterX": [
+    158.2237264558405,
+    173.9634260252426
+   ],
    "poolWidth": 15.739699569402092,
    "oneOff": null,
    "variant": null,
@@ -6931,11 +7723,15 @@
    "groupIsZoneFallback": false,
    "anchor": [
     54.07168685641591,
-    -0.4776182174682617
+    0.951840877532959
    ],
    "sceneSize": [
     212,
     55
+   ],
+   "waterX": [
+    38.982078437104974,
+    69.16129527572684
    ],
    "poolWidth": 30.17921683862187,
    "oneOff": null,
@@ -6959,6 +7755,10 @@
     212,
     55
    ],
+   "waterX": [
+    78.77207935263232,
+    108.95129619125419
+   ],
    "poolWidth": 30.17921683862187,
    "oneOff": null,
    "variant": null,
@@ -6980,6 +7780,10 @@
    "sceneSize": [
     212,
     55
+   ],
+   "waterX": [
+    117.97088987245434,
+    163.23971513038714
    ],
    "poolWidth": 45.268825257932804,
    "oneOff": null,
@@ -7003,6 +7807,10 @@
     212,
     55
    ],
+   "waterX": [
+    161.22642881288402,
+    206.49525407081683
+   ],
    "poolWidth": 45.268825257932804,
    "oneOff": null,
    "variant": null,
@@ -7018,12 +7826,16 @@
    "group": "Swamp Bilewater Pens Outer",
    "groupIsZoneFallback": false,
    "anchor": [
-    75.5716046068992,
-    -0.7576189041137695
+    73.95369880347062,
+    0.8118405342102051
    ],
    "sceneSize": [
     100,
     55
+   ],
+   "waterX": [
+    47.90739760694123,
+    100.0
    ],
    "poolWidth": 55.32841399991594,
    "oneOff": null,
@@ -7040,12 +7852,16 @@
    "group": "Swamp Bilewater Low",
    "groupIsZoneFallback": false,
    "anchor": [
-    93.10635894929874,
+    92.86495285659112,
     47.772382736206055
    ],
    "sceneSize": [
     156,
     136
+   ],
+   "waterX": [
+    29.729905713182234,
+    156.0
    ],
    "poolWidth": 126.75290647223301,
    "oneOff": null,
@@ -7069,6 +7885,10 @@
     210,
     70
    ],
+   "waterX": [
+    20.914393652099534,
+    56.5746982984856
+   ],
    "poolWidth": 35.66030464638607,
    "oneOff": null,
    "variant": null,
@@ -7085,11 +7905,15 @@
    "groupIsZoneFallback": false,
    "anchor": [
     80.53537609683917,
-    1.0323810577392578
+    1.7068405151367188
    ],
    "sceneSize": [
     210,
     70
+   ],
+   "waterX": [
+    74.33533819280365,
+    86.7354140008747
    ],
    "poolWidth": 12.400075808071051,
    "oneOff": null,
@@ -7107,11 +7931,15 @@
    "groupIsZoneFallback": false,
    "anchor": [
     124.68736198157103,
-    1.0323810577392578
+    1.7068405151367188
    ],
    "sceneSize": [
     210,
     70
+   ],
+   "waterX": [
+    119.05463998121093,
+    130.32008398193113
    ],
    "poolWidth": 11.265444000720208,
    "oneOff": null,
@@ -7129,11 +7957,15 @@
    "groupIsZoneFallback": false,
    "anchor": [
     145.78008296650842,
-    -1.4576188325881958
+    0.46184056997299194
    ],
    "sceneSize": [
     210,
     70
+   ],
+   "waterX": [
+    140.10683792572263,
+    151.4533280072942
    ],
    "poolWidth": 11.346490081571574,
    "oneOff": null,
@@ -7157,6 +7989,10 @@
     210,
     70
    ],
+   "waterX": [
+    154.61589321031533,
+    176.88129524556098
+   ],
    "poolWidth": 22.265402035245643,
    "oneOff": null,
    "variant": null,
@@ -7179,6 +8015,10 @@
     210,
     70
    ],
+   "waterX": [
+    173.65869127745805,
+    203.44618761272636
+   ],
    "poolWidth": 29.787496335268315,
    "oneOff": null,
    "variant": null,
@@ -7195,11 +8035,15 @@
    "groupIsZoneFallback": false,
    "anchor": [
     178.65724682687505,
-    -1.4576188325881958
+    0.46184056997299194
    ],
    "sceneSize": [
     210,
     70
+   ],
+   "waterX": [
+    160.78652482726739,
+    196.52796882648272
    ],
    "poolWidth": 35.741443999215335,
    "oneOff": null,
@@ -7223,6 +8067,10 @@
     210,
     70
    ],
+   "waterX": [
+    80.81653123595879,
+    116.55797523517413
+   ],
    "poolWidth": 35.741443999215335,
    "oneOff": null,
    "variant": null,
@@ -7238,12 +8086,16 @@
    "group": "Swamp Bilewater Pens Outer",
    "groupIsZoneFallback": false,
    "anchor": [
-    10.101643077219705,
-    1.9823813438415527
+    14.5,
+    2.181840658187866
    ],
    "sceneSize": [
     29,
     112
+   ],
+   "waterX": [
+    0.0,
+    29.0
    ],
    "poolWidth": 67.06474703203912,
    "oneOff": null,
@@ -7260,12 +8112,16 @@
    "group": "Swamp Bilewater High",
    "groupIsZoneFallback": false,
    "anchor": [
-    88.89535854608403,
+    89.21041804681954,
     7.182381629943848
    ],
    "sceneSize": [
     210,
     48
+   ],
+   "waterX": [
+    0.0,
+    178.42083609363908
    ],
    "poolWidth": 179.0509550951101,
    "oneOff": null,
@@ -7283,11 +8139,15 @@
    "groupIsZoneFallback": false,
    "anchor": [
     191.82581794399857,
-    1.7923812866210938
+    2.0868406295776367
    ],
    "sceneSize": [
     210,
     48
+   ],
+   "waterX": [
+    183.68142936028642,
+    199.97020652771073
    ],
    "poolWidth": 16.288777167424314,
    "oneOff": null,
@@ -7304,12 +8164,16 @@
    "group": "Swamp Bilewater Pens",
    "groupIsZoneFallback": false,
    "anchor": [
-    115.12356972541602,
+    160.0,
     10.89238166809082
    ],
    "sceneSize": [
     320,
     74
+   ],
+   "waterX": [
+    0.0,
+    320.0
    ],
    "poolWidth": 415.8083574669654,
    "oneOff": null,
@@ -7326,12 +8190,16 @@
    "group": "Swamp Bilewater Pens",
    "groupIsZoneFallback": false,
    "anchor": [
-    246.41179096622363,
+    231.22985079974114,
     35.082380294799805
    ],
    "sceneSize": [
     320,
     74
+   ],
+   "waterX": [
+    142.4597015994823,
+    320.0
    ],
    "poolWidth": 207.9041787334827,
    "oneOff": null,
@@ -7348,12 +8216,16 @@
    "group": "Swamp Bilewater High",
    "groupIsZoneFallback": false,
    "anchor": [
-    27.574457280486968,
-    1.8523812294006348
+    27.56040134285604,
+    2.1168406009674072
    ],
    "sceneSize": [
     55,
     66
+   ],
+   "waterX": [
+    0.12080268571207853,
+    55.0
    ],
    "poolWidth": 54.90730918954978,
    "oneOff": null,
@@ -7371,11 +8243,15 @@
    "groupIsZoneFallback": false,
    "anchor": [
     20.588122988616306,
-    -0.2476186752319336
+    1.066840648651123
    ],
    "sceneSize": [
     122,
     48
+   ],
+   "waterX": [
+    13.010307766729511,
+    28.1659382105031
    ],
    "poolWidth": 15.155630443773589,
    "oneOff": null,
@@ -7399,6 +8275,10 @@
     122,
     48
    ],
+   "waterX": [
+    48.04439472021477,
+    83.70469936660083
+   ],
    "poolWidth": 35.66030464638607,
    "oneOff": null,
    "variant": null,
@@ -7414,12 +8294,16 @@
    "group": "Swamp Bilewater High",
    "groupIsZoneFallback": false,
    "anchor": [
-    55.193600750673795,
+    58.5,
     4.52238130569458
    ],
    "sceneSize": [
     117,
     45
+   ],
+   "waterX": [
+    0.0,
+    117.0
    ],
    "poolWidth": 179.1818168914324,
    "oneOff": null,
@@ -7437,11 +8321,15 @@
    "groupIsZoneFallback": false,
    "anchor": [
     42.561644069040995,
-    2.1023812294006348
+    2.2418406009674072
    ],
    "sceneSize": [
     80,
     96
+   ],
+   "waterX": [
+    9.029270553021433,
+    76.09401758506056
    ],
    "poolWidth": 67.06474703203912,
    "oneOff": null,
@@ -7459,11 +8347,15 @@
    "groupIsZoneFallback": false,
    "anchor": [
     55.0846017975382,
-    -1.357618808746338
+    0.5118405818939209
    ],
    "sceneSize": [
     230,
     65
+   ],
+   "waterX": [
+    14.170642765247067,
+    95.99856082982933
    ],
    "poolWidth": 81.82791806458226,
    "oneOff": null,
@@ -7487,6 +8379,10 @@
     230,
     65
    ],
+   "waterX": [
+    105.05303940134388,
+    123.37338199874387
+   ],
    "poolWidth": 18.320342597399986,
    "oneOff": null,
    "variant": null,
@@ -7508,6 +8404,10 @@
    "sceneSize": [
     230,
     65
+   ],
+   "waterX": [
+    136.9869476437923,
+    171.3375901653328
    ],
    "poolWidth": 34.35064252154052,
    "oneOff": null,
@@ -7531,6 +8431,10 @@
     230,
     65
    ],
+   "waterX": [
+    189.4240317712838,
+    228.06856487140521
+   ],
    "poolWidth": 38.64453310012141,
    "oneOff": null,
    "variant": null,
@@ -7553,6 +8457,10 @@
     230,
     65
    ],
+   "waterX": [
+    174.812113960896,
+    195.100495292049
+   ],
    "poolWidth": 20.288381331153005,
    "oneOff": null,
    "variant": null,
@@ -7568,16 +8476,28 @@
    "group": "Swamp Bilewater Low",
    "groupIsZoneFallback": false,
    "anchor": [
-    5.864748012481414,
-    -1.3996187448501587
+    6.256633026198813,
+    0.4908406138420105
    ],
    "sceneSize": [
     230,
     65
    ],
+   "waterX": [
+    0.0,
+    12.513266052397626
+   ],
    "poolWidth": 13.297036079832424,
    "oneOff": null,
-   "variant": null,
+   "variant": {
+    "set": "shadow_20_phantom",
+    "label": "After Phantom is defeated",
+    "condition": {
+     "kind": "playerDataBool",
+     "field": "defeatedPhantom",
+     "equals": true
+    }
+   },
    "unreachable": null
   },
   {
@@ -7590,16 +8510,28 @@
    "group": "Swamp Bilewater Junk Only",
    "groupIsZoneFallback": false,
    "anchor": [
-    5.864748012481414,
-    -1.3996187448501587
+    6.256633026198813,
+    0.4908406138420105
    ],
    "sceneSize": [
     230,
     65
    ],
+   "waterX": [
+    0.0,
+    12.513266052397626
+   ],
    "poolWidth": 13.297036079832424,
    "oneOff": null,
-   "variant": null,
+   "variant": {
+    "set": "shadow_20_phantom",
+    "label": "Before Phantom is defeated (junk only)",
+    "condition": {
+     "kind": "playerDataBool",
+     "field": "defeatedPhantom",
+     "equals": false
+    }
+   },
    "unreachable": null
   },
   {
@@ -7613,11 +8545,15 @@
    "groupIsZoneFallback": false,
    "anchor": [
     15.861697474102584,
-    -1.5509867668151855
+    0.41515660285949707
    ],
    "sceneSize": [
     110,
     24
+   ],
+   "waterX": [
+    6.22122333651555,
+    25.50217161168962
    ],
    "poolWidth": 19.28094827517407,
    "oneOff": null,
@@ -7635,11 +8571,15 @@
    "groupIsZoneFallback": false,
    "anchor": [
     71.4922641739563,
-    -1.8776111602783203
+    0.2518444061279297
    ],
    "sceneSize": [
     110,
     24
+   ],
+   "waterX": [
+    61.82619293505684,
+    81.15833541285576
    ],
    "poolWidth": 19.332142477798925,
    "oneOff": null,
@@ -7656,12 +8596,16 @@
    "group": "Swamp Bilewater High",
    "groupIsZoneFallback": false,
    "anchor": [
-    22.951643458689432,
-    1.77238130569458
+    28.242008487354497,
+    2.07684063911438
    ],
    "sceneSize": [
     70,
     95
+   ],
+   "waterX": [
+    0.0,
+    56.48401697470899
    ],
    "poolWidth": 67.06474703203912,
    "oneOff": {
@@ -7683,12 +8627,16 @@
    "group": "Shakra Master Cave",
    "groupIsZoneFallback": false,
    "anchor": [
-    273.9709777610933,
-    1.6853814125061035
+    272.945557982998,
+    2.0333406925201416
    ],
    "sceneSize": [
     296,
     34
+   ],
+   "waterX": [
+    249.89111596599605,
+    296.0
    ],
    "poolWidth": 48.15972359019452,
    "oneOff": null,
@@ -7706,11 +8654,15 @@
    "groupIsZoneFallback": false,
    "anchor": [
     182.59462226813412,
-    1.6853814125061035
+    2.0333406925201416
    ],
    "sceneSize": [
     296,
     34
+   ],
+   "waterX": [
+    152.1937960553123,
+    212.99544848095593
    ],
    "poolWidth": 60.801652425643624,
    "oneOff": null,
@@ -7734,6 +8686,10 @@
     296,
     34
    ],
+   "waterX": [
+    217.07822850070556,
+    243.67948139134455
+   ],
    "poolWidth": 26.60125289063899,
    "oneOff": null,
    "variant": null,
@@ -7755,6 +8711,10 @@
    "sceneSize": [
     205,
     25
+   ],
+   "waterX": [
+    68.42511444193087,
+    105.88113965988077
    ],
    "poolWidth": 37.4560252179499,
    "oneOff": null,
@@ -7778,6 +8738,10 @@
     205,
     25
    ],
+   "waterX": [
+    159.71511535745822,
+    197.17114057540812
+   ],
    "poolWidth": 37.4560252179499,
    "oneOff": {
     "group": "Item Rosary String Frayed",
@@ -7799,11 +8763,15 @@
    "groupIsZoneFallback": false,
    "anchor": [
     52.710223528411916,
-    -0.45761871337890625
+    0.9618406295776367
    ],
    "sceneSize": [
     65,
     34
+   ],
+   "waterX": [
+    46.753316598984156,
+    58.667130457839676
    ],
    "poolWidth": 11.91381385885552,
    "oneOff": null,
@@ -7827,6 +8795,10 @@
     177,
     68
    ],
+   "waterX": [
+    19.78604959117547,
+    110.3352609870035
+   ],
    "poolWidth": 90.54921139582802,
    "oneOff": null,
    "variant": null,
@@ -7842,12 +8814,16 @@
    "group": "Swamp Bilewater Weavehome Salt",
    "groupIsZoneFallback": false,
    "anchor": [
-    163.46940996365083,
+    158.96910956555666,
     31.64238166809082
    ],
    "sceneSize": [
     177,
     68
+   ],
+   "waterX": [
+    140.93821913111333,
+    177.0
    ],
    "poolWidth": 45.06238166507501,
    "oneOff": null,
@@ -7865,11 +8841,15 @@
    "groupIsZoneFallback": false,
    "anchor": [
     58.9166757644216,
-    -0.5476188659667969
+    0.9168405532836914
    ],
    "sceneSize": [
     132,
     98
+   ],
+   "waterX": [
+    20.350479012494816,
+    97.48287251634838
    ],
    "poolWidth": 77.13239350385356,
    "oneOff": null,
@@ -7887,11 +8867,15 @@
    "groupIsZoneFallback": false,
    "anchor": [
     39.5620873072603,
-    0.23238110542297363
+    1.3068405389785767
    ],
    "sceneSize": [
     80,
     102
+   ],
+   "waterX": [
+    5.865312845253811,
+    73.25886176926679
    ],
    "poolWidth": 67.39354892401298,
    "oneOff": null,
@@ -7909,11 +8893,15 @@
    "groupIsZoneFallback": false,
    "anchor": [
     147.46462646720101,
-    -0.9776186943054199
+    0.7018406391143799
    ],
    "sceneSize": [
     230,
     26
+   ],
+   "waterX": [
+    87.8610368505042,
+    207.06821608389782
    ],
    "poolWidth": 119.20717923339362,
    "oneOff": null,
@@ -7937,6 +8925,10 @@
     102,
     78
    ],
+   "waterX": [
+    56.61969967608093,
+    85.40530234179823
+   ],
    "poolWidth": 28.785602665717306,
    "oneOff": null,
    "variant": null,
@@ -7953,11 +8945,15 @@
    "groupIsZoneFallback": false,
    "anchor": [
     32.5835186784152,
-    -0.6276187896728516
+    0.8768405914306641
    ],
    "sceneSize": [
     141,
     80
+   ],
+   "waterX": [
+    16.138261415179386,
+    49.02877594165102
    ],
    "poolWidth": 32.890514526471634,
    "oneOff": null,
@@ -7974,12 +8970,16 @@
    "group": "Shellwood High",
    "groupIsZoneFallback": false,
    "anchor": [
-    16.311644069040995,
-    -0.53761887550354
+    24.922008792530278,
+    0.9218405485153198
    ],
    "sceneSize": [
     135,
     19
+   ],
+   "waterX": [
+    0.0,
+    49.844017585060556
    ],
    "poolWidth": 67.06474703203912,
    "oneOff": null,
@@ -7996,12 +8996,16 @@
    "group": "Shellwood Low",
    "groupIsZoneFallback": false,
    "anchor": [
-    19.269007197703104,
-    -1.5356645584106445
+    26.400690356861332,
+    0.4228177070617676
    ],
    "sceneSize": [
     85,
     25
+   ],
+   "waterX": [
+    0.0,
+    52.801380713722665
    ],
    "poolWidth": 67.06474703203912,
    "oneOff": null,
@@ -8025,6 +9029,10 @@
     140,
     35
    ],
+   "waterX": [
+    103.62408367781927,
+    120.89160489440883
+   ],
    "poolWidth": 17.267521216589557,
    "oneOff": null,
    "variant": null,
@@ -8041,11 +9049,15 @@
    "groupIsZoneFallback": false,
    "anchor": [
     34.64632437657838,
-    0.13238120079040527
+    1.2568405866622925
    ],
    "sceneSize": [
     127,
     19
+   ],
+   "waterX": [
+    28.117824962722125,
+    41.17482379043463
    ],
    "poolWidth": 13.056998827712505,
    "oneOff": null,
@@ -8063,11 +9075,15 @@
    "groupIsZoneFallback": false,
    "anchor": [
     48.311644069040995,
-    -1.0213747024536133
+    2.311840534210205
    ],
    "sceneSize": [
     95,
     43
+   ],
+   "waterX": [
+    14.779270553021433,
+    81.84401758506056
    ],
    "poolWidth": 67.06474703203912,
    "oneOff": null,
@@ -8091,6 +9107,10 @@
     290,
     40
    ],
+   "waterX": [
+    79.16128300039873,
+    125.79276582516741
+   ],
    "poolWidth": 46.63148282476868,
    "oneOff": null,
    "variant": null,
@@ -8112,6 +9132,10 @@
    "sceneSize": [
     290,
     40
+   ],
+   "waterX": [
+    207.4048252310722,
+    239.21620962234283
    ],
    "poolWidth": 31.81138439127062,
    "oneOff": null,
@@ -8135,6 +9159,10 @@
     290,
     40
    ],
+   "waterX": [
+    257.66481973790815,
+    289.47620412917877
+   ],
    "poolWidth": 31.81138439127062,
    "oneOff": null,
    "variant": null,
@@ -8156,6 +9184,10 @@
    "sceneSize": [
     135,
     130
+   ],
+   "waterX": [
+    32.96642883668892,
+    85.79601144647177
    ],
    "poolWidth": 52.82958260978285,
    "oneOff": null,
@@ -8179,6 +9211,10 @@
     135,
     130
    ],
+   "waterX": [
+    9.767963401417774,
+    39.4888901935999
+   ],
    "poolWidth": 29.720926792182127,
    "oneOff": null,
    "variant": null,
@@ -8194,12 +9230,16 @@
    "group": "Slab",
    "groupIsZoneFallback": false,
    "anchor": [
-    11.301176164056415,
-    -0.7376186847686768
+    13.82410417198264,
+    0.8218406438827515
    ],
    "sceneSize": [
     29,
     285
+   ],
+   "waterX": [
+    0.0,
+    27.64820834396528
    ],
    "poolWidth": 32.69406435981773,
    "oneOff": null,
@@ -8217,11 +9257,15 @@
    "groupIsZoneFallback": false,
    "anchor": [
     48.37164544233201,
-    0.5523812770843506
+    1.4668406248092651
    ],
    "sceneSize": [
     88,
     40
+   ],
+   "waterX": [
+    14.839271926312449,
+    81.90401895835157
    ],
    "poolWidth": 67.06474703203912,
    "oneOff": null,
@@ -8245,6 +9289,10 @@
     110,
     40
    ],
+   "waterX": [
+    8.979635429098607,
+    42.51200894511817
+   ],
    "poolWidth": 33.53237351601956,
    "oneOff": null,
    "variant": null,
@@ -8261,11 +9309,15 @@
    "groupIsZoneFallback": false,
    "anchor": [
     17.833620927015545,
-    -1.50761878490448
+    0.43684059381484985
    ],
    "sceneSize": [
     80,
     24
+   ],
+   "waterX": [
+    10.288839732523456,
+    25.378402121507634
    ],
    "poolWidth": 15.089562388984177,
    "oneOff": null,
@@ -8289,6 +9341,10 @@
     127,
     70
    ],
+   "waterX": [
+    61.58687452776098,
+    73.32320513723539
+   ],
    "poolWidth": 11.736330609474408,
    "oneOff": null,
    "variant": null,
@@ -8310,6 +9366,10 @@
    "sceneSize": [
     127,
     70
+   ],
+   "waterX": [
+    84.53687147600317,
+    96.27320208547758
    ],
    "poolWidth": 11.736330609474408,
    "oneOff": null,
@@ -8333,6 +9393,10 @@
     236,
     51
    ],
+   "waterX": [
+    89.54141998291016,
+    181.64666748046875
+   ],
    "poolWidth": 92.1052474975586,
    "oneOff": null,
    "variant": null,
@@ -8355,6 +9419,10 @@
     150,
     59
    ],
+   "waterX": [
+    5.540972138432153,
+    58.44761920580186
+   ],
    "poolWidth": 52.906647067369704,
    "oneOff": null,
    "variant": null,
@@ -8376,6 +9444,10 @@
    "sceneSize": [
     105,
     100
+   ],
+   "waterX": [
+    76.80107536266598,
+    87.69962131939872
    ],
    "poolWidth": 9.71539503326369,
    "oneOff": {
@@ -8404,9 +9476,21 @@
     105,
     100
    ],
+   "waterX": [
+    81.29577315463581,
+    90.4233053176917
+   ],
    "poolWidth": 8.332407355656528,
    "oneOff": null,
-   "variant": null,
+   "variant": {
+    "set": "under_07b_black_thread",
+    "label": "Before the black thread world",
+    "condition": {
+     "kind": "playerDataBool",
+     "field": "blackThreadWorld",
+     "equals": false
+    }
+   },
    "unreachable": null
   },
   {
@@ -8426,9 +9510,21 @@
     105,
     100
    ],
+   "waterX": [
+    81.29577315463581,
+    90.4233053176917
+   ],
    "poolWidth": 9.12753216305589,
    "oneOff": null,
-   "variant": null,
+   "variant": {
+    "set": "under_07b_black_thread",
+    "label": "In the black thread world",
+    "condition": {
+     "kind": "playerDataBool",
+     "field": "blackThreadWorld",
+     "equals": true
+    }
+   },
    "unreachable": null
   },
   {
@@ -8441,12 +9537,16 @@
    "group": "Lava Cauldron",
    "groupIsZoneFallback": false,
    "anchor": [
-    46.80540084838867,
+    26.0,
     4.179013252258301
    ],
    "sceneSize": [
     52,
     130
+   ],
+   "waterX": [
+    0.0,
+    52.0
    ],
    "poolWidth": 134.7422637939453,
    "oneOff": null,
@@ -8463,12 +9563,16 @@
    "group": "Lava Cauldron Core",
    "groupIsZoneFallback": false,
    "anchor": [
-    65.2154655456543,
+    66.29329872131348,
     5.519013404846191
    ],
    "sceneSize": [
     160,
     50
+   ],
+   "waterX": [
+    0.0,
+    132.58659744262695
    ],
    "poolWidth": 134.7422637939453,
    "oneOff": {
@@ -8490,12 +9594,16 @@
    "group": "Lava Cauldron",
    "groupIsZoneFallback": false,
    "anchor": [
-    87.18601435506753,
+    86.00700889220934,
     4.179013252258301
    ],
    "sceneSize": [
     170,
     24
+   ],
+   "waterX": [
+    2.0140177844186837,
+    170.0
    ],
    "poolWidth": 170.3439931412977,
    "oneOff": null,
@@ -8513,11 +9621,15 @@
    "groupIsZoneFallback": false,
    "anchor": [
     104.41179602793909,
-    1.2490129470825195
+    2.0595860481262207
    ],
    "sceneSize": [
     135,
     22
+   ],
+   "waterX": [
+    86.79000446483224,
+    122.03358759104594
    ],
    "poolWidth": 35.24358312621371,
    "oneOff": null,
@@ -8535,11 +9647,15 @@
    "groupIsZoneFallback": false,
    "anchor": [
     44.27785300183132,
-    1.0323810577392578
+    1.7068405151367188
    ],
    "sceneSize": [
     284,
     35
+   ],
+   "waterX": [
+    24.852989698726105,
+    63.70271630493653
    ],
    "poolWidth": 38.849726606210425,
    "oneOff": null,
@@ -8557,11 +9673,15 @@
    "groupIsZoneFallback": false,
    "anchor": [
     230.88673254820787,
-    -0.21761870384216309
+    1.0818406343460083
    ],
    "sceneSize": [
     284,
     35
+   ],
+   "waterX": [
+    208.0625199234796,
+    253.71094517293614
    ],
    "poolWidth": 45.64842524945652,
    "oneOff": null,
@@ -8579,11 +9699,15 @@
    "groupIsZoneFallback": false,
    "anchor": [
     123.64501194009335,
-    -2.00761878490448
+    0.18684059381484985
    ],
    "sceneSize": [
     284,
     35
+   ],
+   "waterX": [
+    113.38238706075686,
+    133.90763681942985
    ],
    "poolWidth": 20.525249758673,
    "oneOff": null,
@@ -8600,12 +9724,16 @@
    "group": "Lava Marrow Weave",
    "groupIsZoneFallback": false,
    "anchor": [
-    218.79546356201172,
-    -2.550986886024475
+    186.21216583251953,
+    0.1595861315727234
    ],
    "sceneSize": [
     221,
     43
+   ],
+   "waterX": [
+    151.42433166503906,
+    221.0
    ],
    "poolWidth": 134.7422637939453,
    "oneOff": null,
@@ -8629,6 +9757,10 @@
     60,
     120
    ],
+   "waterX": [
+    0.809445521304724,
+    36.98670707690712
+   ],
    "poolWidth": 36.1772615556024,
    "oneOff": null,
    "variant": null,
@@ -8644,12 +9776,16 @@
    "group": "Lava",
    "groupIsZoneFallback": false,
    "anchor": [
-    95.85546875,
-    0.9290132522583008
+    52.74216842651367,
+    1.8995862007141113
    ],
    "sceneSize": [
     77,
     67
+   ],
+   "waterX": [
+    28.484336853027344,
+    77.0
    ],
    "poolWidth": 134.7422637939453,
    "oneOff": null,
@@ -8667,11 +9803,15 @@
    "groupIsZoneFallback": false,
    "anchor": [
     13.930737522861818,
-    0.12238121032714844
+    1.251840591430664
    ],
    "sceneSize": [
     130,
     32
+   ],
+   "waterX": [
+    4.589941404979527,
+    23.27153364074411
    ],
    "poolWidth": 18.681592235764583,
    "oneOff": null,
@@ -8689,11 +9829,15 @@
    "groupIsZoneFallback": false,
    "anchor": [
     84.8989775622299,
-    -0.4139242172241211
+    0.9836878776550293
    ],
    "sceneSize": [
     130,
     32
+   ],
+   "waterX": [
+    78.44111350176934,
+    91.35684162269047
    ],
    "poolWidth": 12.91572812092113,
    "oneOff": null,
@@ -8717,6 +9861,10 @@
     230,
     46
    ],
+   "waterX": [
+    88.31080285400185,
+    149.5074439361988
+   ],
    "poolWidth": 61.19664108219695,
    "oneOff": null,
    "variant": null,
@@ -8733,11 +9881,15 @@
    "groupIsZoneFallback": false,
    "anchor": [
     254.66164635785935,
-    0.48238110542297363
+    1.4318405389785767
    ],
    "sceneSize": [
     290,
     39
+   ],
+   "waterX": [
+    221.1292728418398,
+    288.1940198738789
    ],
    "poolWidth": 67.06474703203912,
    "oneOff": null,
