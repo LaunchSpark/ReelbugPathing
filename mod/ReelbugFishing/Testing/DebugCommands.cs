@@ -158,6 +158,12 @@ namespace ReelbugFishing.Testing
                         case "markers":
                             Markers(parts.Length > 1 ? parts[1] : ".");
                             break;
+                        case "mapmark":
+                            MapMark(parts);
+                            break;
+                        case "mapmarks":
+                            MapMarks();
+                            break;
                         case "lang":
                             if (parts.Length > 1)
                             {
@@ -451,6 +457,72 @@ namespace ReelbugFishing.Testing
                 Write($"ITEM journal {r.name} name='{dn}' icon={(r.IconSprite != null ? r.IconSprite.name : "-")}");
             }
             Write("ITEMS done");
+        }
+
+        private static readonly AccessTools.FieldRef<MapMarkerMenu, bool> InPlacementMode =
+            AccessTools.FieldRefAccess<MapMarkerMenu, bool>("inPlacementMode");
+        private static readonly AccessTools.FieldRef<MapMarkerMenu, int> SelectedMarker =
+            AccessTools.FieldRefAccess<MapMarkerMenu, int>("selectedIndex");
+        private static readonly AccessTools.FieldRef<MapMarkerMenu, GameObject> PlacementBox =
+            AccessTools.FieldRefAccess<MapMarkerMenu, GameObject>("placementBox");
+        private static readonly AccessTools.FieldRef<MapMarkerMenu, GameObject> PlacementCursor =
+            AccessTools.FieldRefAccess<MapMarkerMenu, GameObject>("placementCursor");
+        private static readonly System.Reflection.MethodInfo PlaceMarkerMethod =
+            AccessTools.Method(typeof(MapMarkerMenu), "PlaceMarker");
+
+        /// <summary>mapmark &lt;zone&gt; &lt;scene&gt; &lt;x&gt; &lt;y&gt; &lt;sceneW&gt; &lt;sceneH&gt; &lt;markerType&gt;: with the game's
+        /// marker menu open, put the placement box on that scene position and run the game's own PlaceMarker,
+        /// as if Submit was pressed there. Refuses when a placed marker is already that close, since Submit
+        /// on a marker would remove it.</summary>
+        private static void MapMark(string[] p)
+        {
+            var inv = System.Globalization.CultureInfo.InvariantCulture;
+            var menu = UnityEngine.Object.FindObjectOfType<MapMarkerMenu>();
+            if (menu == null || !InPlacementMode(menu)) { Write("MAPMARK the marker menu is not open"); return; }
+            var map = GameManager.instance.gameMap;
+            var spot = new ReelbugFishing.Core.Spot
+            {
+                MapZone = p[1], Scene = p[2],
+                Anchor = new[] { float.Parse(p[3], inv), float.Parse(p[4], inv) },
+                SceneSize = new[] { float.Parse(p[5], inv), float.Parse(p[6], inv) },
+            };
+            int type = int.Parse(p[7]);
+            if (!ReelbugFishing.Game.MapGeometry.TryGetMapPosition(map, spot, out var local))
+            {
+                Write($"MAPMARK {p[2]}: no map room for this scene"); return;
+            }
+            var placed = PlayerData.instance.GetPlacedMarkers(null);
+            foreach (var list in placed)
+                foreach (var v in list.List)
+                    if ((v - local).magnitude < 0.25f) { Write($"MAPMARK {p[2]}: a marker is already at {v} (target {local})"); return; }
+            if (placed[type].List.Count >= 9) { Write($"MAPMARK {p[2]}: marker type {type} is used up"); return; }
+
+            Vector3 target = map.transform.TransformPoint(new Vector3(local.x, local.y, 0f));
+            var cursor = PlacementCursor(menu).transform;
+            var box = PlacementBox(menu).transform;
+            // Pan the map so the target sits under the cursor, as far as the map's bounds allow, then move
+            // the cursor the rest of the way.
+            Vector3 shift = cursor.position - target;
+            map.transform.position += new Vector3(shift.x, shift.y, 0f);
+            map.KeepWithinBounds(map.transform.localScale);
+            target = map.transform.TransformPoint(new Vector3(local.x, local.y, 0f));
+            Vector3 off = target - box.position;
+            cursor.position += new Vector3(off.x, off.y, 0f);
+
+            SelectedMarker(menu) = type;
+            int before = placed[type].List.Count;
+            PlaceMarkerMethod.Invoke(menu, null);
+            var after = PlayerData.instance.GetPlacedMarkers(null)[type].List;
+            Write(after.Count > before
+                ? $"MAPMARK {p[2]} type={type} at {after[after.Count - 1]} (target {local})"
+                : $"MAPMARK {p[2]}: the game did not place it");
+        }
+
+        private static void MapMarks()
+        {
+            var placed = PlayerData.instance.GetPlacedMarkers(null);
+            for (int i = 0; i < placed.Length; i++)
+                Write($"MAPMARKS type {i}: {string.Join(" ", placed[i].List.Select(v => $"({v.x:0.00},{v.y:0.00})"))}");
         }
 
         /// <summary>The fishing markers whose spot keys or scene match a regex: keys, status, GameMap local position.</summary>

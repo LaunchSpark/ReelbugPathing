@@ -59,6 +59,8 @@ Commands, one per argument:
 | `state` | One line: game state, UI state (`ui=<UIState>/<MainMenuState>`), scene, map pane (zoomed, zooming, map FSM state), pin state (0 PinsAndKey, 1 Pins, 2 None), pins shown, fishing mode, and while fishing the marker the cursor is locked on (`lock=<keys>` or `lock=-`). |
 | `markers [regex]` | Fishing markers whose spot keys or scene match: keys, group, P(new), dull, badge, GameMap local position. |
 | `goto <spot key>` | While fishing: pan the map to that spot's marker and put the cursor on it (the panel opens). |
+| `mapmark <zone> <scene> <x> <y> <sceneW> <sceneH> <type>` | With the game's marker menu open (zoomed map, `Z`): put the placement cursor on that scene position and run the game's own place-marker action with marker type `type` (0-4, 9 each). Refuses if a marker is already there (Submit on a marker removes it). **Writes the save**: only when the player asks. Scene size and zone come from the scene bundle (see `tools/scan_scenes.py` `scene_info`). |
+| `mapmarks` | List the placed map markers per type, in GameMap local positions. |
 | `text <name> [n]` | TextMeshPro objects with that name (`_` for spaces): text, size, colour, bounds, renderer state. |
 | `items <regex>` | Loaded CollectableItems, ToolItems and Journal records: asset name, localised name, icon. |
 | `glyphs <name> [chars]` | Which characters the named text objects' fonts can draw. |
