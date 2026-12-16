@@ -215,7 +215,7 @@ public class PanelModelTests
                 .Where(pr => pr.PropertyType == typeof(string)).Select(pr => pr.Name));
         var names = new[] { typeof(PanelModel), typeof(PanelSection), typeof(PanelRow) }.SelectMany(StringMembers).OrderBy(n => n).ToArray();
         Assert.Equal(new[] { "Group", "MapZone", "ReelbugId" }, names);
-        Assert.Empty(typeof(PanelModel).GetFields(System.Reflection.BindingFlags.Public | System.Reflection.BindingFlags.Static).Where(f => f.IsLiteral));
+        Assert.DoesNotContain(typeof(PanelModel).GetFields(System.Reflection.BindingFlags.Public | System.Reflection.BindingFlags.Static), f => f.IsLiteral);
         Assert.Equal(typeof(Unreachable), typeof(PanelModel).GetField("Unreachable")!.FieldType);
         Assert.Equal(new[] { "Note", "Reason" }, StringMembers(typeof(Unreachable)).OrderBy(n => n));
     }

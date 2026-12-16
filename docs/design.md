@@ -1,7 +1,7 @@
 # Map fishing mode: design
 
 Date: 2026-12-15. Status: approved.
-Background: [docs/reelbug-mechanics.md](../../reelbug-mechanics.md) documents the catch rules
+Background: [docs/reelbug-mechanics.md](reelbug-mechanics.md) documents the catch rules
 verified from the game code. `tools/` holds the extraction and odds scripts.
 
 ## Intent
@@ -164,11 +164,11 @@ build a data-source seam now, plus a **stale-data check** that covers most of ap
       current save.
     - **Water that only exists sometimes** (`aqueduct_05`, the lava challenge box): a marker, hidden when
       that water does not exist in the current save.
-    - The builder decodes the switching logic with `tools/fsm_dump.py` and `tools/find_fsms.py` and reads
+    - The builder decodes the switching logic with `tools/research/fsm_dump.py` and `tools/research/find_fsms.py` and reads
       the deciding `PlayerData` or `SceneData` value at runtime.
     - Where the condition can't be determined, show **both** variants' tables, each marked with a `?`
-      sprite instead of a condition sentence. (Task 3 of the plan decoded every condition, so this is
-      a fallback only.)
+      sprite instead of a condition sentence. (Every condition has been decoded, so this is a fallback
+      only.)
     - An attached variant (the `bay_cave_10` Plasmidia section) is passed to the panel only while it is
       live, so it needs no label either.
   - **Spots that never bite** (`belltown_room_spare`, `mosstown_02c` use the "No Reelbugs" group) get

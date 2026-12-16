@@ -1,5 +1,5 @@
 <Project Sdk="Microsoft.NET.Sdk">
-  <!-- UI-free odds and view logic shared by the map panel and the future HUD. No Unity references. -->
+  <!-- UI-free odds and view logic for the map panel. No Unity references. -->
   <PropertyGroup>
     <TargetFramework>netstandard2.1</TargetFramework>
     <RootNamespace>ReelbugFishing.Core</RootNamespace>

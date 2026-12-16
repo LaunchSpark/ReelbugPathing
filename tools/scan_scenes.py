@@ -18,7 +18,7 @@ from multiprocessing import Pool
 warnings.filterwarnings("ignore")
 import UnityPy  # noqa: E402
 
-sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "research"))
 import fsm_dump  # noqa: E402
 
 UnityPy.config.FALLBACK_UNITY_VERSION = "6000.0.61f1"

@@ -1,8 +1,7 @@
 # ReelbugPathing: notes for agents
 
 Tools and a BepInEx mod for catching all 60 reelbug species in Hollow Knight: Silksong (Sea of
-Sorrow). Design: `docs/superpowers/specs/2026-12-15-map-fishing-mode-design.md`; plan:
-`docs/superpowers/plans/2026-12-15-map-fishing-mode.md`; mechanics: `docs/reelbug-mechanics.md`;
+Sorrow). Design: `docs/design.md`; mechanics: `docs/reelbug-mechanics.md`;
 mod build and setup: `mod/README.md`.
 
 ## Rules
