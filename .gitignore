@@ -4,6 +4,10 @@ gamecode/
 # Python
 __pycache__/
 *.pyc
+.pytest_cache/
+
+# Local agent tooling state
+.superpowers/
 
 # .NET build output
 bin/

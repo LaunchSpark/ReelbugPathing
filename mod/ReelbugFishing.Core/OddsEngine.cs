@@ -66,8 +66,6 @@ namespace ReelbugFishing.Core
         public double? LifebloodRollsPerCatch(string group) =>
             group != null && _lifeblood.TryGetValue(group, out var lb) ? lb.Rolls : (double?)null;
 
-        public bool IsLifebloodReady(string group) => !HasLifebloodFish(group) || _lifeblood.ContainsKey(group);
-
         public bool HasLifebloodFish(string group) =>
             group != null && _data.Groups.TryGetValue(group, out var entries)
             && entries.Any(e => _data.Reelbugs[e.Reelbug].RequiredLure == Lure.Lifeblood);

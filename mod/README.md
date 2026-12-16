@@ -2,8 +2,7 @@
 
 A BepInEx 5 plugin that adds a fishing mode to the zoomed-in inventory map. Every fishable body of water
 gets a marker. Move the cursor onto a marker to see a Hunter's Journal-style panel with the fish at that
-spot and the chance of each. Design:
-[docs/superpowers/specs/2026-12-15-map-fishing-mode-design.md](../docs/superpowers/specs/2026-12-15-map-fishing-mode-design.md).
+spot and the chance of each. Design: [docs/design.md](../docs/design.md).
 
 ## Profile setup (once)
 

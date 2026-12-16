@@ -44,7 +44,7 @@ def main():
         check(o["group"] == s["persistentGroup"] and o["chance"] == s["persistentChance"], f"{s['key']}: oneOff mismatch")
     ids = [(s["oneOff"]["boolScene"], s["oneOff"]["boolId"]) for s in oneoffs]
     check(len(set(ids)) == len(ids), f"one-off bool ids collide: {ids}")
-    # Alternate-state water (data/alt_states.json, Task 3 of the fishing-mode plan)
+    # Alternate-state water (data/alt_states.json)
     by_key = {s["key"]: s for s in sources}
     variants = {s["key"]: s["variant"] for s in sources if s.get("variant")}
     alt_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "alt_states.json")
