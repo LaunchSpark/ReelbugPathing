@@ -50,7 +50,8 @@ def main():
     alt_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "alt_states.json")
     check(validate_variants(sources, json.load(open(alt_path, encoding="utf-8"))["variants"]) == variants,
           "data/alt_states.json differs from the extracted variants: re-run extract_reelbug_data.py")
-    check(sorted(variants) == ["Aqueduct_05#1", "Aqueduct_05_festival#0", "Bay_Cave_10#0", "Bone_East_LavaChallenge#1"],
+    check(sorted(variants) == ["Aqueduct_05#1", "Aqueduct_05_festival#0", "Bay_Cave_10#0", "Belltown_Room_Spare#0",
+                               "Bone_East_LavaChallenge#1", "Shadow_20#5", "Shadow_20#6", "Under_07b#1", "Under_07b#2"],
           f"variant sources: {sorted(variants)}")
 
     def fields_named(c):
