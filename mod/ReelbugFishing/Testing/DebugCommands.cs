@@ -159,7 +159,13 @@ namespace ReelbugFishing.Testing
                             Markers(parts.Length > 1 ? parts[1] : ".");
                             break;
                         case "mapmark":
-                            MapMark(parts);
+                            step = MapMark(parts);
+                            break;
+                        case "mapview":
+                            step = MapView(parts);
+                            break;
+                        case "mapunmark":
+                            step = MapUnmark(parts);
                             break;
                         case "mapmarks":
                             MapMarks();
@@ -463,51 +469,124 @@ namespace ReelbugFishing.Testing
             AccessTools.FieldRefAccess<MapMarkerMenu, bool>("inPlacementMode");
         private static readonly AccessTools.FieldRef<MapMarkerMenu, int> SelectedMarker =
             AccessTools.FieldRefAccess<MapMarkerMenu, int>("selectedIndex");
-        private static readonly AccessTools.FieldRef<MapMarkerMenu, GameObject> PlacementBox =
-            AccessTools.FieldRefAccess<MapMarkerMenu, GameObject>("placementBox");
-        private static readonly AccessTools.FieldRef<MapMarkerMenu, GameObject> PlacementCursor =
-            AccessTools.FieldRefAccess<MapMarkerMenu, GameObject>("placementCursor");
         private static readonly System.Reflection.MethodInfo PlaceMarkerMethod =
             AccessTools.Method(typeof(MapMarkerMenu), "PlaceMarker");
 
-        /// <summary>mapmark &lt;zone&gt; &lt;scene&gt; &lt;x&gt; &lt;y&gt; &lt;sceneW&gt; &lt;sceneH&gt; &lt;markerType&gt;: with the game's
-        /// marker menu open, put the placement box on that scene position and run the game's own PlaceMarker,
-        /// as if Submit was pressed there. Refuses when a placed marker is already that close, since Submit
-        /// on a marker would remove it.</summary>
-        private static void MapMark(string[] p)
+        /// <summary>A scene position from the arguments &lt;zone&gt; &lt;scene&gt; &lt;x&gt; &lt;y&gt; &lt;sceneW&gt; &lt;sceneH&gt;
+        /// (from index 1), in GameMap local space. The zone may be a MapZone name or number; the game's own
+        /// scene-to-zone lookup is tried first.</summary>
+        private static bool TryMapTarget(string[] p, string label, out Vector2 local)
         {
             var inv = System.Globalization.CultureInfo.InvariantCulture;
-            var menu = UnityEngine.Object.FindObjectOfType<MapMarkerMenu>();
-            if (menu == null || !InPlacementMode(menu)) { Write("MAPMARK the marker menu is not open"); return; }
-            var map = GameManager.instance.gameMap;
             var spot = new ReelbugFishing.Core.Spot
             {
                 MapZone = p[1], Scene = p[2],
                 Anchor = new[] { float.Parse(p[3], inv), float.Parse(p[4], inv) },
                 SceneSize = new[] { float.Parse(p[5], inv), float.Parse(p[6], inv) },
             };
-            int type = int.Parse(p[7]);
-            if (!ReelbugFishing.Game.MapGeometry.TryGetMapPosition(map, spot, out var local))
+            if (ReelbugFishing.Game.MapGeometry.TryGetMapPosition(GameManager.instance.gameMap, spot, out local)) return true;
+            Write($"{label} {p[2]}: no map room for this scene");
+            return false;
+        }
+
+        private static InventoryMapManager OpenMap() => FindAnyObjectByType<InventoryMapManager>();
+
+        private static bool MapZoomedIn(InventoryMapManager m) =>
+            m != null && IsZoomed(m) && ZoomRoutine(m) == null && ControlFsm(m)?.ActiveStateName == "Zoomed In";
+
+        private static MapMarkerMenu OpenMarkerMenu()
+        {
+            var menu = FindAnyObjectByType<MapMarkerMenu>();
+            return menu != null && InPlacementMode(menu) ? menu : null;
+        }
+
+        /// <summary>Waits up to the timeout for the condition; ok[0] says whether it held.</summary>
+        private static IEnumerator WaitFor(Func<bool> condition, float timeout, bool[] ok)
+        {
+            float end = Time.unscaledTime + timeout;
+            while (Time.unscaledTime < end && !condition()) yield return null;
+            ok[0] = condition();
+        }
+
+        /// <summary>Gets to the zoomed-in map from gameplay, the map pane or the wide map, with the player's own
+        /// keys (M opens the map, Z zooms in). ok[0] says whether it got there.</summary>
+        private IEnumerator ToZoomedMap(string label, bool[] ok)
+        {
+            ok[0] = MapZoomedIn(OpenMap());
+            if (ok[0] || OpenMarkerMenu() != null) { ok[0] = true; yield break; }
+            if (OpenMap() == null)
             {
-                Write($"MAPMARK {p[2]}: no map room for this scene"); return;
+                yield return Press(Key.M, 3);
+                yield return WaitFor(() => OpenMap() != null && ControlFsm(OpenMap())?.ActiveStateName == "Wide Map"
+                                           || MapZoomedIn(OpenMap()), 3f, ok);
+                if (!ok[0]) { Write($"{label} could not open the map: {State()}"); yield break; }
+                yield return Wait(0.5f);  // presses made while the pane fades in are lost
             }
+            if (!MapZoomedIn(OpenMap()))
+            {
+                yield return Press(Key.Z, 3);
+                yield return WaitFor(() => MapZoomedIn(OpenMap()), 3f, ok);
+                if (!ok[0]) Write($"{label} could not zoom the map in: {State()}");
+            }
+        }
+
+        /// <summary>Pans the map so a GameMap-local point sits where the marker-placement cursor starts (the
+        /// view's centre), as far as the map's bounds allow.</summary>
+        private static void CentreMapOn(Vector2 local)
+        {
+            var map = GameManager.instance.gameMap;
+            var menu = Resources.FindObjectsOfTypeAll<MapMarkerMenu>().FirstOrDefault(m => m.gameObject.scene.IsValid());
+            Vector3 centre = menu != null
+                ? menu.placementCursor.transform.parent.TransformPoint(menu.placementCursorOrigin) + map.transform.parent.position
+                : map.transform.parent.position;
+            Vector3 shift = centre - map.transform.TransformPoint(new Vector3(local.x, local.y, 0f));
+            map.transform.position += new Vector3(shift.x, shift.y, 0f);
+            map.KeepWithinBounds(map.transform.localScale);
+        }
+
+        /// <summary>mapview &lt;zone&gt; &lt;scene&gt; &lt;x&gt; &lt;y&gt; &lt;sceneW&gt; &lt;sceneH&gt;: open the zoomed map (from gameplay
+        /// too) and centre it on that scene position.</summary>
+        private IEnumerator MapView(string[] p)
+        {
+            var ok = new bool[1];
+            yield return ToZoomedMap("MAPVIEW", ok);
+            if (!ok[0] || !TryMapTarget(p, "MAPVIEW", out var local)) yield break;
+            CentreMapOn(local);
+            yield return null;
+            Write($"MAPVIEW {p[2]} ({p[3]},{p[4]}) at map {local}");
+        }
+
+        /// <summary>mapmark &lt;zone&gt; &lt;scene&gt; &lt;x&gt; &lt;y&gt; &lt;sceneW&gt; &lt;sceneH&gt; &lt;markerType&gt;: open the zoomed map
+        /// and the marker menu as needed, put the placement box on that scene position and run the game's own
+        /// PlaceMarker, as if Submit was pressed there. Refuses when a placed marker is already that close,
+        /// since Submit on a marker would remove it. A marker menu this command opened is closed again.</summary>
+        private IEnumerator MapMark(string[] p)
+        {
+            int type = int.Parse(p[7]);
+            var ok = new bool[1];
+            yield return ToZoomedMap("MAPMARK", ok);
+            if (!ok[0] || !TryMapTarget(p, "MAPMARK", out var local)) yield break;
             var placed = PlayerData.instance.GetPlacedMarkers(null);
             foreach (var list in placed)
                 foreach (var v in list.List)
-                    if ((v - local).magnitude < 0.25f) { Write($"MAPMARK {p[2]}: a marker is already at {v} (target {local})"); return; }
-            if (placed[type].List.Count >= 9) { Write($"MAPMARK {p[2]}: marker type {type} is used up"); return; }
+                    if ((v - local).magnitude < 0.25f) { Write($"MAPMARK {p[2]}: a marker is already at {v} (target {local})"); yield break; }
+            if (type < 0 || type >= placed.Length || placed[type].List.Count >= 9) { Write($"MAPMARK {p[2]}: marker type {type} is used up or does not exist"); yield break; }
 
+            bool opened = false;
+            if (OpenMarkerMenu() == null)
+            {
+                yield return Press(Key.Z, 3);
+                yield return WaitFor(() => OpenMarkerMenu() != null && ZoomRoutine(OpenMap()) == null, 3f, ok);
+                if (!ok[0]) { Write($"MAPMARK could not open the marker menu (are markers bought?): {State()}"); yield break; }
+                opened = true;
+            }
+            var menu = OpenMarkerMenu();
+            var map = GameManager.instance.gameMap;
+            // Pan the map so the target sits under the cursor, then move the cursor the rest of the way.
+            CentreMapOn(local);
             Vector3 target = map.transform.TransformPoint(new Vector3(local.x, local.y, 0f));
-            var cursor = PlacementCursor(menu).transform;
-            var box = PlacementBox(menu).transform;
-            // Pan the map so the target sits under the cursor, as far as the map's bounds allow, then move
-            // the cursor the rest of the way.
-            Vector3 shift = cursor.position - target;
-            map.transform.position += new Vector3(shift.x, shift.y, 0f);
-            map.KeepWithinBounds(map.transform.localScale);
-            target = map.transform.TransformPoint(new Vector3(local.x, local.y, 0f));
-            Vector3 off = target - box.position;
-            cursor.position += new Vector3(off.x, off.y, 0f);
+            Vector3 off = target - menu.placementBox.transform.position;
+            menu.placementCursor.transform.position += new Vector3(off.x, off.y, 0f);
 
             SelectedMarker(menu) = type;
             int before = placed[type].List.Count;
@@ -516,6 +595,58 @@ namespace ReelbugFishing.Testing
             Write(after.Count > before
                 ? $"MAPMARK {p[2]} type={type} at {after[after.Count - 1]} (target {local})"
                 : $"MAPMARK {p[2]}: the game did not place it");
+            if (opened)
+            {
+                yield return Wait(0.4f);
+                yield return Press(Key.Escape, 3);
+                yield return WaitFor(() => MapZoomedIn(OpenMap()), 3f, ok);
+                CentreMapOn(local);
+            }
+        }
+
+        private static readonly AccessTools.FieldRef<MapMarkerMenu, List<GameObject>> CollidingMarkers =
+            AccessTools.FieldRefAccess<MapMarkerMenu, List<GameObject>>("collidingMarkers");
+        private static readonly System.Reflection.MethodInfo RemoveMarkerMethod =
+            AccessTools.Method(typeof(MapMarkerMenu), "RemoveMarker");
+
+        /// <summary>mapunmark &lt;zone&gt; &lt;scene&gt; &lt;x&gt; &lt;y&gt; &lt;sceneW&gt; &lt;sceneH&gt;: remove the placed marker at that
+        /// scene position with the game's own RemoveMarker, as if Submit was pressed on it. Only a marker within
+        /// the same distance mapmark refuses to place at.</summary>
+        private IEnumerator MapUnmark(string[] p)
+        {
+            var ok = new bool[1];
+            yield return ToZoomedMap("MAPUNMARK", ok);
+            if (!ok[0] || !TryMapTarget(p, "MAPUNMARK", out var local)) yield break;
+            var lists = PlayerData.instance.GetPlacedMarkers(null);
+            var hit = lists.SelectMany(l => l.List).Where(v => (v - local).magnitude < 0.25f).ToList();
+            if (hit.Count == 0) { Write($"MAPUNMARK {p[2]}: no marker at {local}"); yield break; }
+            int before = lists.Sum(l => l.List.Count);
+
+            bool opened = false;
+            if (OpenMarkerMenu() == null)
+            {
+                yield return Press(Key.Z, 3);
+                yield return WaitFor(() => OpenMarkerMenu() != null && ZoomRoutine(OpenMap()) == null, 3f, ok);
+                if (!ok[0]) { Write($"MAPUNMARK could not open the marker menu: {State()}"); yield break; }
+                opened = true;
+            }
+            var menu = OpenMarkerMenu();
+            var map = GameManager.instance.gameMap;
+            CentreMapOn(local);
+            Vector3 target = map.transform.TransformPoint(new Vector3(local.x, local.y, 0f));
+            Vector3 off = target - menu.placementBox.transform.position;
+            menu.placementCursor.transform.position += new Vector3(off.x, off.y, 0f);
+            // The placement box finds the marker through its trigger: give physics a moment.
+            yield return WaitFor(() => CollidingMarkers(menu).Count > 0, 1f, ok);
+            if (ok[0]) RemoveMarkerMethod.Invoke(menu, null);
+            int after = PlayerData.instance.GetPlacedMarkers(null).Sum(l => l.List.Count);
+            Write(after < before ? $"MAPUNMARK {p[2]} removed {hit[0]}" : $"MAPUNMARK {p[2]}: the cursor did not reach the marker");
+            if (opened)
+            {
+                yield return Wait(0.4f);
+                yield return Press(Key.Escape, 3);
+                yield return WaitFor(() => MapZoomedIn(OpenMap()), 3f, ok);
+            }
         }
 
         private static void MapMarks()
