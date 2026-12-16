@@ -3,10 +3,37 @@
 Usage: python -I export_mod_snapshot.py <reelbug_data.json> <out.json>
 
 Only castable sources become spots. Each spot is placed on the map by its base scene (sub-scenes share
-their base scene's map piece and tilemap), at the centre of its BoxCollider2D (pos + colliderOffset * scale).
+their base scene's map piece and tilemap), at the centre of the part of its BoxCollider2D that lies inside the
+room. Open-sea water on the islands is a box far wider than the room, centred off to one side; its marker goes
+in the middle of the water the map shows.
 """
 import json
 import sys
+
+
+def _span(source, scene_size, i):
+    """The water box along axis i, clipped to the room: (lo, hi, centre); lo >= hi when none of it is inside."""
+    pos, off, scale, size = source["pos"], source["colliderOffset"], source["scale"], source["colliderSize"]
+    centre = pos[i] + off[i] * scale[i]
+    half = abs(size[i] * scale[i]) / 2
+    return max(centre - half, 0.0), min(centre + half, float(scene_size[i])), centre
+
+
+def anchor(source, scene_size):
+    """Marker position in room coordinates: the centre of the water box's overlap with the room, per axis.
+    A box with no part inside the room keeps its own centre."""
+    out = []
+    for i in range(2):
+        lo, hi, centre = _span(source, scene_size, i)
+        out.append((lo + hi) / 2 if lo < hi else centre)
+    return out
+
+
+def water_x(source, scene_size):
+    """[left, right] of the water inside the room, in room coordinates, or None. The plugin narrows it
+    further to the part the map draws (an island's map picture is narrower than its room)."""
+    lo, hi, _ = _span(source, scene_size, 0)
+    return [lo, hi] if lo < hi else None
 
 
 def main():
@@ -16,7 +43,6 @@ def main():
     for s in d["sources"]:
         if not s["castable"]:
             continue
-        pos, off, scale = s["pos"], s["colliderOffset"], s["scale"]
         one = s.get("oneOff")
         spots.append({
             "key": s["key"],
@@ -27,8 +53,9 @@ def main():
             "mapZone": s["sceneMapZoneName"],
             "group": s["effectiveGroup"],
             "groupIsZoneFallback": s["groupIsZoneFallback"],
-            "anchor": [pos[0] + off[0] * scale[0], pos[1] + off[1] * scale[1]],
+            "anchor": anchor(s, d["sceneSizes"][s["baseScene"]]),
             "sceneSize": d["sceneSizes"][s["baseScene"]],
+            "waterX": water_x(s, d["sceneSizes"][s["baseScene"]]),
             "poolWidth": (s.get("corpseSplash") or {}).get("poolWidth"),
             "oneOff": one,
             "variant": s.get("variant"),

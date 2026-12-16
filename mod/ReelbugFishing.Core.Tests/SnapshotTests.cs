@@ -33,6 +33,19 @@ public class SnapshotTests
     }
 
     [Fact]
+    public void WaterXHoldsTheAnchor()
+    {
+        var spots = TestData.Snapshot.Spots;
+        Assert.All(spots.Where(s => s.WaterX != null), s =>
+        {
+            Assert.True(s.WaterX[0] < s.WaterX[1], s.Key);
+            Assert.InRange(s.Anchor[0], s.WaterX[0], s.WaterX[1]);
+        });
+        // Gamorga's left open sea starts beyond the room's left edge.
+        Assert.Equal(0f, spots.Single(s => s.Key == "Bay_Island#0").WaterX[0]);
+    }
+
+    [Fact]
     public void SpotKeysAreUnique() =>
         Assert.Equal(TestData.Snapshot.Spots.Count, TestData.Snapshot.Spots.Select(s => s.Key).Distinct().Count());
 

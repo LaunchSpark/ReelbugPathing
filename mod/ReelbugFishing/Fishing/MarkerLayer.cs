@@ -63,12 +63,13 @@ namespace ReelbugFishing.Fishing
         private void Build(GameMap map, PlayerProgress progress)
         {
             var spots = Plugin.Data.Spots;
-            int unmapped = 0, unplaced = 0;
+            int unmapped = 0, unplaced = 0, hidden = 0;
             bool Position(Spot s, out float x, out float y)
             {
                 x = y = 0;
                 if (!MapGeometry.TryGetMapPosition(map, s, out var p)) { unplaced++; return false; }
                 if (!MapGeometry.IsSceneMapped(map, s)) { unmapped++; return false; }
+                if (!MapGeometry.IsSceneDrawn(map, s)) { hidden++; return false; }
                 x = p.x;
                 y = p.y;
                 return true;
@@ -89,7 +90,7 @@ namespace ReelbugFishing.Fishing
                 _markers.Add(marker);
             }
             int shown = _markers.Sum(m => m.Keys.Count);
-            Plugin.Log.LogInfo($"Fishing markers: {_markers.Count} markers for {shown} spots; {unmapped} in unmapped rooms, "
+            Plugin.Log.LogInfo($"Fishing markers: {_markers.Count} markers for {shown} spots; {unmapped} in unmapped rooms, {hidden} in rooms the map hides, "
                                + $"{unplaced} not placeable; {_markers.Count(m => m.Status.Dull)} dull"
                                + (water == null || lava == null ? "; marker sprite missing" : ""));
         }

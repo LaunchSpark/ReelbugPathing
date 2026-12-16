@@ -124,6 +124,9 @@ namespace ReelbugFishing.Testing
                         case "used":
                             Used(parts[1]);
                             break;
+                        case "drawn":
+                            Drawn(parts[1], parts);
+                            break;
                         case "cams":
                             Cams();
                             break;
@@ -361,6 +364,35 @@ namespace ReelbugFishing.Testing
             {
                 Destroy(sheet);
                 foreach (var t in cache.Values) Destroy(t);
+            }
+        }
+
+        /// <summary>A map room's picture in GameMap local x: renderer bounds and the sprite mesh's extent.</summary>
+        private static void Drawn(string scene, string[] parts)
+        {
+            var map = GameManager.instance != null ? GameManager.instance.gameMap : null;
+            if (map == null) { Write("DRAWN no map"); return; }
+            foreach (var gs in map.GetComponentsInChildren<GameMapScene>(true).Where(g => g.name == scene))
+            {
+                var sr = gs.GetComponent<SpriteRenderer>();
+                if (sr == null || sr.sprite == null)
+                {
+                    Write($"DRAWN {scene} no picture");
+                    continue;
+                }
+                var bd = sr.bounds;
+                float bMin = map.transform.InverseTransformPoint(bd.min).x, bMax = map.transform.InverseTransformPoint(bd.max).x;
+                float vMin = float.MaxValue, vMax = float.MinValue;
+                foreach (var v in sr.sprite.vertices)
+                {
+                    float x = map.transform.InverseTransformPoint(sr.transform.TransformPoint(v)).x;
+                    vMin = Mathf.Min(vMin, x);
+                    vMax = Mathf.Max(vMax, x);
+                }
+                float atY = parts.Length > 2 ? float.Parse(parts[2], System.Globalization.CultureInfo.InvariantCulture) : 0f;
+                bool drawn = ReelbugFishing.Game.MapGeometry.TryGetDrawnX(map, gs, atY, out float dMin, out float dMax);
+                Write($"DRAWN {scene} at y={atY:0.00} drawnX={(drawn ? $"({dMin:0.00},{dMax:0.00})" : "-")}");
+                Write($"DRAWN {scene} on={gs.gameObject.activeInHierarchy} bounds=({bMin:0.00},{bMax:0.00}) mesh=({vMin:0.00},{vMax:0.00}) verts={sr.sprite.vertices.Length} rect={sr.sprite.rect} ppu={sr.sprite.pixelsPerUnit}");
             }
         }
 
