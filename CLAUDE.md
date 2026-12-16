@@ -59,6 +59,10 @@ Commands, one per argument:
 | `state` | One line: game state, UI state (`ui=<UIState>/<MainMenuState>`), scene, map pane (zoomed, zooming, map FSM state), pin state (0 PinsAndKey, 1 Pins, 2 None), pins shown, fishing mode, and while fishing the marker the cursor is locked on (`lock=<keys>` or `lock=-`). |
 | `markers [regex]` | Fishing markers whose spot keys or scene match: keys, group, P(new), dull, badge, GameMap local position. |
 | `goto <spot key>` | While fishing: pan the map to that spot's marker and put the cursor on it (the panel opens). |
+| `mapview <zone> <scene> <x> <y> <sceneW> <sceneH>` | Open the zoomed map (from gameplay too: presses `M`, then `Z`) and centre it on that scene position, as far as the map's bounds allow. Use the `view` macro below. |
+| `mapmark <zone> <scene> <x> <y> <sceneW> <sceneH> <type>` | Open the zoomed map and the marker menu as needed, put the placement cursor on that scene position and run the game's own place-marker action with marker type `type` (0-4, 9 each); a marker menu it opened is closed again. Refuses if a marker is already there (Submit on a marker removes it). **Writes the save**: only when the player asks. Use the `mark` macro below. |
+| `mapunmark <zone> <scene> <x> <y> <sceneW> <sceneH>` | Remove the placed marker at that scene position with the game's own remove action. **Writes the save.** Use the `unmark` macro below. |
+| `mapmarks` | List the placed map markers per type, in GameMap local positions. |
 | `text <name> [n]` | TextMeshPro objects with that name (`_` for spaces): text, size, colour, bounds, renderer state. |
 | `items <regex>` | Loaded CollectableItems, ToolItems and Journal records: asset name, localised name, icon. |
 | `glyphs <name> [chars]` | Which characters the named text objects' fonts can draw. |
@@ -74,6 +78,21 @@ Commands, one per argument:
 `game_cmd.py` prints the batch's output and returns at its `END` line. Everything also goes to the
 BepInEx log as `[debug] ...`. Check the log for `Fishing mode on/off: <cause>`, `S prompt: ...` and
 exceptions after a batch.
+
+**Map macros.** `game_cmd.py` expands these before sending, with the scene table
+`gamecode/scan/scene_table.json` (build it once, and after a game patch, with
+`./gamecode/.venv/Scripts/python -I tools/scene_table.py`). Scene names in any case; `x y` are the
+scene's own world coordinates (a Transform's position, or `pos` in `gamecode/scan/sources.json`):
+
+| Macro | Becomes |
+|---|---|
+| `view <scene> [x y]` | `mapview`; without `x y`, the room's centre. |
+| `mark <scene> <x> <y> [type]` | `mapmark`, type 0 by default. Writes the save. |
+| `unmark <scene> <x> <y>` | `mapunmark`. Writes the save. |
+
+`--scenes <regex>` lists matching scenes with size and zone, without the game:
+`./gamecode/.venv/Scripts/python -I tools/game_cmd.py "view Peak_01 84.4 192.7" "shot peak"`.
+A test that marks must `unmark` the same spot before it ends.
 
 ### The player's keyboard bindings
 
