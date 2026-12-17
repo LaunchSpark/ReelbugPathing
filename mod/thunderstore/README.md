@@ -50,7 +50,7 @@ The panel uses only the game's own names, icons and numbers, so it follows your 
 - The map shows the islands only while you are on one. Island markers appear then, and only for the island
   you are on.
 - Seven lava spots that may be unreachable still show markers until someone checks them in game.
-- Verdania has no markers: a special interaction there makes the reelbugs disappear. Cloverleaf can still
+- Verdania has no markers: a special interaction there makes the reelbugs disappear. Greenleaf can still
   be caught at the Memorium pool.
 
 ## Configuration

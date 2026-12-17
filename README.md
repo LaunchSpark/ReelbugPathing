@@ -53,7 +53,7 @@ keys, and re-exporting the data after a game patch.
   island you are on.
 - Seven lava spots that may be unreachable still show markers until someone checks them in game:
   `Bone_East_LavaChallenge` (two), `Dock_03d`, `Dock_05`, `Dock_08`, `Dock_09` and `Weave_08`.
-- Verdania has no markers: a special interaction there makes the reelbugs disappear. Cloverleaf can
+- Verdania has no markers: a special interaction there makes the reelbugs disappear. Greenleaf can
   still be caught at the Memorium pool.
 
 ## What else is here
