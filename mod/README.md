@@ -38,6 +38,10 @@ warns and the game keeps the old version until it restarts.
 The plugin logs to `<profile>\BepInEx\LogOutput.log`. Look for `Fishing mode on/off: <cause>` and
 `Fishing panel: ...` lines.
 
+A Debug build made while [SilksongDevTools](https://github.com/LaunchSpark/SilksongDevTools) is installed
+in the profile also adds fishing commands to its test channel; see `CLAUDE.md`. Release builds never
+include them.
+
 ## Using it
 
 - Open the map and zoom in. Press **F** (`ToggleKey`) to turn fishing mode on or off. With
@@ -65,7 +69,6 @@ The plugin logs to `<profile>\BepInEx\LogOutput.log`. Look for `Fishing mode on/
 | General | `AddToSuperCycle` | true | Add Fishing to the map's pin cycle. |
 | General | `ShowUnreachableSpots` | false | Developer view: show confirmed unreachable spots as dull markers with an English note. |
 | Testing | `TestIgnoreCaught` | false | Treat every species as uncaught (testing only; the save is not changed). |
-| Testing | `DebugCommands` | false | Developer test channel (see `CLAUDE.md`). While on, the game runs and reads input in the background. |
 
 ## After a game patch: re-export the data
 

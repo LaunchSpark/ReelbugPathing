@@ -22,6 +22,17 @@
     <Reference Include="TeamCherry.NestedFadeGroup" HintPath="$(GameManaged)\TeamCherry.NestedFadeGroup.dll" Private="false" />
   </ItemGroup>
 
+  <!-- Debug builds add fishing commands to Silksong Dev Tools (github.com/LaunchSpark/SilksongDevTools) when it
+       is installed in the profile. Release builds never reference it. -->
+  <PropertyGroup>
+    <DevToolsDll>$(ProfileDir)\BepInEx\plugins\SilksongDevTools\SilksongDevTools.dll</DevToolsDll>
+    <UseDevTools Condition="'$(Configuration)' != 'Release' And Exists('$(DevToolsDll)')">true</UseDevTools>
+    <DefineConstants Condition="'$(UseDevTools)' == 'true'">$(DefineConstants);DEVTOOLS</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup Condition="'$(UseDevTools)' == 'true'">
+    <Reference Include="SilksongDevTools" HintPath="$(DevToolsDll)" Private="false" />
+  </ItemGroup>
+
   <ItemGroup>
     <ProjectReference Include="..\ReelbugFishing.Core\ReelbugFishing.Core.csproj" />
     <EmbeddedResource Include="Resources\snapshot.json" LogicalName="ReelbugFishing.snapshot.json" />

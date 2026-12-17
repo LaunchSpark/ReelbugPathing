@@ -9,6 +9,9 @@ using ReelbugFishing.Fishing;
 namespace ReelbugFishing
 {
     [BepInPlugin(Guid, Name, Version)]
+#if DEVTOOLS
+    [BepInDependency(SilksongDevTools.Plugin.Guid, BepInDependency.DependencyFlags.SoftDependency)]
+#endif
     public class Plugin : BaseUnityPlugin
     {
         public const string Guid = "launchspark.reelbugfishing";
@@ -43,7 +46,10 @@ namespace ReelbugFishing
             MarkerLayer.Install(mode);  // markers first: the cursor reads them
             FishingCursor.Install(mode);
             FishingPanel.Install(mode);  // after the cursor: the panel follows it
-            if (Cfg.DebugCommands.Value) gameObject.AddComponent<Testing.DebugCommands>();
+#if DEVTOOLS
+            // A separate class, so the dev tools assembly is loaded only when its plugin is.
+            if (BepInEx.Bootstrap.Chainloader.PluginInfos.ContainsKey(SilksongDevTools.Plugin.Guid)) Testing.DevToolsBridge.Register();
+#endif
             new Harmony(Guid).PatchAll(typeof(Plugin).Assembly);
             Log.LogInfo($"Reelbug Fishing loaded: {Data.Spots.Count} spots, data from game build {Data.Meta.GameBuild}");
         }

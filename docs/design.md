@@ -164,7 +164,7 @@ build a data-source seam now, plus a **stale-data check** that covers most of ap
       current save.
     - **Water that only exists sometimes** (`aqueduct_05`, the lava challenge box): a marker, hidden when
       that water does not exist in the current save.
-    - The builder decodes the switching logic with `tools/research/fsm_dump.py` and `tools/research/find_fsms.py` and reads
+    - The builder decodes the switching logic with SilksongDevTools' `fsm_dump.py` and `find_fsms.py` and reads
       the deciding `PlayerData` or `SceneData` value at runtime.
     - Where the condition can't be determined, show **both** variants' tables, each marked with a `?`
       sprite instead of a condition sentence. (Every condition has been decoded, so this is a fallback

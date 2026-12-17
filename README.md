@@ -62,10 +62,12 @@ keys, and re-exporting the data after a game patch.
 | --- | --- |
 | `mod/` | The BepInEx plugin (`ReelbugFishing`), its Unity-free odds and view library (`ReelbugFishing.Core`) and that library's tests |
 | `tools/` | The Python data pipeline: scan the game's scenes, extract the catch tables, check them, export the mod's snapshot. Also `pool_odds.py`, the reference odds model, which ranks pools from a save file |
-| `tools/research/` | One-off investigation scripts used to work out the mechanics: find and decode PlayMaker FSMs, find what switches a body of water on or off |
 | `tools/tests/` | pytest tests for the pipeline and the odds model |
 | `data/` | The extracted catch data, plus two hand-kept lists: unreachable spots and spots that change with game state |
 | `docs/` | [How the catch works](docs/reelbug-mechanics.md) (with a table of every script) and [the fishing mode's design](docs/design.md) |
+
+The research scripts used to work out the mechanics, and the test driver that plays the game for
+in-game checks, are in [SilksongDevTools](https://github.com/LaunchSpark/SilksongDevTools).
 
 The game's files, the decompiled source and the Python environment live in the git-ignored
 `gamecode/` folder and are never committed.
