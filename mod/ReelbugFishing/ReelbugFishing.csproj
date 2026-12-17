@@ -38,8 +38,9 @@
     <EmbeddedResource Include="Resources\snapshot.json" LogicalName="ReelbugFishing.snapshot.json" />
   </ItemGroup>
 
-  <!-- Copy the plugin into the mod manager profile after every build. -->
-  <Target Name="Deploy" AfterTargets="Build" Condition="Exists('$(ProfileDir)\BepInEx')">
+  <!-- Copy the plugin into the mod manager profile after every Debug build. Release builds are for the
+       Thunderstore package (mod/thunderstore) and leave the profile alone. -->
+  <Target Name="Deploy" AfterTargets="Build" Condition="'$(Configuration)' != 'Release' And Exists('$(ProfileDir)\BepInEx')">
     <ItemGroup>
       <PluginFiles Include="$(OutDir)ReelbugFishing*.dll" />
     </ItemGroup>
