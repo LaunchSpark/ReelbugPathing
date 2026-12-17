@@ -12857,7 +12857,10 @@
    "castable": true,
    "hasStock": true,
    "variant": null,
-   "unreachable": null
+   "unreachable": {
+    "reason": "other",
+    "note": "The pirate intro cutscene room; it can't be revisited after the intro."
+   }
   },
   {
    "scene": "bay_raft",
@@ -14116,7 +14119,15 @@
    "groupIsZoneFallback": false,
    "castable": true,
    "hasStock": true,
-   "variant": null,
+   "variant": {
+    "set": "belltown_room_spare_spa",
+    "label": "Once the spa furnishing is bought",
+    "condition": {
+     "kind": "playerDataBool",
+     "field": "BelltownFurnishingSpa",
+     "equals": true
+    }
+   },
    "unreachable": null
   },
   {
@@ -15329,7 +15340,10 @@
    "castable": true,
    "hasStock": true,
    "variant": null,
-   "unreachable": null
+   "unreachable": {
+    "reason": "other",
+    "note": "Verdania pool: a special interaction makes the reelbugs disappear, so none can be caught here."
+   }
   },
   {
    "scene": "clover_01b",
@@ -15409,7 +15423,10 @@
    "castable": true,
    "hasStock": true,
    "variant": null,
-   "unreachable": null
+   "unreachable": {
+    "reason": "other",
+    "note": "Verdania pool: a special interaction makes the reelbugs disappear, so none can be caught here."
+   }
   },
   {
    "scene": "clover_01b",
@@ -15489,7 +15506,10 @@
    "castable": true,
    "hasStock": true,
    "variant": null,
-   "unreachable": null
+   "unreachable": {
+    "reason": "other",
+    "note": "Verdania pool: a special interaction makes the reelbugs disappear, so none can be caught here."
+   }
   },
   {
    "scene": "clover_02c",
@@ -15569,7 +15589,10 @@
    "castable": true,
    "hasStock": true,
    "variant": null,
-   "unreachable": null
+   "unreachable": {
+    "reason": "other",
+    "note": "Verdania pool: a special interaction makes the reelbugs disappear, so none can be caught here."
+   }
   },
   {
    "scene": "clover_02c",
@@ -15649,7 +15672,10 @@
    "castable": true,
    "hasStock": true,
    "variant": null,
-   "unreachable": null
+   "unreachable": {
+    "reason": "other",
+    "note": "Verdania pool: a special interaction makes the reelbugs disappear, so none can be caught here."
+   }
   },
   {
    "scene": "clover_02c",
@@ -15729,7 +15755,10 @@
    "castable": true,
    "hasStock": true,
    "variant": null,
-   "unreachable": null
+   "unreachable": {
+    "reason": "other",
+    "note": "Verdania pool: a special interaction makes the reelbugs disappear, so none can be caught here."
+   }
   },
   {
    "scene": "clover_02c",
@@ -15809,7 +15838,10 @@
    "castable": true,
    "hasStock": true,
    "variant": null,
-   "unreachable": null
+   "unreachable": {
+    "reason": "other",
+    "note": "Verdania pool: a special interaction makes the reelbugs disappear, so none can be caught here."
+   }
   },
   {
    "scene": "clover_03",
@@ -15889,7 +15921,10 @@
    "castable": true,
    "hasStock": true,
    "variant": null,
-   "unreachable": null
+   "unreachable": {
+    "reason": "other",
+    "note": "Verdania pool: a special interaction makes the reelbugs disappear, so none can be caught here."
+   }
   },
   {
    "scene": "clover_04b",
@@ -15969,7 +16004,10 @@
    "castable": true,
    "hasStock": true,
    "variant": null,
-   "unreachable": null
+   "unreachable": {
+    "reason": "other",
+    "note": "Verdania pool: a special interaction makes the reelbugs disappear, so none can be caught here."
+   }
   },
   {
    "scene": "clover_04b",
@@ -16049,7 +16087,10 @@
    "castable": true,
    "hasStock": true,
    "variant": null,
-   "unreachable": null
+   "unreachable": {
+    "reason": "other",
+    "note": "Verdania pool: a special interaction makes the reelbugs disappear, so none can be caught here."
+   }
   },
   {
    "scene": "clover_06",
@@ -16129,7 +16170,10 @@
    "castable": true,
    "hasStock": true,
    "variant": null,
-   "unreachable": null
+   "unreachable": {
+    "reason": "other",
+    "note": "Verdania pool: a special interaction makes the reelbugs disappear, so none can be caught here."
+   }
   },
   {
    "scene": "clover_10",
@@ -16209,7 +16253,10 @@
    "castable": true,
    "hasStock": true,
    "variant": null,
-   "unreachable": null
+   "unreachable": {
+    "reason": "other",
+    "note": "Verdania pool: a special interaction makes the reelbugs disappear, so none can be caught here."
+   }
   },
   {
    "scene": "clover_10",
@@ -16289,7 +16336,10 @@
    "castable": true,
    "hasStock": true,
    "variant": null,
-   "unreachable": null
+   "unreachable": {
+    "reason": "other",
+    "note": "Verdania pool: a special interaction makes the reelbugs disappear, so none can be caught here."
+   }
   },
   {
    "scene": "clover_16",
@@ -16369,7 +16419,10 @@
    "castable": true,
    "hasStock": true,
    "variant": null,
-   "unreachable": null
+   "unreachable": {
+    "reason": "other",
+    "note": "Verdania pool: a special interaction makes the reelbugs disappear, so none can be caught here."
+   }
   },
   {
    "scene": "clover_16",
@@ -16449,7 +16502,10 @@
    "castable": true,
    "hasStock": true,
    "variant": null,
-   "unreachable": null
+   "unreachable": {
+    "reason": "other",
+    "note": "Verdania pool: a special interaction makes the reelbugs disappear, so none can be caught here."
+   }
   },
   {
    "scene": "clover_16",
@@ -16529,7 +16585,10 @@
    "castable": true,
    "hasStock": true,
    "variant": null,
-   "unreachable": null
+   "unreachable": {
+    "reason": "other",
+    "note": "Verdania pool: a special interaction makes the reelbugs disappear, so none can be caught here."
+   }
   },
   {
    "scene": "clover_16",
@@ -16609,7 +16668,10 @@
    "castable": true,
    "hasStock": true,
    "variant": null,
-   "unreachable": null
+   "unreachable": {
+    "reason": "other",
+    "note": "Verdania pool: a special interaction makes the reelbugs disappear, so none can be caught here."
+   }
   },
   {
    "scene": "clover_18",
@@ -16689,7 +16751,10 @@
    "castable": true,
    "hasStock": true,
    "variant": null,
-   "unreachable": null
+   "unreachable": {
+    "reason": "other",
+    "note": "Verdania pool: a special interaction makes the reelbugs disappear, so none can be caught here."
+   }
   },
   {
    "scene": "clover_19",
@@ -16769,7 +16834,10 @@
    "castable": true,
    "hasStock": true,
    "variant": null,
-   "unreachable": null
+   "unreachable": {
+    "reason": "other",
+    "note": "Verdania pool: a special interaction makes the reelbugs disappear, so none can be caught here."
+   }
   },
   {
    "scene": "clover_21",
@@ -16849,7 +16917,10 @@
    "castable": true,
    "hasStock": true,
    "variant": null,
-   "unreachable": null
+   "unreachable": {
+    "reason": "other",
+    "note": "Verdania pool: a special interaction makes the reelbugs disappear, so none can be caught here."
+   }
   },
   {
    "scene": "crawl_02",
@@ -25886,7 +25957,15 @@
    "groupIsZoneFallback": false,
    "castable": true,
    "hasStock": true,
-   "variant": null,
+   "variant": {
+    "set": "shadow_20_phantom",
+    "label": "After Phantom is defeated",
+    "condition": {
+     "kind": "playerDataBool",
+     "field": "defeatedPhantom",
+     "equals": true
+    }
+   },
    "unreachable": null
   },
   {
@@ -25966,7 +26045,15 @@
    "groupIsZoneFallback": false,
    "castable": true,
    "hasStock": true,
-   "variant": null,
+   "variant": {
+    "set": "shadow_20_phantom",
+    "label": "Before Phantom is defeated (junk only)",
+    "condition": {
+     "kind": "playerDataBool",
+     "field": "defeatedPhantom",
+     "equals": false
+    }
+   },
    "unreachable": null
   },
   {
@@ -28881,7 +28968,15 @@
    "groupIsZoneFallback": false,
    "castable": true,
    "hasStock": true,
-   "variant": null,
+   "variant": {
+    "set": "under_07b_black_thread",
+    "label": "Before the black thread world",
+    "condition": {
+     "kind": "playerDataBool",
+     "field": "blackThreadWorld",
+     "equals": false
+    }
+   },
    "unreachable": null
   },
   {
@@ -28961,7 +29056,15 @@
    "groupIsZoneFallback": false,
    "castable": true,
    "hasStock": true,
-   "variant": null,
+   "variant": {
+    "set": "under_07b_black_thread",
+    "label": "In the black thread world",
+    "condition": {
+     "kind": "playerDataBool",
+     "field": "blackThreadWorld",
+     "equals": true
+    }
+   },
    "unreachable": null
   },
   {

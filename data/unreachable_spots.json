@@ -1,5 +1,14 @@
 [
   {
+    "key": "Bay_Pirate_Intro#0",
+    "scene": "Bay_Pirate_Intro",
+    "go": "Surface Water Region",
+    "reason": "other",
+    "note": "The pirate intro cutscene room; it can't be revisited after the intro.",
+    "status": "confirmed",
+    "evidence": "Player-confirmed 2026-12-15. find_state_gates.py: only the cutscene's 'Control' FSM references this water (SaltWater ForceInside during the drop)."
+  },
+  {
     "key": "Bone_East_LavaChallenge#0",
     "scene": "Bone_East_LavaChallenge",
     "go": "Lava Box",
@@ -18,6 +27,186 @@
     "note": "Generic Lava group; check whether a reachable surface permits fishing.",
     "status": "suspected",
     "evidence": "Local extracted data: castable lava source using the generic Lava group; not confirmed in game."
+  },
+  {
+    "key": "Clover_01#0",
+    "scene": "Clover_01",
+    "go": "Surface Water Region (2)",
+    "reason": "other",
+    "note": "Verdania pool: a special interaction makes the reelbugs disappear, so none can be caught here.",
+    "status": "confirmed",
+    "evidence": "Player-confirmed 2026-12-16: the Verdania pools have a special interaction where the fish disappear."
+  },
+  {
+    "key": "Clover_01b#0",
+    "scene": "Clover_01b",
+    "go": "Surface Water Region",
+    "reason": "other",
+    "note": "Verdania pool: a special interaction makes the reelbugs disappear, so none can be caught here.",
+    "status": "confirmed",
+    "evidence": "Player-confirmed 2026-12-16: the Verdania pools have a special interaction where the fish disappear."
+  },
+  {
+    "key": "Clover_01b#1",
+    "scene": "Clover_01b",
+    "go": "Surface Water Region (1)",
+    "reason": "other",
+    "note": "Verdania pool: a special interaction makes the reelbugs disappear, so none can be caught here.",
+    "status": "confirmed",
+    "evidence": "Player-confirmed 2026-12-16: the Verdania pools have a special interaction where the fish disappear."
+  },
+  {
+    "key": "Clover_02c#0",
+    "scene": "Clover_02c",
+    "go": "Surface Water Region",
+    "reason": "other",
+    "note": "Verdania pool: a special interaction makes the reelbugs disappear, so none can be caught here.",
+    "status": "confirmed",
+    "evidence": "Player-confirmed 2026-12-16: the Verdania pools have a special interaction where the fish disappear."
+  },
+  {
+    "key": "Clover_02c#1",
+    "scene": "Clover_02c",
+    "go": "Surface Water Region (1)",
+    "reason": "other",
+    "note": "Verdania pool: a special interaction makes the reelbugs disappear, so none can be caught here.",
+    "status": "confirmed",
+    "evidence": "Player-confirmed 2026-12-16: the Verdania pools have a special interaction where the fish disappear."
+  },
+  {
+    "key": "Clover_02c#2",
+    "scene": "Clover_02c",
+    "go": "Surface Water Region (3)",
+    "reason": "other",
+    "note": "Verdania pool: a special interaction makes the reelbugs disappear, so none can be caught here.",
+    "status": "confirmed",
+    "evidence": "Player-confirmed 2026-12-16: the Verdania pools have a special interaction where the fish disappear."
+  },
+  {
+    "key": "Clover_02c#3",
+    "scene": "Clover_02c",
+    "go": "Surface Water Region (4)",
+    "reason": "other",
+    "note": "Verdania pool: a special interaction makes the reelbugs disappear, so none can be caught here.",
+    "status": "confirmed",
+    "evidence": "Player-confirmed 2026-12-16: the Verdania pools have a special interaction where the fish disappear."
+  },
+  {
+    "key": "Clover_03#0",
+    "scene": "Clover_03",
+    "go": "Surface Water Region",
+    "reason": "other",
+    "note": "Verdania pool: a special interaction makes the reelbugs disappear, so none can be caught here.",
+    "status": "confirmed",
+    "evidence": "Player-confirmed 2026-12-16: the Verdania pools have a special interaction where the fish disappear."
+  },
+  {
+    "key": "Clover_04b#0",
+    "scene": "Clover_04b",
+    "go": "Surface Water Region (1)",
+    "reason": "other",
+    "note": "Verdania pool: a special interaction makes the reelbugs disappear, so none can be caught here.",
+    "status": "confirmed",
+    "evidence": "Player-confirmed 2026-12-16: the Verdania pools have a special interaction where the fish disappear."
+  },
+  {
+    "key": "Clover_04b#1",
+    "scene": "Clover_04b",
+    "go": "Surface Water Region (2)",
+    "reason": "other",
+    "note": "Verdania pool: a special interaction makes the reelbugs disappear, so none can be caught here.",
+    "status": "confirmed",
+    "evidence": "Player-confirmed 2026-12-16: the Verdania pools have a special interaction where the fish disappear."
+  },
+  {
+    "key": "Clover_06#0",
+    "scene": "Clover_06",
+    "go": "Surface Water Region",
+    "reason": "other",
+    "note": "Verdania pool: a special interaction makes the reelbugs disappear, so none can be caught here.",
+    "status": "confirmed",
+    "evidence": "Player-confirmed 2026-12-16: the Verdania pools have a special interaction where the fish disappear."
+  },
+  {
+    "key": "Clover_10#0",
+    "scene": "Clover_10",
+    "go": "Surface Water Region (2)",
+    "reason": "other",
+    "note": "Verdania pool: a special interaction makes the reelbugs disappear, so none can be caught here.",
+    "status": "confirmed",
+    "evidence": "Player-confirmed 2026-12-16: the Verdania pools have a special interaction where the fish disappear."
+  },
+  {
+    "key": "Clover_10#1",
+    "scene": "Clover_10",
+    "go": "Surface Water Region (4)",
+    "reason": "other",
+    "note": "Verdania pool: a special interaction makes the reelbugs disappear, so none can be caught here.",
+    "status": "confirmed",
+    "evidence": "Player-confirmed 2026-12-16: the Verdania pools have a special interaction where the fish disappear."
+  },
+  {
+    "key": "Clover_16#0",
+    "scene": "Clover_16",
+    "go": "Surface Water Region",
+    "reason": "other",
+    "note": "Verdania pool: a special interaction makes the reelbugs disappear, so none can be caught here.",
+    "status": "confirmed",
+    "evidence": "Player-confirmed 2026-12-16: the Verdania pools have a special interaction where the fish disappear."
+  },
+  {
+    "key": "Clover_16#1",
+    "scene": "Clover_16",
+    "go": "Surface Water Region (1)",
+    "reason": "other",
+    "note": "Verdania pool: a special interaction makes the reelbugs disappear, so none can be caught here.",
+    "status": "confirmed",
+    "evidence": "Player-confirmed 2026-12-16: the Verdania pools have a special interaction where the fish disappear."
+  },
+  {
+    "key": "Clover_16#2",
+    "scene": "Clover_16",
+    "go": "Surface Water Region (2)",
+    "reason": "other",
+    "note": "Verdania pool: a special interaction makes the reelbugs disappear, so none can be caught here.",
+    "status": "confirmed",
+    "evidence": "Player-confirmed 2026-12-16: the Verdania pools have a special interaction where the fish disappear."
+  },
+  {
+    "key": "Clover_16#3",
+    "scene": "Clover_16",
+    "go": "Surface Water Region (4)",
+    "reason": "other",
+    "note": "Verdania pool: a special interaction makes the reelbugs disappear, so none can be caught here.",
+    "status": "confirmed",
+    "evidence": "Player-confirmed 2026-12-16: the Verdania pools have a special interaction where the fish disappear."
+  },
+  {
+    "key": "Clover_18#0",
+    "scene": "Clover_18",
+    "go": "Surface Water Region",
+    "reason": "other",
+    "note": "Verdania pool: a special interaction makes the reelbugs disappear, so none can be caught here.",
+    "status": "confirmed",
+    "evidence": "Player-confirmed 2026-12-16: the Verdania pools have a special interaction where the fish disappear."
+  },
+  {
+    "key": "Clover_19#0",
+    "scene": "Clover_19",
+    "go": "Surface Water Region",
+    "reason": "other",
+    "note": "Verdania pool: a special interaction makes the reelbugs disappear, so none can be caught here.",
+    "status": "confirmed",
+    "evidence": "Player-confirmed 2026-12-16: the Verdania pools have a special interaction where the fish disappear."
+  },
+  {
+    "key": "Clover_21#0",
+    "scene": "Clover_21",
+    "go": "Surface Water Region",
+    "reason": "other",
+    "note": "Verdania pool: a special interaction makes the reelbugs disappear, so none can be caught here.",
+    "status": "confirmed",
+    "evidence": "Player-confirmed 2026-12-16: the Verdania pools have a special interaction where the fish disappear."
   },
   {
     "key": "Dock_03d#0",

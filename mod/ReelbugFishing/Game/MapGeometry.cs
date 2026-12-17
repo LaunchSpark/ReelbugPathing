@@ -54,10 +54,74 @@ namespace ReelbugFishing.Game
         {
             local = default;
             if (!TryGetScene(map, spot, out var scene, out var sceneObj, out var scenePos)) return false;
-            local = GetMapPosition(map, new Vector2(spot.Anchor[0], spot.Anchor[1]), scene, sceneObj, scenePos,
-                new Vector2(spot.SceneSize[0], spot.SceneSize[1]));
-            return local != new Vector2(-1000f, -1000f);
+            var size = new Vector2(spot.SceneSize[0], spot.SceneSize[1]);
+            local = GetMapPosition(map, new Vector2(spot.Anchor[0], spot.Anchor[1]), scene, sceneObj, scenePos, size);
+            if (local == new Vector2(-1000f, -1000f)) return false;
+            // An island room is wider than the picture the map draws for it, and its open-sea water reaches
+            // past the picture's edge: centre the marker on the water the picture shows.
+            if (spot.WaterX != null && TryGetDrawnX(map, scene, local.y, out float min, out float max))
+            {
+                float a = GetMapPosition(map, new Vector2(spot.WaterX[0], spot.Anchor[1]), scene, sceneObj, scenePos, size).x;
+                float b = GetMapPosition(map, new Vector2(spot.WaterX[1], spot.Anchor[1]), scene, sceneObj, scenePos, size).x;
+                if (MapPlacement.MiddleOfDrawn(a, b, min, max, out var x)) local.x = x;
+            }
+            return true;
         }
+
+        /// <summary>The x range, in GameMap local space, of what the map draws for a room at height y right now.
+        /// Most rooms draw their own sprite. Some island rooms (Gamorga's Bay_Island) carry only a sizing sprite,
+        /// nearly all see-through, and the island is drawn by sibling pieces (Bay_Island_Left, _Top, _Right):
+        /// then it is the pieces at that height that overlap the room.</summary>
+        internal static bool TryGetDrawnX(GameMap map, GameMapScene scene, float y, out float min, out float max)
+        {
+            min = float.MaxValue;
+            max = float.MinValue;
+            var own = scene != null ? scene.GetComponent<SpriteRenderer>() : null;
+            if (own == null || own.sprite == null) return false;
+            float ownMin = LocalX(map, own.bounds.min), ownMax = LocalX(map, own.bounds.max);
+            var ownMesh = MeshRect(map, own);
+            if (ownMesh.width >= 0.5f * (ownMax - ownMin))
+            {
+                min = ownMin;
+                max = ownMax;
+                return min < max;
+            }
+            foreach (Transform sibling in scene.transform.parent)
+            {
+                if (sibling == scene.transform || !sibling.gameObject.activeInHierarchy) continue;
+                var sr = sibling.GetComponent<SpriteRenderer>();
+                if (sr == null || sr.sprite == null || !sr.enabled || sibling.GetComponent<GameMapScene>() == null) continue;
+                // The opaque outline, not the sprite's box: a basement piece's box can reach up past the waterline.
+                var mesh = MeshRect(map, sr);
+                if (y < mesh.yMin || y > mesh.yMax || mesh.xMax <= ownMin || mesh.xMin >= ownMax) continue;
+                min = Mathf.Min(min, mesh.xMin);
+                max = Mathf.Max(max, mesh.xMax);
+            }
+            return min < max;
+        }
+
+        private static float LocalX(GameMap map, Vector3 world) => map.transform.InverseTransformPoint(world).x;
+
+        /// <summary>The sprite mesh's extent (its opaque outline, for tight-packed sprites) in GameMap local space.</summary>
+        private static Rect MeshRect(GameMap map, SpriteRenderer sr)
+        {
+            float xMin = float.MaxValue, xMax = float.MinValue, yMin = float.MaxValue, yMax = float.MinValue;
+            foreach (var v in sr.sprite.vertices)
+            {
+                Vector2 p = map.transform.InverseTransformPoint(sr.transform.TransformPoint(v));
+                xMin = Mathf.Min(xMin, p.x);
+                xMax = Mathf.Max(xMax, p.x);
+                yMin = Mathf.Min(yMin, p.y);
+                yMax = Mathf.Max(yMax, p.y);
+            }
+            return Rect.MinMaxRect(xMin, yMin, xMax, yMax);
+        }
+
+        /// <summary>The game is drawing the spot's room right now. On an island the map shows only that island's
+        /// group (GameMap.EnableUnlockedAreas); on the mainland every island group is hidden. A marker on a room
+        /// the game hides would float over empty map.</summary>
+        public static bool IsSceneDrawn(GameMap map, Spot spot) =>
+            TryGetScene(map, spot, out _, out var sceneObj, out _) && sceneObj.activeInHierarchy;
 
         /// <summary>The spot's room is revealed on the map (GameMapScene.IsMapped, the rule the map itself uses).</summary>
         public static bool IsSceneMapped(GameMap map, Spot spot) =>

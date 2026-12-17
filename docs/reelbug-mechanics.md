@@ -91,8 +91,9 @@ Consequences:
 
 ## Alternate-state water (`data/alt_states.json`)
 
-Four castable sources exist only in some game states. Decoded from the scene FSMs with
-`tools/research/find_refs.py` and `tools/research/fsm_dump.py`:
+Nine castable sources exist only in some game states. Found with `tools/research/find_state_gates.py` (every source's
+conditional components, parent FSMs and outside references) and decoded with `tools/research/find_refs.py` and
+`tools/research/fsm_dump.py`:
 
 | Source | Exists when | Switched by |
 | --- | --- | --- |
@@ -100,6 +101,11 @@ Four castable sources exist only in some game states. Decoded from the scene FSM
 | `Aqueduct_05_festival` "NotPlaying" (White Lake, same spot) | exactly the opposite: during the Flea Festival | the `Festival` state loads the `_festival` sub-scene |
 | `Bay_Cave_10` "Boss" (Plasmidia, Lifeblood only, not a species) | before the Plasmidia fight (`!encounteredBlueAngel && !defeatedBlueAngel`), only while the Lifeblood Lure is equipped and Hornet is left of x = 50.8 | `Surface Water Region Control` FSM `Control` |
 | `Bone_East_LavaChallenge` second Lava Box | only during the lava challenge's rising-lava chase | `Rise Control` FSM animates `Rising Lava Set` |
+| `Shadow_20` "phantom defeated" (Bilewater Low) | after Phantom (`defeatedPhantom`) | `DeactivateIfPlayerdataFalse` on the water |
+| `Shadow_20` "phantom undefeated" (Bilewater junk only, same spot) | before Phantom (`!defeatedPhantom`) | `DeactivateIfPlayerdataTrue` on the water |
+| `Under_07b` "Surface Water Region (1)" (Citadel Fountain) | outside the black thread world (`!blackThreadWorld`) | `Black Thread States` TestGameObjectActivator switches `Normal World` |
+| `Under_07b` "Surface Water Region (3)" (Citadel Fountain) | in the black thread world (`blackThreadWorld`) | the same activator switches `Black Thread World` |
+| `Belltown_Room_Spare` spa bucket (No Reelbugs) | once the spa furnishing is bought (`BelltownFurnishingSpa`) | `DeactivateIfPlayerdataFalse` on `furnishings/spa` |
 
 `Bay_Cave_10` "Normal" (Bay Kelp Deep) is inactive in the saved scene but the Control FSM switches it on
 in every state, so it is always fishable. Sub-scenes (`WorldInfo.SubSceneNameSuffixes`, e.g. `_festival`)
@@ -110,6 +116,7 @@ share their base scene's map piece, tilemap and save keys (`GameManager.GetBaseS
 | Script | Purpose |
 | --- | --- |
 | `tools/scan_scenes.py` | Finds every `ReelbugSource` across scene bundles: group, one-off group, stock FSM, persistence, pool width |
+| `tools/research/find_state_gates.py` | For every source: conditional components on it and its parents, parent FSMs, and components elsewhere that reference it (review list for `data/alt_states.json`) |
 | `tools/research/find_refs.py` | Lists components in a scene that reference a GameObject or its parents (what switches it on), dumping referencing FSMs |
 | `tools/check_data.py` | Invariants over `data/reelbug_data.json` that the mod snapshot relies on, including the unreachable list: fails if an entry's key now names a different scene or object |
 | `tools/extract_reelbug_data.py` | Builds `data/reelbug_data.json`: groups (raw weights), reelbugs, species, zone defaults, sources |

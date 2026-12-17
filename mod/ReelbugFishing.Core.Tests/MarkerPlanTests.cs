@@ -101,10 +101,23 @@ public class MarkerPlanTests
     }
 
     [Fact]
-    public void DifferentGroupOrSceneNeverMerge()
-    {
+    public void DifferentGroupNeverMerge() =>
         Assert.Equal(2, Plan(new[] { S("A#0"), S("A#1", group: "H") }).Count);
-        Assert.Equal(2, Plan(new[] { S("A#0"), S("B#0") }).Count);
+
+    [Fact]
+    public void SameWaterSeenFromTwoScenesMerges()
+    {
+        // Verdania: Clover_01 and Clover_01b hold the same water object at the same map spot.
+        var m = Plan(new[] { S("A#0"), S("B#1", x: 0.01f) });
+        Assert.Equal(new[] { "A#0", "B#1" }, Keys(Assert.Single(m)));
+    }
+
+    [Fact]
+    public void ScenesNeverMergeAOneOffAway()
+    {
+        var withItem = S("B#1", x: 0.01f);
+        withItem.OneOff = new OneOff { Group = "Item", Chance = 10f, BoolId = "b", BoolScene = "B" };
+        Assert.Equal(2, Plan(new[] { S("A#0"), withItem }).Count);
     }
 
     [Fact]

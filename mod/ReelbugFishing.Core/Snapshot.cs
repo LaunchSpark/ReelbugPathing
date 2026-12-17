@@ -61,6 +61,9 @@ namespace ReelbugFishing.Core
         public bool GroupIsZoneFallback;
         public float[] Anchor;
         public float[] SceneSize;
+        /// <summary>[left, right] of the water inside the room, in room coordinates; null when the box
+        /// lies outside the room.</summary>
+        public float[] WaterX;
         public float? PoolWidth;
         public OneOff OneOff;
         public Variant Variant;

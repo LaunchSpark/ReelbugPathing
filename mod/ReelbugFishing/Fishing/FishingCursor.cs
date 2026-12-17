@@ -1,4 +1,6 @@
 using System;
+using System.Collections.Generic;
+using ReelbugFishing.Core;
 using UnityEngine;
 
 namespace ReelbugFishing.Fishing
@@ -127,10 +129,11 @@ namespace ReelbugFishing.Fishing
             var delta = stick * (speed * Time.unscaledDeltaTime);
             Vector2 pos = (Vector2)_cursor.localPosition + delta;
             Vector2 mapPos = _map.transform.localPosition;
-            if (pos.x < _menu.placementCursorMinX) { pos.x = _menu.placementCursorMinX; mapPos.x -= delta.x; }
-            else if (pos.x > _menu.placementCursorMaxX) { pos.x = _menu.placementCursorMaxX; mapPos.x -= delta.x; }
-            if (pos.y < _menu.placementCursorMinY) { pos.y = _menu.placementCursorMinY; mapPos.y -= delta.y; }
-            else if (pos.y > _menu.placementCursorMaxY) { pos.y = _menu.placementCursorMaxY; mapPos.y -= delta.y; }
+            Reach(out float minX, out float maxX, out float minY, out float maxY);
+            if (pos.x < minX) { pos.x = minX; mapPos.x -= delta.x; }
+            else if (pos.x > maxX) { pos.x = maxX; mapPos.x -= delta.x; }
+            if (pos.y < minY) { pos.y = minY; mapPos.y -= delta.y; }
+            else if (pos.y > maxY) { pos.y = maxY; mapPos.y -= delta.y; }
             _cursor.SetLocalPosition2D(pos);
             if (_map.CanStartPan())
             {
@@ -138,6 +141,42 @@ namespace ReelbugFishing.Fishing
                 _map.KeepWithinBounds(_map.transform.localScale);
             }
             return true;
+        }
+
+        /// <summary>The cursor's bounds: the marker menu's, stretched to the farthest marker on any side the map
+        /// can't pan toward (CursorReach). The game's own pin cursor gets the same reach from its marker zoom
+        /// bounds; fishing keeps the ordinary zoomed bounds, which on a small island stop short of the edges.</summary>
+        private void Reach(out float minX, out float maxX, out float minY, out float maxY)
+        {
+            var xs = new List<float>();
+            var ys = new List<float>();
+            var layer = MarkerLayer.Current;
+            if (layer != null)
+            {
+                Vector2 offset = _map.transform.parent.position;
+                foreach (var m in layer.Markers)
+                {
+                    if (m.Go == null) continue;
+                    Vector2 local = _cursor.parent.InverseTransformPoint((Vector2)m.Go.transform.position - offset);
+                    xs.Add(local.x);
+                    ys.Add(local.y);
+                }
+            }
+            bool pans = _map.CanStartPan();
+            // Cursor left/down moves the map right/up (Pan): the map is at its limit when it can't go that way.
+            (minX, maxX) = CursorReach.Extend(_menu.placementCursorMinX, _menu.placementCursorMaxX,
+                !pans || !CanMapMove(new Vector2(1f, 0f)), !pans || !CanMapMove(new Vector2(-1f, 0f)), xs);
+            (minY, maxY) = CursorReach.Extend(_menu.placementCursorMinY, _menu.placementCursorMaxY,
+                !pans || !CanMapMove(new Vector2(0f, 1f)), !pans || !CanMapMove(new Vector2(0f, -1f)), ys);
+        }
+
+        private bool CanMapMove(Vector2 direction)
+        {
+            const float step = 0.01f;
+            Vector3 at = _map.transform.localPosition;
+            Vector3 to = at + (Vector3)(direction * step);
+            Vector3 clamped = _map.GetClampedPosition(to, _map.transform.localScale);
+            return Vector2.Dot((Vector2)(clamped - at), direction) > step * 0.5f;
         }
 
         /// <summary>The fishing marker nearest the cursor among those it overlaps, and where the cursor goes to

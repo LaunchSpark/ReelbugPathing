@@ -45,6 +45,51 @@
    "label": "Only during the lava challenge's rising lava",
    "condition": {"kind": "never"},
    "source": "Battle Scene/Rising Lava/Rising Lava Set, animated on by 'Rise Control' (Rise Antic sets Lava Set Is Active) and off at End"
+  },
+  {
+   "key": "Shadow_20#5",
+   "scene": "Shadow_20",
+   "go": "Surface Water Region - phantom defeated",
+   "set": "shadow_20_phantom",
+   "label": "After Phantom is defeated",
+   "condition": {"kind": "playerDataBool", "field": "defeatedPhantom", "equals": true},
+   "source": "Shadow_20: DeactivateIfPlayerdataFalse(defeatedPhantom) on the water itself; same spot as the undefeated water"
+  },
+  {
+   "key": "Shadow_20#6",
+   "scene": "Shadow_20",
+   "go": "Surface Water Region - phantom undefeated",
+   "set": "shadow_20_phantom",
+   "label": "Before Phantom is defeated (junk only)",
+   "condition": {"kind": "playerDataBool", "field": "defeatedPhantom", "equals": false},
+   "source": "Shadow_20: DeactivateIfPlayerdataTrue(defeatedPhantom) on the water itself; same spot as the defeated water"
+  },
+  {
+   "key": "Under_07b#1",
+   "scene": "Under_07b",
+   "go": "Surface Water Region (1)",
+   "set": "under_07b_black_thread",
+   "label": "Before the black thread world",
+   "condition": {"kind": "playerDataBool", "field": "blackThreadWorld", "equals": false},
+   "source": "Under_07b 'Black Thread States' TestGameObjectActivator(blackThreadWorld): deactivates 'Normal World', which holds this water"
+  },
+  {
+   "key": "Under_07b#2",
+   "scene": "Under_07b",
+   "go": "Surface Water Region (3)",
+   "set": "under_07b_black_thread",
+   "label": "In the black thread world",
+   "condition": {"kind": "playerDataBool", "field": "blackThreadWorld", "equals": true},
+   "source": "Under_07b 'Black Thread States' TestGameObjectActivator(blackThreadWorld): activates 'Black Thread World', which holds this water"
+  },
+  {
+   "key": "Belltown_Room_Spare#0",
+   "scene": "Belltown_Room_Spare",
+   "go": "Surface Water Region",
+   "set": "belltown_room_spare_spa",
+   "label": "Once the spa furnishing is bought",
+   "condition": {"kind": "playerDataBool", "field": "BelltownFurnishingSpa", "equals": true},
+   "source": "Belltown_Room_Spare 'furnishings/spa' DeactivateIfPlayerdataFalse(BelltownFurnishingSpa); the water is under spa/spa_bucket"
   }
  ]
 }

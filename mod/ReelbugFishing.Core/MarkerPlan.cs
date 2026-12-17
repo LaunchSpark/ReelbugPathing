@@ -48,13 +48,16 @@ namespace ReelbugFishing.Core
                 candidates.Add((shown, x, y));
             }
 
-            // Merge single spots of the same scene and group that sit within one marker radius.
+            // Merge single spots of the same group that sit within one marker radius. Across scenes only when
+            // neither carries a one-off item (the same water in two rooms, like Clover_01 and Clover_01b): a
+            // merged marker shows one representative, which must not hide a pending item.
             var groups = new List<(List<Spot> Panel, List<string> Keys, float X, float Y, bool Unreachable)>();
             foreach (var c in candidates)
             {
                 bool unreach = c.Spots.Any(s => !s.IsReachable);
                 int hit = c.Spots.Count != 1 ? -1 : groups.FindIndex(g =>
-                    g.Panel.Count == 1 && g.Unreachable == unreach && g.Panel[0].Scene == c.Spots[0].Scene
+                    g.Panel.Count == 1 && g.Unreachable == unreach
+                    && (g.Panel[0].Scene == c.Spots[0].Scene || g.Panel[0].OneOff == null && c.Spots[0].OneOff == null)
                     && g.Panel[0].Group == c.Spots[0].Group
                     && (g.X - c.X) * (g.X - c.X) + (g.Y - c.Y) * (g.Y - c.Y) <= mergeRadius * mergeRadius);
                 if (hit >= 0) groups[hit].Keys.Add(c.Spots[0].Key);
