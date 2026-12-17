@@ -47,9 +47,14 @@ keys, and re-exporting the data after a game patch.
 
 ## Known gaps
 
-- Markers for the Bay isles and the open sea fall in parts of the map the game doesn't draw. Four
-  rooms have no map piece and get no marker.
-- Seven lava spots that may be unreachable still show markers until someone checks them in game.
+- Three fishable rooms have no room on the map, so they get no marker: the open sea, the treasure
+  island and the flea caravan's spa.
+- The map shows the islands only while you are on one. Island markers appear then, and only for the
+  island you are on.
+- Seven lava spots that may be unreachable still show markers until someone checks them in game:
+  `Bone_East_LavaChallenge` (two), `Dock_03d`, `Dock_05`, `Dock_08`, `Dock_09` and `Weave_08`.
+- Verdania has no markers: a special interaction there makes the reelbugs disappear. Cloverleaf can
+  still be caught at the Memorium pool.
 
 ## What else is here
 

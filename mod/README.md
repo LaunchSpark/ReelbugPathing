@@ -129,6 +129,6 @@ by default, and `--include-unreachable` puts them back in. The map hides them un
   and uses the game's copy at runtime.
 - The panel shows only the game's own localised names, sprites and numbers, so it follows the game's
   language.
-- Known gaps: markers for the Bay isles and the open sea fall in undrawn parts of the map. Four rooms
-  (`Bay_Open_Sea`, `Bay_Treasure_Island`, `Bay_Pirate_Intro`, `Room_Caravan_Spa`) have no map piece
-  and get no marker.
+- Known gaps: three castable rooms (`Bay_Open_Sea`, `Bay_Treasure_Island`, `Room_Caravan_Spa`) have no
+  map piece and get no marker. Island markers show only while the map draws that island. Seven spots
+  are still `suspected` in `data/unreachable_spots.json`.
