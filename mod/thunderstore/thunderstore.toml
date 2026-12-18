@@ -1,0 +1,38 @@
+[config]
+schemaVersion = "0.0.1"
+
+[package]
+namespace = "LaunchSpark"
+name = "ReelbugFishing"
+# Keep in step with Plugin.Version and the top of CHANGELOG.md (tools/tests/test_release_version.py checks).
+versionNumber = "0.1.0"
+description = "A fishing mode for the map: a marker on every reelbug spot, with each reelbug's catch odds and the chance of a new species."
+websiteUrl = "https://github.com/LaunchSpark/ReelbugPathing"
+containsNsfwContent = false
+
+[package.dependencies]
+silksong_modding-BepInExPack_Silksong = "1.0.3"
+
+[build]
+icon = "./icon.png"
+readme = "./README.md"
+outdir = "./build"
+
+[[build.copy]]
+source = "./CHANGELOG.md"
+target = "CHANGELOG.md"
+
+[[build.copy]]
+source = "../ReelbugFishing/bin/Release/netstandard2.1/ReelbugFishing.dll"
+target = "plugins/ReelbugFishing/ReelbugFishing.dll"
+
+[[build.copy]]
+source = "../ReelbugFishing/bin/Release/netstandard2.1/ReelbugFishing.Core.dll"
+target = "plugins/ReelbugFishing/ReelbugFishing.Core.dll"
+
+[publish]
+repository = "https://thunderstore.io"
+communities = ["hollow-knight-silksong"]
+
+[publish.categories]
+hollow-knight-silksong = ["mods", "utility"]

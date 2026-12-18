@@ -47,9 +47,14 @@ keys, and re-exporting the data after a game patch.
 
 ## Known gaps
 
-- Markers for the Bay isles and the open sea fall in parts of the map the game doesn't draw. Four
-  rooms have no map piece and get no marker.
-- Seven lava spots that may be unreachable still show markers until someone checks them in game.
+- Three fishable rooms have no room on the map, so they get no marker: the open sea, the treasure
+  island and the flea caravan's spa.
+- The map shows the islands only while you are on one. Island markers appear then, and only for the
+  island you are on.
+- Seven lava spots that may be unreachable still show markers until someone checks them in game:
+  `Bone_East_LavaChallenge` (two), `Dock_03d`, `Dock_05`, `Dock_08`, `Dock_09` and `Weave_08`.
+- Verdania has no markers: a special interaction there makes the reelbugs disappear. Greenleaf can
+  still be caught at the Memorium pool.
 
 ## What else is here
 
@@ -57,10 +62,12 @@ keys, and re-exporting the data after a game patch.
 | --- | --- |
 | `mod/` | The BepInEx plugin (`ReelbugFishing`), its Unity-free odds and view library (`ReelbugFishing.Core`) and that library's tests |
 | `tools/` | The Python data pipeline: scan the game's scenes, extract the catch tables, check them, export the mod's snapshot. Also `pool_odds.py`, the reference odds model, which ranks pools from a save file |
-| `tools/research/` | One-off investigation scripts used to work out the mechanics: find and decode PlayMaker FSMs, find what switches a body of water on or off |
 | `tools/tests/` | pytest tests for the pipeline and the odds model |
 | `data/` | The extracted catch data, plus two hand-kept lists: unreachable spots and spots that change with game state |
 | `docs/` | [How the catch works](docs/reelbug-mechanics.md) (with a table of every script) and [the fishing mode's design](docs/design.md) |
+
+The research scripts used to work out the mechanics, and the test driver that plays the game for
+in-game checks, are in [SilksongDevTools](https://github.com/LaunchSpark/SilksongDevTools).
 
 The game's files, the decompiled source and the Python environment live in the git-ignored
 `gamecode/` folder and are never committed.

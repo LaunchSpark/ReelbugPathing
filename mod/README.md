@@ -38,6 +38,31 @@ warns and the game keeps the old version until it restarts.
 The plugin logs to `<profile>\BepInEx\LogOutput.log`. Look for `Fishing mode on/off: <cause>` and
 `Fishing panel: ...` lines.
 
+Only Debug builds (the default) deploy. A Debug build made while
+[SilksongDevTools](https://github.com/LaunchSpark/SilksongDevTools) is installed in the profile also adds
+fishing commands to its test channel; see `CLAUDE.md`. Release builds never include them.
+
+## Publish on Thunderstore
+
+The package lives in `mod/thunderstore/`: `thunderstore.toml` (team `LaunchSpark`, community
+`hollow-knight-silksong`, categories Mods and Utility), the store page `README.md`, `CHANGELOG.md` and a
+256x256 `icon.png`. It needs [tcli](https://github.com/thunderstore-io/thunderstore-cli):
+`dotnet tool install -g tcli`.
+
+1. Raise the version in three places: `Plugin.Version` in `mod/ReelbugFishing/Plugin.cs`, `versionNumber`
+   in `thunderstore.toml`, and a new top entry in `CHANGELOG.md`. `pytest tools/tests` checks that they agree.
+2. Build the release DLLs and the package:
+
+   ```bash
+   dotnet build mod/ReelbugFishing/ReelbugFishing.csproj -c Release
+   cd mod/thunderstore && tcli build     # writes build/LaunchSpark-ReelbugFishing-<version>.zip
+   ```
+
+3. Upload the zip at [thunderstore.io](https://thunderstore.io/package/create/) as the
+   `LaunchSpark` team, or publish from the command line with a service-account token from the team's
+   settings: `tcli publish --file build/LaunchSpark-ReelbugFishing-<version>.zip --token <token>` (or set
+   `TCLI_AUTH_TOKEN`). A version number can be uploaded only once.
+
 ## Using it
 
 - Open the map and zoom in. Press **F** (`ToggleKey`) to turn fishing mode on or off. With
@@ -65,7 +90,6 @@ The plugin logs to `<profile>\BepInEx\LogOutput.log`. Look for `Fishing mode on/
 | General | `AddToSuperCycle` | true | Add Fishing to the map's pin cycle. |
 | General | `ShowUnreachableSpots` | false | Developer view: show confirmed unreachable spots as dull markers with an English note. |
 | Testing | `TestIgnoreCaught` | false | Treat every species as uncaught (testing only; the save is not changed). |
-| Testing | `DebugCommands` | false | Developer test channel (see `CLAUDE.md`). While on, the game runs and reads input in the background. |
 
 ## After a game patch: re-export the data
 
@@ -129,6 +153,6 @@ by default, and `--include-unreachable` puts them back in. The map hides them un
   and uses the game's copy at runtime.
 - The panel shows only the game's own localised names, sprites and numbers, so it follows the game's
   language.
-- Known gaps: markers for the Bay isles and the open sea fall in undrawn parts of the map. Four rooms
-  (`Bay_Open_Sea`, `Bay_Treasure_Island`, `Bay_Pirate_Intro`, `Room_Caravan_Spa`) have no map piece
-  and get no marker.
+- Known gaps: three castable rooms (`Bay_Open_Sea`, `Bay_Treasure_Island`, `Room_Caravan_Spa`) have no
+  map piece and get no marker. Island markers show only while the map draws that island. Seven spots
+  are still `suspected` in `data/unreachable_spots.json`.

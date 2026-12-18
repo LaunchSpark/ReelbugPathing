@@ -12,3 +12,6 @@ __pycache__/
 # .NET build output
 bin/
 obj/
+
+# Thunderstore package output
+mod/thunderstore/build/
